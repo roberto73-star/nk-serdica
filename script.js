@@ -10,14 +10,17 @@ async function loadContent(){
     }
   };
 
-  const [s,n,r,m,matches,h,officialStandings] = await Promise.all([
+  const [s,n,r,m,matches,h,officialStandings,gallery,sponsors,archive] = await Promise.all([
     readJson('data/settings.json', {}),
     readJson('data/news.json', []),
     readJson('data/roster.json', []),
     readJson('data/management.json', {}),
     readJson('data/matches.json', []),
     readJson('data/history.json', {}),
-    readJson('data/standings.json', [])
+    readJson('data/standings.json', []),
+    readJson('data/gallery.json', []),
+    readJson('data/sponsors.json', []),
+    readJson('data/seasons.json', [])
   ]);
 
   // Statistika zadetkov in kartonov se izračuna iz dogodkov na tekmah.
@@ -36,6 +39,23 @@ async function loadContent(){
     const startYear=month>=7?year:year-1;
     return `${startYear}/${String(startYear+1).slice(-2)}`;
   };
+  const getMatchDate=match=>{
+    const value=String(match?.date||'').trim();
+    const sl=value.match(/^(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})$/);
+    const iso=value.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+    if(sl) return new Date(Number(sl[3]),Number(sl[2])-1,Number(sl[1]),12);
+    if(iso) return new Date(Number(iso[1]),Number(iso[2])-1,Number(iso[3]),12);
+    return null;
+  };
+  const getMatchScore=match=>{
+    if(match?.home_goals!==undefined&&match?.away_goals!==undefined)
+      return [Number(match.home_goals),Number(match.away_goals)];
+    const score=String(match?.score||'').match(/^(\d+)\s*:\s*(\d+)$/);
+    return score?[Number(score[1]),Number(score[2])]:null;
+  };
+  const matchHasSerdica=match=>String(match?.home||'').toLocaleLowerCase('sl').includes('serdica')
+    ||String(match?.away||'').toLocaleLowerCase('sl').includes('serdica');
+
   const eventStatsByPlayer=new Map();
   const getEventStat=(playerName,season)=>{
     const playerKey=normalizePlayerName(playerName);
@@ -157,7 +177,36 @@ async function loadContent(){
 
   const set=(id,value)=>{const el=document.getElementById(id);if(el&&value)el.textContent=value};
   set('competition',s.competition);set('competition-large',s.competition);
-  set('next-match',s.next_match);set('last-result',s.last_result);
+
+  const allMatches=Array.isArray(matches)?matches:[];
+  const today=new Date();today.setHours(0,0,0,0);
+  const upcomingMatches=allMatches.map(match=>({match,date:getMatchDate(match)}))
+    .filter(item=>item.date&&item.date>=today)
+    .sort((a,b)=>a.date-b.date);
+  const completedMatches=allMatches.map(match=>({match,date:getMatchDate(match),score:getMatchScore(match)}))
+    .filter(item=>item.date&&item.date<today&&item.score)
+    .sort((a,b)=>b.date-a.date);
+  const next=upcomingMatches[0]?.match;
+  const last=completedMatches[0]?.match;
+  if(next){
+    const nextText=`${next.home||'Domači'} – ${next.away||'Gostujoči'} · ${next.date||''}${next.time?' ob '+next.time:''}`;
+    set('next-match',nextText);
+  } else set('next-match',s.next_match||'Podatki o naslednji tekmi bodo objavljeni.');
+  if(last){
+    const lastScore=getMatchScore(last);
+    set('last-result',`${last.home||''} ${lastScore[0]} : ${lastScore[1]} ${last.away||''}`);
+  } else set('last-result',s.last_result||'Rezultat zadnje tekme bo objavljen.');
+
+  const upcomingContainer=document.getElementById('upcoming-matches');
+  if(upcomingContainer){
+    upcomingContainer.innerHTML=upcomingMatches.length
+      ? upcomingMatches.map(({match})=>`<article class="fixture-card">
+          <div class="fixture-top"><span>${escapeHtml(match.round?match.round+'. TEKMOVALNI KROG':'PRIHAJAJOČA TEKMA')}</span><strong>${escapeHtml(match.date||'')}</strong></div>
+          <div class="fixture-teams"><b>${escapeHtml(match.home||'')}</b><span>VS</span><b>${escapeHtml(match.away||'')}</b></div>
+          <div class="fixture-meta">${match.time?`<span>◷ ${escapeHtml(match.time)}</span>`:''}${match.venue?`<span>⌖ ${escapeHtml(match.venue)}</span>`:''}</div>
+        </article>`).join('')
+      : '<p class="section-empty">Prihodnje tekme še niso vnesene. Ko v Pages CMS dodaš datum, uro in prizorišče, se bodo prikazale tukaj.</p>';
+  }
 
   const email=s.email||'nkserdica1@gmail.com';
   for(const id of ['top-email','contact-email']){
@@ -168,6 +217,68 @@ async function loadContent(){
   const grid=document.getElementById('news-grid');
   if(grid&&Array.isArray(n)&&n.length){
     grid.innerHTML=n.slice(0,4).map(item=>`<article class="news-card">${item.image?`<img src="${escapeHtml(item.image)}" alt="">`:'<div class="news-placeholder">NK</div>'}<div class="news-body"><span>${escapeHtml(item.category||'NOVICA')} · ${escapeHtml(item.date||'')}</span><h3>${escapeHtml(item.title||'')}</h3><p>${escapeHtml(item.summary||'')}</p></div></article>`).join('');
+  }
+
+  // Galerija fotografij.
+  const galleryGrid=document.getElementById('gallery-grid');
+  const galleryDialog=document.getElementById('gallery-dialog');
+  const galleryDialogImage=document.getElementById('gallery-dialog-image');
+  const galleryDialogCaption=document.getElementById('gallery-dialog-caption');
+  const galleryClose=document.getElementById('gallery-dialog-close');
+  const galleryItems=Array.isArray(gallery)?gallery.filter(item=>item.image):[];
+  if(galleryGrid){
+    galleryGrid.innerHTML=galleryItems.length?galleryItems.map((item,index)=>`<button type="button" class="gallery-card" data-gallery-index="${index}">
+      <span class="gallery-image-wrap"><img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title||'Fotografija NK Serdica')}" loading="lazy"></span>
+      <span class="gallery-caption"><strong>${escapeHtml(item.title||'NK Serdica')}</strong><small>${escapeHtml([item.category,item.date].filter(Boolean).join(' · '))}</small></span>
+    </button>`).join(''):'<p class="section-empty">Fotografije bomo dodajali v Pages CMS v rubriki Galerija fotografij.</p>';
+    galleryGrid.addEventListener('click',event=>{
+      const button=event.target.closest('.gallery-card');
+      if(!button||!galleryDialog||!galleryDialogImage) return;
+      const item=galleryItems[Number(button.dataset.galleryIndex)];
+      if(!item) return;
+      galleryDialogImage.src=item.image;
+      galleryDialogImage.alt=item.title||'Fotografija NK Serdica';
+      if(galleryDialogCaption) galleryDialogCaption.textContent=[item.title,item.description].filter(Boolean).join(' — ');
+      galleryDialog.showModal();
+    });
+  }
+  galleryClose?.addEventListener('click',()=>galleryDialog.close());
+  galleryDialog?.addEventListener('click',event=>{
+    if(event.target===galleryDialog) galleryDialog.close();
+  });
+
+  // Pokrovitelji in partnerji.
+  const sponsorsGrid=document.getElementById('sponsors-grid');
+  if(sponsorsGrid){
+    const sponsorItems=(Array.isArray(sponsors)?sponsors:[])
+      .filter(item=>item&&item.name)
+      .sort((a,b)=>Number(a.order||999)-Number(b.order||999));
+    sponsorsGrid.innerHTML=sponsorItems.length?sponsorItems.map(item=>{
+      const website=String(item.website||'').trim();
+      const safeWebsite=/^https?:\/\//i.test(website)?website:'';
+      const logo=item.logo?`<img src="${escapeHtml(item.logo)}" alt="${escapeHtml(item.name)}" loading="lazy">`:`<span class="sponsor-initial">${escapeHtml(item.name.slice(0,2).toUpperCase())}</span>`;
+      const card=`<article class="sponsor-card">${safeWebsite?`<a class="sponsor-logo" href="${escapeHtml(safeWebsite)}" target="_blank" rel="noopener">${logo}</a>`:`<div class="sponsor-logo">${logo}</div>`}<h3>${escapeHtml(item.name)}</h3>${item.category?`<small>${escapeHtml(item.category)}</small>`:''}${item.description?`<p>${escapeHtml(item.description)}</p>`:''}</article>`;
+      return card;
+    }).join(''):'<p class="section-empty">Pokrovitelji še niso vneseni. Logotipe in povezave dodaj v Pages CMS v rubriki Pokrovitelji in partnerji.</p>';
+  }
+
+  // Arhiv preteklih sezon.
+  const archiveGrid=document.getElementById('season-archive');
+  if(archiveGrid){
+    const seasons=Array.isArray(archive)?archive.slice().sort((a,b)=>Number(b.year||0)-Number(a.year||0)):[];
+    archiveGrid.innerHTML=seasons.length?seasons.map(season=>{
+      const archivedMatches=Array.isArray(season.matches)?season.matches:[];
+      const scorers=Array.isArray(season.top_scorers)?season.top_scorers:[];
+      const matchesHtml=archivedMatches.length?`<div class="archive-table-wrap"><table class="archive-table"><thead><tr><th>Datum</th><th>Tekma</th><th>Rezultat</th></tr></thead><tbody>${archivedMatches.map(match=>`<tr><td>${escapeHtml(match.date||'')}</td><td>${escapeHtml(match.home||'')} – ${escapeHtml(match.away||'')}</td><td>${escapeHtml(match.score||'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="archive-empty">Podrobni rezultati te sezone še niso vneseni.</p>';
+      const scorersHtml=scorers.length?`<ul class="archive-scorers">${scorers.slice().sort((a,b)=>Number(b.goals||0)-Number(a.goals||0)).map(item=>`<li><span>${escapeHtml(item.player||'')}</span><strong>${escapeHtml(item.goals??0)}</strong></li>`).join('')}</ul>`:'';
+      return `<article class="archive-card">
+        <div class="archive-year">${escapeHtml(season.year||'')}</div>
+        <p class="archive-competition">${escapeHtml(season.competition||'')}</p>
+        <h3>${escapeHtml(season.achievement||'Arhiv sezone')}</h3>
+        ${season.description?`<p class="archive-description">${escapeHtml(season.description)}</p>`:''}
+        <details class="archive-details"><summary>Podrobnosti sezone</summary>${matchesHtml}${scorersHtml?`<h4>Najboljši strelci</h4>${scorersHtml}`:''}</details>
+      </article>`;
+    }).join(''):'<p class="section-empty">Arhiv sezon še ni vnesen.</p>';
   }
 
   const matchesList=document.getElementById('matches-list');
@@ -371,6 +482,47 @@ async function loadContent(){
     renderScorers();
   }
 
+  // Klubska statistika po sezonah, izračunana iz vnesenih tekem in dogodkov.
+  const teamStatsSeason=document.getElementById('team-stats-season');
+  const clubStatsGrid=document.getElementById('club-stats-grid');
+  if(teamStatsSeason&&clubStatsGrid){
+    const seasons=[...new Set(allMatches.map(getMatchSeason).filter(Boolean))]
+      .sort((a,b)=>b.localeCompare(a,'sl'));
+    teamStatsSeason.innerHTML='<option value="all">Vse sezone</option>'+seasons.map(season=>
+      `<option value="${escapeHtml(season)}">${escapeHtml(season)}</option>`
+    ).join('');
+    teamStatsSeason.value=seasons[0]||'all';
+    const renderTeamStats=()=>{
+      const selected=teamStatsSeason.value;
+      const filtered=allMatches.filter(match=>selected==='all'||getMatchSeason(match)===selected);
+      const played=filtered.map(match=>({match,score:getMatchScore(match)})).filter(item=>item.score&&matchHasSerdica(item.match));
+      let wins=0,draws=0,losses=0,goalsFor=0,goalsAgainst=0;
+      played.forEach(({match,score})=>{
+        const isHome=String(match.home||'').toLocaleLowerCase('sl').includes('serdica');
+        const gf=isHome?score[0]:score[1],ga=isHome?score[1]:score[0];
+        goalsFor+=gf;goalsAgainst+=ga;
+        if(gf>ga) wins++; else if(gf===ga) draws++; else losses++;
+      });
+      const yellow=filtered.reduce((sum,match)=>sum+(match.cards||[]).filter(card=>String(card.card_type||'').toLocaleLowerCase('sl').includes('rum')).length,0);
+      const red=filtered.reduce((sum,match)=>sum+(match.cards||[]).filter(card=>String(card.card_type||'').toLocaleLowerCase('sl').includes('rde')).length,0);
+      const points=wins*3+draws;
+      const metrics=[
+        ['Odigrane tekme',played.length],
+        ['Zm age'.replace(' ',''),wins],
+        ['Neodločeno',draws],
+        ['Porazi',losses],
+        ['Točke',points],
+        ['Doseženi goli',goalsFor],
+        ['Prejeti goli',goalsAgainst],
+        ['Vneseni rumeni',yellow],
+        ['Vneseni rdeči',red]
+      ];
+      clubStatsGrid.innerHTML=metrics.map(([label,value])=>`<article class="club-stat-card"><small>${escapeHtml(label)}</small><strong>${escapeHtml(value)}</strong></article>`).join('');
+    };
+    teamStatsSeason.addEventListener('change',renderTeamStats);
+    renderTeamStats();
+  }
+
   // Zgodovina kluba se ureja v Pages CMS prek data/history.json.
   const historyHeading=document.getElementById('history-heading');
   if(historyHeading&&h.section_heading) historyHeading.textContent=h.section_heading;
@@ -427,7 +579,7 @@ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classLis
 
 // Spustne rubrike na glavni strani.
 function setupSectionAccordions(){
-  const sectionIds=['klub','ekipa','zgodovina','vodstvo','rezultati','lestvica','strelci','novice','tekmovanje'];
+  const sectionIds=['klub','ekipa','koledar','zgodovina','vodstvo','rezultati','lestvica','strelci','statistika','novice','galerija','arhiv','pokrovitelji','tekmovanje'];
   sectionIds.forEach(id=>{
     const section=document.getElementById(id);
     const heading=section?.querySelector('.section-head');
