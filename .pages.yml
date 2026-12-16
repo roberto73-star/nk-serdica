@@ -69,3 +69,23 @@ content:
         type: string
       - name: points
         type: number
+        
+  - name: matches
+    label: Tekme
+    type: file
+    path: data/matches.json
+    list: true
+    fields:
+      - name: round
+        type: number
+      - name: date
+        type: string
+      - name: home
+        type: string
+      - name: away
+        type: string
+      - name: home_goals
+        type: number
+      - name: away_goals
+        type: number
+
