@@ -92,15 +92,6 @@ content:
           - name: appearances
             label: Odigrane tekme
             type: number
-          - name: goals
-            label: Zadetki
-            type: number
-          - name: yellow_cards
-            label: Rumeni kartoni
-            type: number
-          - name: red_cards
-            label: Rdeči kartoni
-            type: number
           - name: own_goals
             label: Avtogoli
             type: number
@@ -152,31 +143,70 @@ content:
         label: Goli gostujoče ekipe
         type: number
       - name: scorers
-        label: Strelci
+        label: Strelci NK Serdica
         type: object
         list: true
         fields:
           - name: player
-            label: Igralec
-            type: string
-          - name: minute
-            label: Minuta zadetka
-            type: number
-          - name: team_side
-            label: Ekipa
+            label: Igralec NK Serdica
             type: select
             options:
               values:
-                - home
-                - away
+                - Anej Svetanič
+                - Rok Rogač
+                - Anej Kranclbinder
+                - Alan Jurij Husar
+                - Miran Cener
+                - Davorin Sampl
+                - Florian Ratko
+                - Andrej Horvat
+                - Taiy Gyergyek
+                - Denis Kočiš
+                - Tino Bedič
+                - Aleš Svetanič
+                - Jakob Rojko
+                - Leon Sukič
+                - Mitja Kovač
+                - Niko Škrobar
+                - Amadej Horvat
+                - Adel Kramberger
+                - Aljoša Uhan
+                - Vid Benjamin Kranjc
+                - Jožek Šarkezi
+          - name: minute
+            label: Minuta zadetka (neobvezno)
+            type: number
       - name: cards
-        label: Kartoni
+        label: Kartoni NK Serdica
         type: object
         list: true
         fields:
           - name: player
-            label: Igralec
-            type: string
+            label: Igralec NK Serdica
+            type: select
+            options:
+              values:
+                - Anej Svetanič
+                - Rok Rogač
+                - Anej Kranclbinder
+                - Alan Jurij Husar
+                - Miran Cener
+                - Davorin Sampl
+                - Florian Ratko
+                - Andrej Horvat
+                - Taiy Gyergyek
+                - Denis Kočiš
+                - Tino Bedič
+                - Aleš Svetanič
+                - Jakob Rojko
+                - Leon Sukič
+                - Mitja Kovač
+                - Niko Škrobar
+                - Amadej Horvat
+                - Adel Kramberger
+                - Aljoša Uhan
+                - Vid Benjamin Kranjc
+                - Jožek Šarkezi
           - name: card_type
             label: Vrsta kartona
             type: select
@@ -185,15 +215,8 @@ content:
                 - Rumeni karton
                 - Rdeči karton
           - name: minute
-            label: Minuta
+            label: Minuta kartona (neobvezno)
             type: number
-          - name: team_side
-            label: Ekipa
-            type: select
-            options:
-              values:
-                - home
-                - away
       - name: events
         label: Drugi dogodki
         type: object
