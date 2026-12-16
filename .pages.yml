@@ -47,6 +47,29 @@ content:
         type: string
       - name: photo
         type: image
+      - name: statistics
+        label: Statistika po sezonah
+        type: object
+        list: true
+        fields:
+          - name: season
+            label: Sezona
+            type: string
+          - name: appearances
+            label: Odigrane tekme
+            type: number
+          - name: goals
+            label: Zadetki
+            type: number
+          - name: yellow_cards
+            label: Rumeni kartoni
+            type: number
+          - name: red_cards
+            label: Rdeči kartoni
+            type: number
+          - name: own_goals
+            label: Avtogoli
+            type: number
   - name: standings
     label: Standings
     type: file
