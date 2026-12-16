@@ -7,6 +7,12 @@ content:
     type: file
     path: data/history.json
     fields:
+      - name: section_heading
+        label: Naslov rubrike
+        type: string
+      - name: section_subtitle
+        label: Podnaslov rubrike
+        type: string
       - name: foundation_year
         label: Leto ustanovitve
         type: number
