@@ -2,6 +2,34 @@ media:
   input: assets
   output: /assets
 content:
+  - name: history
+    label: Zgodovina
+    type: file
+    path: data/history.json
+    fields:
+      - name: foundation_year
+        label: Leto ustanovitve
+        type: number
+      - name: intro_title
+        label: Naslov zgodbe
+        type: string
+      - name: intro_text
+        label: Besedilo zgodovine
+        type: string
+      - name: achievements
+        label: Klubski dosežki
+        type: object
+        list: true
+        fields:
+          - name: year
+            label: Leto
+            type: number
+          - name: title
+            label: Dosežek
+            type: string
+          - name: description
+            label: Opis
+            type: string
   - name: management
     label: Management
     type: file
