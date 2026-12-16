@@ -130,6 +130,15 @@ content:
       - name: date
         label: Datum tekme
         type: string
+      - name: time
+        label: Ura tekme
+        type: string
+      - name: venue
+        label: Prizorišče
+        type: string
+      - name: season
+        label: Sezona (npr. 2026/27)
+        type: string
       - name: home
         label: Domača ekipa
         type: string
@@ -242,3 +251,96 @@ content:
           - name: note
             label: Opomba
             type: string
+
+
+  - name: gallery
+    label: Galerija fotografij
+    type: file
+    path: data/gallery.json
+    list: true
+    fields:
+      - name: title
+        label: Naslov fotografije
+        type: string
+      - name: category
+        label: Kategorija
+        type: string
+      - name: date
+        label: Datum (neobvezno)
+        type: string
+      - name: image
+        label: Fotografija
+        type: image
+      - name: description
+        label: Opis
+        type: string
+  - name: sponsors
+    label: Pokrovitelji in partnerji
+    type: file
+    path: data/sponsors.json
+    list: true
+    fields:
+      - name: name
+        label: Ime pokrovitelja
+        type: string
+      - name: category
+        label: Vrsta sodelovanja
+        type: string
+      - name: logo
+        label: Logotip
+        type: image
+      - name: website
+        label: Spletna stran
+        type: string
+      - name: description
+        label: Opis (neobvezno)
+        type: string
+      - name: order
+        label: Vrstni red
+        type: number
+  - name: seasons
+    label: Arhiv sezon
+    type: file
+    path: data/seasons.json
+    list: true
+    fields:
+      - name: year
+        label: Leto
+        type: number
+      - name: competition
+        label: Tekmovanje
+        type: string
+      - name: achievement
+        label: Dosežek ali naslov
+        type: string
+      - name: description
+        label: Opis sezone
+        type: string
+      - name: matches
+        label: Arhivske tekme
+        type: object
+        list: true
+        fields:
+          - name: date
+            label: Datum
+            type: string
+          - name: home
+            label: Domača ekipa
+            type: string
+          - name: away
+            label: Gostujoča ekipa
+            type: string
+          - name: score
+            label: Rezultat
+            type: string
+      - name: top_scorers
+        label: Najboljši strelci sezone
+        type: object
+        list: true
+        fields:
+          - name: player
+            label: Igralec
+            type: string
+          - name: goals
+            label: Zadetki
+            type: number
