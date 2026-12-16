@@ -373,3 +373,20 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
   .gallery-image-wrap{height:210px}
   .club-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+
+/* Logotipi pokroviteljev: sivine in barvni učinek ob preletu */
+.sponsor-logo img{
+  filter:grayscale(100%);
+  transform:scale(1);
+  transform-origin:center;
+  transition:filter .28s ease,transform .28s ease;
+}
+.sponsor-card:hover .sponsor-logo img,
+.sponsor-logo:focus-visible img{
+  filter:grayscale(0%);
+  transform:scale(1.12);
+}
+@media(prefers-reduced-motion:reduce){
+  .sponsor-logo img{transition:none}
+}
