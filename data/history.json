@@ -4,14 +4,44 @@
   "intro_text": "NK Serdica je bil ustanovljen leta 1974. Klubsko zgodbo gradijo pripadnost, prostovoljno delo in ljubezen do nogometa.",
   "achievements": [
     {
+      "year": 1995,
+      "title": "16-finala Pokala Slovenije",
+      "description": ""
+    },
+    {
+      "year": 2005,
+      "title": "Otvoritev novega igrišča",
+      "description": ""
+    },
+    {
+      "year": 2009,
+      "title": "Vgradnja namakalnega sistema",
+      "description": ""
+    },
+    {
       "year": 2014,
       "title": "Prvaki 1. MNL Murska Sobota",
       "description": "Prvo zabeleženo klubsko prvenstvo v tej predstavitvi."
     },
     {
+      "year": 2021,
+      "title": "Začetek gradnje novih garderob",
+      "description": ""
+    },
+    {
       "year": 2023,
       "title": "Prvaki 1. MNL Murska Sobota",
       "description": "Drugi naslov prvaka v 1. MNL Murska Sobota."
+    },
+    {
+      "year": 2023,
+      "title": "16-tina finala Pokala Pivovarne Union",
+      "description": ""
+    },
+    {
+      "year": 2025,
+      "title": "Uporabno dovoljenje za nove garderobe",
+      "description": ""
     }
   ],
   "section_heading": "ZGODBA, KI TRAJA OD 1974.",
