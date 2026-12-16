@@ -390,3 +390,41 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 @media(prefers-reduced-motion:reduce){
   .sponsor-logo img{transition:none}
 }
+
+
+/* Povezava na vrh ob vsakem naslovu rubrike */
+.section-heading-row{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 36px;
+  column-gap:12px;
+  align-items:start;
+}
+.section-heading-row>.page-accordion{min-width:0}
+.section-top-link{
+  display:grid;
+  place-items:center;
+  width:36px;
+  height:36px;
+  margin-top:2px;
+  border:1px solid #d8d8d8;
+  border-radius:50%;
+  background:#fff;
+  color:var(--red);
+  font-size:23px;
+  font-weight:700;
+  line-height:1;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+}
+.section-top-link:hover,
+.section-top-link:focus-visible{
+  background:var(--red);
+  color:#fff;
+  border-color:var(--red);
+  transform:translateY(-2px);
+  outline:none;
+}
+@media(max-width:760px){
+  .section-heading-row{grid-template-columns:minmax(0,1fr) 32px;column-gap:8px}
+  .section-top-link{width:32px;height:32px;font-size:21px;margin-top:0}
+}
