@@ -65,7 +65,33 @@
     "round": 9,
     "date": "17. 10. 2026",
     "home": "Roma",
-    "away": "Serdica Kl. Šinko"
+    "away": "Serdica Kl. Šinko",
+    "home_goals": 3,
+    "away_goals": 2,
+    "scorers": [
+      {
+        "player": "Anej Svetanič"
+      },
+      {
+        "player": "Jožek Šarkezi"
+      },
+      {
+        "player": "Jožek Šarkezi"
+      },
+      {
+        "player": "Taiy Gyergyek"
+      }
+    ],
+    "cards": [
+      {
+        "player": "Jožek Šarkezi",
+        "card_type": "Rumeni karton"
+      },
+      {
+        "player": "Davorin Sampl",
+        "card_type": "Rumeni karton"
+      }
+    ]
   },
   {
     "round": 10,
