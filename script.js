@@ -37,14 +37,53 @@ async function loadContent(){
 
   const matchesList=document.getElementById('matches-list');
   if(matchesList&&Array.isArray(matches)){
-    matchesList.innerHTML=matches.slice().reverse().map(match=>{
-      const scoreText = match.score || (Number.isFinite(Number(match.home_goals)) && Number.isFinite(Number(match.away_goals)) && match.home_goals !== undefined && match.away_goals !== undefined ? `${match.home_goals}:${match.away_goals}` : '');
-      if(!scoreText) return `<div class="match-row"><span class="match-date">${escapeHtml(match.date||'')}</span><span class="match-teams">${escapeHtml(match.home||'')}<br>${escapeHtml(match.away||'')}</span><strong class="match-score">–</strong></div>`;
-      const score=String(scoreText).split(':').map(Number);
-      const isHome=String(match.home||'').toLowerCase().includes('serdica');
-      const gf=isHome?score[0]:score[1], ga=isHome?score[1]:score[0];
-      const outcome=gf>ga?'win':gf===ga?'draw':'loss';
-      return `<div class="match-row ${outcome}"><span class="match-date">${escapeHtml(match.date||'')}</span><span class="match-teams">${escapeHtml(match.home||'')}<br>${escapeHtml(match.away||'')}</span><strong class="match-score">${escapeHtml(scoreText)}</strong></div>`;
+    const rounds=new Map();
+    matches.forEach(match=>{
+      const roundNumber=Number(match.round);
+      const roundKey=Number.isFinite(roundNumber)&&roundNumber>0?roundNumber:'other';
+      if(!rounds.has(roundKey)) rounds.set(roundKey,[]);
+      rounds.get(roundKey).push(match);
+    });
+
+    const orderedRounds=[...rounds.entries()].sort((a,b)=>{
+      if(a[0]==='other') return 1;
+      if(b[0]==='other') return -1;
+      return Number(b[0])-Number(a[0]);
+    });
+
+    matchesList.innerHTML=orderedRounds.map(([round,roundMatches])=>{
+      const title=round==='other'?'DODATNE TEKME':`${round}. TEKMOVALNI KROG`;
+      const rows=roundMatches.map(match=>{
+        const scoreText=match.score || (
+          match.home_goals!==undefined && match.away_goals!==undefined
+            ? `${match.home_goals}:${match.away_goals}`
+            : ''
+        );
+
+        if(!scoreText){
+          return `<div class="match-row">
+            <span class="match-date">${escapeHtml(match.date||'')}</span>
+            <span class="match-teams">${escapeHtml(match.home||'')}<br>${escapeHtml(match.away||'')}</span>
+            <strong class="match-score">–</strong>
+          </div>`;
+        }
+
+        const score=String(scoreText).split(':').map(Number);
+        const isHome=String(match.home||'').toLowerCase().includes('serdica');
+        const gf=isHome?score[0]:score[1], ga=isHome?score[1]:score[0];
+        const outcome=gf>ga?'win':gf===ga?'draw':'loss';
+
+        return `<div class="match-row ${outcome}">
+          <span class="match-date">${escapeHtml(match.date||'')}</span>
+          <span class="match-teams">${escapeHtml(match.home||'')}<br>${escapeHtml(match.away||'')}</span>
+          <strong class="match-score">${escapeHtml(scoreText)}</strong>
+        </div>`;
+      }).join('');
+
+      return `<section class="match-round-group">
+        <h3 class="match-round-heading">${escapeHtml(title)}</h3>
+        <div class="match-round-games">${rows}</div>
+      </section>`;
     }).join('');
   }
 
