@@ -10,13 +10,14 @@ async function loadContent(){
     }
   };
 
-  const [s,n,r,m,matches,h] = await Promise.all([
+  const [s,n,r,m,matches,h,officialStandings] = await Promise.all([
     readJson('data/settings.json', {}),
     readJson('data/news.json', []),
     readJson('data/roster.json', []),
     readJson('data/management.json', {}),
     readJson('data/matches.json', []),
-    readJson('data/history.json', {})
+    readJson('data/history.json', {}),
+    readJson('data/standings.json', [])
   ]);
 
   const set=(id,value)=>{const el=document.getElementById(id);if(el&&value)el.textContent=value};
