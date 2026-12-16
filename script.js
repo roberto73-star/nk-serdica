@@ -90,7 +90,33 @@ async function loadContent(){
     squad.innerHTML=players.length?players.map(player=>{
       const name=(player.first_name||'')+' '+(player.last_name||'');
       const photo=player.photo? `<img src="${escapeHtml(player.photo)}" alt="${escapeHtml(name.trim())}" loading="lazy" onerror="this.remove()">` : '';
-      return `<article class="player-card"><div class="player-photo">${photo}<span class="player-number">${escapeHtml(player.number||'')}</span></div><div class="player-info"><small>${escapeHtml(player.position||'ČLAN')}</small><h3>${escapeHtml(name.trim())}</h3></div></article>`;
+      const statistics=Array.isArray(player.statistics)?player.statistics:[];
+      const statisticRows=statistics
+        .slice()
+        .sort((a,b)=>String(b.season||'').localeCompare(String(a.season||''),'sl'))
+        .map(stat=>`<tr>
+          <td>${escapeHtml(stat.season||'')}</td>
+          <td>${escapeHtml(stat.appearances??0)}</td>
+          <td>${escapeHtml(stat.goals??0)}</td>
+          <td>${escapeHtml(stat.yellow_cards??0)}</td>
+          <td>${escapeHtml(stat.red_cards??0)}</td>
+          <td>${escapeHtml(stat.own_goals??0)}</td>
+        </tr>`).join('');
+      const statisticsHtml=`<details class="player-stats">
+        <summary>Statistika po sezonah</summary>
+        <div class="player-stats-table-wrap">${statistics.length?`<table>
+          <thead><tr>
+            <th>Sezona</th>
+            <th><abbr title="Odigrane tekme">Tekme</abbr></th>
+            <th>Zadetki</th>
+            <th><abbr title="Rumeni kartoni">Rumeni</abbr></th>
+            <th><abbr title="Rdeči kartoni">Rdeči</abbr></th>
+            <th>Avtogoli</th>
+          </tr></thead>
+          <tbody>${statisticRows}</tbody>
+        </table>`:'<p class="stats-empty">Statistika še ni vnesena.</p>'}</div>
+      </details>`;
+      return `<article class="player-card"><div class="player-photo">${photo}<span class="player-number">${escapeHtml(player.number||'')}</span></div><div class="player-info"><small>${escapeHtml(player.position||'ČLAN')}</small><h3>${escapeHtml(name.trim())}</h3></div>${statisticsHtml}</article>`;
     }).join(''):'<div class="squad-empty">Seznam igralcev trenutno ni na voljo.</div>';
   }
 }
