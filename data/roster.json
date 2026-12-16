@@ -107,5 +107,12 @@
     "first_name": "Jožek",
     "last_name": "Šarkezi",
     "number": "21"
+  },
+  {
+    "first_name": "Aleks",
+    "last_name": "Ropoša",
+    "number": "",
+    "position": "",
+    "statistics": []
   }
 ]
