@@ -306,4 +306,62 @@ document.getElementById('year').textContent=new Date().getFullYear();
 const toggle=document.querySelector('.menu-toggle'),nav=document.getElementById('main-nav');
 toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+
+// Spustne rubrike na glavni strani.
+function setupSectionAccordions(){
+  const sectionIds=['klub','ekipa','zgodovina','vodstvo','rezultati','lestvica','strelci','novice','tekmovanje'];
+  sectionIds.forEach(id=>{
+    const section=document.getElementById(id);
+    const heading=section?.querySelector('.section-head');
+    if(!section||!heading) return;
+
+    const parent=heading.parentNode;
+    const details=document.createElement('details');
+    details.className='page-accordion';
+    const summary=document.createElement('summary');
+    summary.className=heading.className;
+    while(heading.firstChild) summary.appendChild(heading.firstChild);
+    details.appendChild(summary);
+    parent.insertBefore(details,heading);
+    parent.removeChild(heading);
+    while(details.nextSibling) details.appendChild(details.nextSibling);
+
+    section.classList.add('accordion-collapsed');
+    details.addEventListener('toggle',()=>{
+      section.classList.toggle('accordion-collapsed',!details.open);
+    });
+  });
+
+  // Tudi Kontakt ima zložljiv naslov in vsebino.
+  const contact=document.getElementById('kontakt');
+  const contactInner=contact?.querySelector('.contact-inner');
+  if(contact&&contactInner){
+    const heading=contactInner.firstElementChild;
+    const info=contactInner.querySelector('.contact-info');
+    if(heading&&info){
+      const details=document.createElement('details');
+      details.className='page-accordion contact-accordion';
+      const summary=document.createElement('summary');
+      while(heading.firstChild) summary.appendChild(heading.firstChild);
+      details.append(summary,info);
+      contactInner.replaceChildren(details);
+      contact.classList.add('accordion-collapsed');
+      details.addEventListener('toggle',()=>{
+        contact.classList.toggle('accordion-collapsed',!details.open);
+      });
+    }
+  }
+
+  // Navigacija in notranje povezave samodejno odprejo ciljno rubriko.
+  document.querySelectorAll('a[href^="#"]').forEach(link=>{
+    link.addEventListener('click',()=>{
+      const id=link.getAttribute('href').slice(1);
+      const target=document.getElementById(id);
+      const accordion=target?.querySelector('.page-accordion');
+      if(accordion) accordion.open=true;
+    });
+  });
+}
+
+setupSectionAccordions();
 loadContent();
