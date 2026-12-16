@@ -240,3 +240,21 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
   .player-dialog-info h2{font-size:38px;margin-bottom:22px}
   .player-dialog-close{right:10px;top:10px;width:36px;height:36px}
 }
+
+
+/* Player profile links in tables and match events */
+.player-inline-link{
+  display:inline;
+  font-family:inherit;
+  font-size:inherit;
+  font-weight:700;
+  line-height:inherit;
+  text-transform:none;
+  vertical-align:baseline;
+  color:inherit;
+  border-bottom:1px dotted #999;
+}
+.player-inline-link:hover,.player-inline-link:focus-visible{
+  color:var(--red);
+  border-bottom-color:var(--red);
+}
