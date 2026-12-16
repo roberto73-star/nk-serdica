@@ -88,3 +88,8 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 .scorers-table td.scorer-goals{font-family:"Barlow Condensed",sans-serif;font-size:22px;font-weight:900;color:var(--red)}
 .scorers-table tbody tr td:first-child{color:#999;font-weight:800}
 @media(max-width:600px){.scorers-toolbar{justify-content:space-between;margin-top:-4px}.scorers-toolbar select{min-width:145px;max-width:60%}}
+
+
+/* CMS-managed history section */
+.history-achievements{display:contents}
+.achievement-detail{font-size:11px;line-height:1.6;color:#aaa;margin:0}
