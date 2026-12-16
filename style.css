@@ -59,3 +59,18 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 .standings-table td:last-child{font-weight:900;color:#fff}
 .light-note{color:#999}
 @media(max-width:760px){.matches-list{grid-template-columns:1fr}.match-row{grid-template-columns:75px 1fr 60px;padding:13px}.standings-section{padding:65px 0}}
+
+
+/* Player statistics by season */
+.player-stats{background:#fff;border-top:1px solid #eee;padding:0 14px 14px}
+.player-stats summary{cursor:pointer;list-style:none;padding:13px 0;font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#222}
+.player-stats summary::-webkit-details-marker{display:none}
+.player-stats summary:after{content:"＋";float:right;color:var(--red);font-size:14px;line-height:10px}
+.player-stats[open] summary:after{content:"−"}
+.player-stats-table-wrap{overflow-x:auto}
+.player-stats table{width:100%;min-width:430px;border-collapse:collapse;font-size:10px;text-align:center}
+.player-stats th{padding:9px 5px;background:#f4f4f2;color:#555;font-weight:800;white-space:nowrap}
+.player-stats td{padding:9px 5px;border-bottom:1px solid #eee;white-space:nowrap}
+.player-stats td:first-child{text-align:left;font-weight:800;color:#111}
+.player-stats abbr{text-decoration:none;cursor:help}
+.stats-empty{font-size:11px;color:#888;line-height:1.6;margin:0;padding:9px 0 4px}
