@@ -78,6 +78,63 @@ async function loadContent(){
     if(note) note.textContent=`Samodejni izračun iz ${ranking.reduce((sum,t)=>sum+t.played,0)/2} vnesenih tekem. Za uradno popolno lestvico morajo biti vneseni rezultati vseh tekem lige.`;
   }
 
+  // Klubska lestvica strelcev se izračuna iz statistike posameznih igralcev.
+  const scorerSelect=document.getElementById('scorer-season');
+  const scorersBody=document.getElementById('scorers-body');
+  const scorersNote=document.getElementById('scorers-note');
+  if(scorerSelect&&scorersBody){
+    const players=Array.isArray(r)?r:[];
+    const seasons=[...new Set(players.flatMap(player=>
+      (Array.isArray(player.statistics)?player.statistics:[])
+        .map(stat=>String(stat.season||'').trim())
+        .filter(Boolean)
+    ))].sort((a,b)=>b.localeCompare(a,'sl'));
+    scorerSelect.innerHTML='<option value="all">Vse sezone</option>'+seasons.map(season=>
+      `<option value="${escapeHtml(season)}">${escapeHtml(season)}</option>`
+    ).join('');
+
+    const renderScorers=()=>{
+      const selectedSeason=scorerSelect.value;
+      const ranking=players.map(player=>{
+        const playerStats=Array.isArray(player.statistics)?player.statistics:[];
+        const goals=playerStats.reduce((sum,stat)=>{
+          if(selectedSeason!=='all'&&String(stat.season||'').trim()!==selectedSeason) return sum;
+          const value=Number(stat.goals??0);
+          return sum+(Number.isFinite(value)&&value>0?value:0);
+        },0);
+        return {
+          name:((player.first_name||'')+' '+(player.last_name||'')).trim(),
+          number:player.number||'',
+          goals
+        };
+      }).filter(player=>player.name&&player.goals>0)
+        .sort((a,b)=>b.goals-a.goals || Number(a.number||0)-Number(b.number||0) || a.name.localeCompare(b.name,'sl'));
+
+      if(!ranking.length){
+        scorersBody.innerHTML='<tr><td colspan="4">Za izbrano obdobje še ni vnesenih zadetkov.</td></tr>';
+        if(scorersNote) scorersNote.textContent=selectedSeason==='all'
+          ? 'Vnesi zadetke pri igralcih v rubriki Ekipa → Statistika po sezonah. Lestvica se bo nato izračunala samodejno.'
+          : `Za sezono ${escapeHtml(selectedSeason)} še ni vnesenih zadetkov.`;
+        return;
+      }
+
+      scorersBody.innerHTML=ranking.map((player,index)=>
+        `<tr class="${index===0?'top-scorer-row':''}">
+          <td>${index+1}</td>
+          <td>${escapeHtml(player.name)}</td>
+          <td>${escapeHtml(player.number)}</td>
+          <td class="scorer-goals">${player.goals}</td>
+        </tr>`
+      ).join('');
+      if(scorersNote) scorersNote.textContent=selectedSeason==='all'
+        ? `Razvrstitev po skupnem številu vnesenih zadetkov iz vseh sezon. Prikazanih igralcev: ${ranking.length}.`
+        : `Razvrstitev po zadetkih v sezoni ${escapeHtml(selectedSeason)}. Prikazanih igralcev: ${ranking.length}.`;
+    };
+
+    scorerSelect.addEventListener('change',renderScorers);
+    renderScorers();
+  }
+
   const management=document.getElementById('management-content');
   if(management&&m){
     const groups=[['Vodstvo kluba',m.leadership||[]],['Izvršni odbor',m.executive_committee||[]],['Strokovni štab',m.coaching||[]]];
