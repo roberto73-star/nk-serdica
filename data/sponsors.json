@@ -6,10 +6,15 @@
   {
     "name": "Estrihi Mario, Marjan Vidonja s.p.",
     "logo": "/assets/mario.jpg",
-    "order": 1
+    "order": 2
   },
   {
     "name": "Gasilko bar, Petina Gyergyek, s.p.",
     "logo": "/assets/gb.png"
+  },
+  {
+    "name": "Kleparstvo krovstvo Šinko",
+    "logo": "/assets/sinko-276x300.png",
+    "website": "1"
   }
 ]
