@@ -508,7 +508,7 @@ async function loadContent(){
       const points=wins*3+draws;
       const metrics=[
         ['Odigrane tekme',played.length],
-        ['Zm age'.replace(' ',''),wins],
+        ['Zmage',wins],
         ['Neodločeno',draws],
         ['Porazi',losses],
         ['Točke',points],
