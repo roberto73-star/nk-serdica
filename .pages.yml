@@ -152,7 +152,23 @@ content:
             type: select
             options:
               values:
+                - Anej Krancelbinder
+                - Alan Jurij Husar
+                - Jakob Rojko
+                - Mihael Čerpnjak
+                - Andrej Horvat
+                - Taiy Gyergyek
                 - Anej Svetanič
+                - Jožek Šarkezi
+                - Matija Šinko
+                - David Gergar
+                - Stanko Čerpnjak
+                - Davorin Sampl
+                - Aljoša Uhan
+                - Florian Ratko
+                - Denis Kočiš
+                - Aleš Svetanič
+                - Aleks Ropoša
                 - Rok Rogač
                 - Anej Kranclbinder
                 - Alan Jurij Husar
@@ -187,7 +203,23 @@ content:
             type: select
             options:
               values:
+                - Anej Krancelbinder
+                - Alan Jurij Husar
+                - Jakob Rojko
+                - Mihael Čerpnjak
+                - Andrej Horvat
+                - Taiy Gyergyek
                 - Anej Svetanič
+                - Jožek Šarkezi
+                - Matija Šinko
+                - David Gergar
+                - Stanko Čerpnjak
+                - Davorin Sampl
+                - Aljoša Uhan
+                - Florian Ratko
+                - Denis Kočiš
+                - Aleš Svetanič
+                - Aleks Ropoša
                 - Rok Rogač
                 - Anej Kranclbinder
                 - Alan Jurij Husar
