@@ -124,7 +124,11 @@
     "away": "Tromejnik Kuzma",
     "home_goals": 1,
     "away_goals": 2,
-    "scorers": []
+    "scorers": [
+      {
+        "player": "Aleks Ropoša"
+      }
+    ]
   },
   {
     "round": 11,
