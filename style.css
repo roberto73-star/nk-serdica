@@ -194,3 +194,49 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
   .contact-accordion>summary::after{width:31px;height:31px;right:0}
   .contact-accordion[open]>summary{margin-bottom:28px}
 }
+
+
+/* Player profile popup */
+.player-name-button{
+  appearance:none;border:0;padding:0;margin:0;background:transparent;color:#111;
+  font:inherit;font-family:"Barlow Condensed",sans-serif;font-size:inherit;
+  font-weight:inherit;line-height:inherit;text-align:left;text-transform:uppercase;
+  cursor:pointer;border-bottom:2px solid transparent;transition:color .15s ease,border-color .15s ease
+}
+.player-name-button:hover,.player-name-button:focus-visible{color:var(--red);border-bottom-color:var(--red);outline:none}
+.player-dialog{
+  width:min(980px,calc(100% - 32px));max-width:none;max-height:calc(100% - 32px);
+  padding:0;border:0;border-radius:5px;background:transparent;color:var(--ink);
+  overflow:visible
+}
+.player-dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(3px)}
+.player-dialog-inner{position:relative;max-height:calc(100vh - 32px);overflow-y:auto;background:#fff;box-shadow:0 24px 80px #0008}
+.player-dialog-close{
+  position:absolute;z-index:2;right:13px;top:13px;width:40px;height:40px;
+  border:0;border-radius:50%;background:#111;color:#fff;font-size:29px;
+  line-height:1;cursor:pointer
+}
+.player-dialog-close:hover{background:var(--red)}
+.player-dialog-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:0;min-height:420px}
+.player-dialog-photo{display:flex;align-items:center;justify-content:center;min-width:0;min-height:420px;padding:24px;background:#111}
+.player-dialog-photo img{display:block;width:100%;height:auto;max-height:calc(100vh - 80px);object-fit:contain;object-position:center}
+.player-dialog-no-photo{display:grid;place-items:center;min-height:260px;color:#aaa;font-size:13px;text-align:center}
+.player-dialog-info{min-width:0;padding:62px 30px 30px}
+.player-dialog-kicker{margin:0 0 10px;color:var(--red);font-size:10px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}
+.player-dialog-info h2{margin:0 0 28px;color:#111;font-family:"Barlow Condensed",Impact,sans-serif;font-size:clamp(34px,5vw,58px);line-height:.95;text-transform:uppercase}
+.player-dialog-info h3{margin:0 0 14px;font-family:"Barlow Condensed",sans-serif;font-size:25px;text-transform:uppercase}
+.player-dialog-table-wrap{width:100%;overflow-x:auto}
+.player-dialog-table{width:100%;min-width:490px;border-collapse:collapse;font-size:11px;text-align:center}
+.player-dialog-table th{padding:10px 7px;background:#f1f1ef;color:#555;font-weight:800;white-space:nowrap}
+.player-dialog-table td{padding:11px 7px;border-bottom:1px solid #e8e8e8;white-space:nowrap}
+.player-dialog-table td:first-child{text-align:left;font-weight:800;color:#111}
+@media(max-width:700px){
+  .player-dialog{width:calc(100% - 22px);max-height:calc(100% - 22px)}
+  .player-dialog-inner{max-height:calc(100vh - 22px)}
+  .player-dialog-layout{grid-template-columns:1fr}
+  .player-dialog-photo{min-height:0;padding:18px 54px 18px 18px}
+  .player-dialog-photo img{width:auto;max-width:100%;height:auto;max-height:40vh}
+  .player-dialog-info{padding:24px 20px 25px}
+  .player-dialog-info h2{font-size:38px;margin-bottom:22px}
+  .player-dialog-close{right:10px;top:10px;width:36px;height:36px}
+}
