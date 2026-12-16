@@ -286,10 +286,6 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 }
 .player-number{z-index:2}
 
-/* Kompaktnejša navigacija za dodatne rubrike */
-.nav{height:auto;min-height:86px;padding-top:10px;padding-bottom:10px}
-.nav nav{display:flex;gap:12px 16px;max-width:870px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
-.nav nav a{font-size:10px;letter-spacing:.07em}
 
 
 /* Dodatne klubske rubrike: koledar, statistika, galerija, arhiv in pokrovitelji */
