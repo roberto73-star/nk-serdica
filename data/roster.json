@@ -1,19 +1,7 @@
 [
   {
     "first_name": "Anej",
-    "last_name": "Svetanič",
-    "number": "1",
-    "photo": "/assets/players/01-anej-svetanic.webp"
-  },
-  {
-    "first_name": "Rok",
-    "last_name": "Rogač",
-    "number": "2",
-    "photo": "/assets/players/02-rok-rogac.webp"
-  },
-  {
-    "first_name": "Anej",
-    "last_name": "Kranclbinder",
+    "last_name": "Krancelbinder",
     "number": "3"
   },
   {
@@ -22,18 +10,13 @@
     "number": "4"
   },
   {
-    "first_name": "Miran",
-    "last_name": "Cener",
-    "number": "5"
-  },
-  {
-    "first_name": "Davorin",
-    "last_name": "Sampl",
+    "first_name": "Jakob",
+    "last_name": "Rojko",
     "number": "6"
   },
   {
-    "first_name": "Florian",
-    "last_name": "Ratko",
+    "first_name": "Mihael",
+    "last_name": "Čerpnjak",
     "number": "7"
   },
   {
@@ -48,48 +31,34 @@
     "photo": "/assets/players/09-taiy-gyergyek.webp"
   },
   {
-    "first_name": "Denis",
-    "last_name": "Kočiš",
-    "number": "10"
+    "first_name": "Anej",
+    "last_name": "Svetanič",
+    "number": "10",
+    "photo": "/assets/players/01-anej-svetanic.webp"
   },
   {
-    "first_name": "Tino",
-    "last_name": "Bedič",
+    "first_name": "Jožek",
+    "last_name": "Šarkezi",
     "number": "11"
   },
   {
-    "first_name": "Aleš",
-    "last_name": "Svetanič",
-    "number": "12"
-  },
-  {
-    "first_name": "Jakob",
-    "last_name": "Rojko",
-    "number": "13"
-  },
-  {
-    "first_name": "Leon",
-    "last_name": "Sukič",
+    "first_name": "Matija",
+    "last_name": "Šinko",
     "number": "14"
   },
   {
-    "first_name": "Mitja",
-    "last_name": "Kovač",
+    "first_name": "David",
+    "last_name": "Gergar",
     "number": "15"
   },
   {
-    "first_name": "Niko",
-    "last_name": "Škrobar",
+    "first_name": "Stanko",
+    "last_name": "Čerpnjak",
     "number": "16"
   },
   {
-    "first_name": "Amadej",
-    "last_name": "Horvat",
-    "number": "17"
-  },
-  {
-    "first_name": "Adel",
-    "last_name": "Kramberger",
+    "first_name": "Davorin",
+    "last_name": "Sampl",
     "number": "18"
   },
   {
@@ -98,15 +67,20 @@
     "number": "19"
   },
   {
-    "first_name": "Vid Benjamin",
-    "last_name": "Kranjc",
-    "number": "20",
-    "photo": "/assets/players/20-vid-benjamin-kranjc.webp"
+    "first_name": "Florian",
+    "last_name": "Ratko",
+    "number": "20"
   },
   {
-    "first_name": "Jožek",
-    "last_name": "Šarkezi",
+    "first_name": "Denis",
+    "last_name": "Kočiš",
     "number": "21"
+  },
+  {
+    "first_name": "Aleš",
+    "last_name": "Svetanič",
+    "number": "86",
+    "position": "VRATAR"
   },
   {
     "first_name": "Aleks",
