@@ -173,6 +173,7 @@ content:
                 - Aljoša Uhan
                 - Vid Benjamin Kranjc
                 - Jožek Šarkezi
+                - Aleks Ropoša
           - name: minute
             label: Minuta zadetka (neobvezno)
             type: number
@@ -207,6 +208,7 @@ content:
                 - Aljoša Uhan
                 - Vid Benjamin Kranjc
                 - Jožek Šarkezi
+                - Aleks Ropoša
           - name: card_type
             label: Vrsta kartona
             type: select
