@@ -104,3 +104,31 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 .match-round-games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}
 .match-round-games .match-row{margin:0;background:#f7f7f6}
 @media(max-width:760px){.match-round-games{grid-template-columns:1fr;padding:8px}.match-round-heading{font-size:19px}}
+
+
+/* Expandable match details and event timeline */
+.match-round-games .match-details{background:#f7f7f6;border:1px solid #ececec;min-width:0}
+.match-round-games .match-details[open]{background:#fff;border-color:#ddd}
+.match-round-games .match-details summary.match-row{display:grid;grid-template-columns:92px minmax(0,1fr) 76px 22px;align-items:center;gap:12px;padding:15px 14px;cursor:pointer;list-style:none;transition:background .15s ease}
+.match-round-games .match-details summary.match-row::-webkit-details-marker{display:none}
+.match-round-games .match-details summary.match-row::marker{content:""}
+.match-round-games .match-details summary.match-row:hover{background:#fff}
+.match-expand{font-size:17px;font-weight:700;color:var(--red);text-align:center;line-height:1}
+.match-details[open] .match-expand{transform:rotate(45deg)}
+.match-event-panel{padding:14px 18px 17px;border-top:1px solid #e8e8e8;background:#fff}
+.match-event-panel h4{margin:0 0 11px;font-family:"Barlow Condensed",sans-serif;font-size:19px;text-transform:uppercase;letter-spacing:.03em}
+.match-event-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.match-event{display:grid;grid-template-columns:45px 24px minmax(0,1fr);align-items:start;gap:9px;padding:8px 10px;background:#f7f7f6;border-left:3px solid #bbb}
+.match-event.goal{border-left-color:#23965a}
+.match-event.yellow-card{border-left-color:#e0b500}
+.match-event.red-card{border-left-color:var(--red)}
+.event-minute{font-size:11px;font-weight:800;color:#555;padding-top:2px}
+.event-icon{font-size:15px;line-height:1.2}
+.event-description{display:flex;flex-direction:column;gap:3px;min-width:0}
+.event-description strong{font-size:11px;color:#222}
+.event-description small{font-size:10px;color:#777;line-height:1.5;overflow-wrap:anywhere}
+.match-events-empty{margin:0;padding:10px 0;color:#888;font-size:11px;line-height:1.6}
+@media(max-width:760px){
+  .match-round-games .match-details summary.match-row{grid-template-columns:75px minmax(0,1fr) 60px 18px;gap:8px;padding:13px 10px}
+  .match-event-panel{padding:12px 12px 14px}
+}
