@@ -268,39 +268,75 @@ async function loadContent(){
   const squad=document.getElementById('squad-grid');
   if(squad){
     const players=Array.isArray(r)?r:[];
-    squad.innerHTML=players.length?players.map(player=>{
-      const name=(player.first_name||'')+' '+(player.last_name||'');
-      const photo=player.photo? `<img src="${escapeHtml(player.photo)}" alt="${escapeHtml(name.trim())}" loading="lazy" onerror="this.remove()">` : '';
-      const statistics=Array.isArray(player.statistics)?player.statistics:[];
-      const statisticRows=statistics
+    const playerDialog=document.getElementById('player-dialog');
+    const playerDialogContent=document.getElementById('player-dialog-content');
+    const closePlayerDialog=document.getElementById('player-dialog-close');
+
+    const makePlayerStats=(statistics)=>{
+      const sorted=(Array.isArray(statistics)?statistics:[])
         .slice()
-        .sort((a,b)=>String(b.season||'').localeCompare(String(a.season||''),'sl'))
-        .map(stat=>`<tr>
+        .sort((a,b)=>String(b.season||'').localeCompare(String(a.season||''),'sl'));
+      if(!sorted.length) return '<p class="stats-empty">Statistika igralca še ni vnesena.</p>';
+      return `<div class="player-dialog-table-wrap"><table class="player-dialog-table">
+        <thead><tr>
+          <th>Sezona</th><th>Tekme</th><th>Zadetki</th><th>Rumeni</th><th>Rdeči</th><th>Avtogoli</th>
+        </tr></thead>
+        <tbody>${sorted.map(stat=>`<tr>
           <td>${escapeHtml(stat.season||'')}</td>
           <td>${escapeHtml(stat.appearances??0)}</td>
           <td>${escapeHtml(stat.goals??0)}</td>
           <td>${escapeHtml(stat.yellow_cards??0)}</td>
           <td>${escapeHtml(stat.red_cards??0)}</td>
           <td>${escapeHtml(stat.own_goals??0)}</td>
-        </tr>`).join('');
-      const statisticsHtml=`<details class="player-stats">
-        <summary>Statistika po sezonah</summary>
-        <div class="player-stats-table-wrap">${statistics.length?`<table>
-          <thead><tr>
-            <th>Sezona</th>
-            <th><abbr title="Odigrane tekme">Tekme</abbr></th>
-            <th>Zadetki</th>
-            <th><abbr title="Rumeni kartoni">Rumeni</abbr></th>
-            <th><abbr title="Rdeči kartoni">Rdeči</abbr></th>
-            <th>Avtogoli</th>
-          </tr></thead>
-          <tbody>${statisticRows}</tbody>
-        </table>`:'<p class="stats-empty">Statistika še ni vnesena.</p>'}</div>
-      </details>`;
-      return `<article class="player-card"><div class="player-photo">${photo}<span class="player-number">${escapeHtml(player.number||'')}</span></div><div class="player-info"><small>${escapeHtml(player.position||'ČLAN')}</small><h3>${escapeHtml(name.trim())}</h3></div>${statisticsHtml}</article>`;
+        </tr>`).join('')}</tbody>
+      </table></div>`;
+    };
+
+    const openPlayerDialog=(player)=>{
+      if(!playerDialog||!playerDialogContent) return;
+      const name=((player.first_name||'')+' '+(player.last_name||'')).trim();
+      const photo=player.photo
+        ? `<img src="${escapeHtml(player.photo)}" alt="${escapeHtml(name)}">`
+        : '<div class="player-dialog-no-photo">Fotografija ni dodana.</div>';
+      playerDialogContent.innerHTML=`
+        <div class="player-dialog-layout">
+          <div class="player-dialog-photo">${photo}</div>
+          <div class="player-dialog-info">
+            <p class="player-dialog-kicker">${escapeHtml(player.position||'ČLAN')} · DRES ŠT. ${escapeHtml(player.number||'–')}</p>
+            <h2 id="player-dialog-title">${escapeHtml(name)}</h2>
+            <h3>Statistika po sezonah</h3>
+            ${makePlayerStats(player.statistics)}
+          </div>
+        </div>`;
+      playerDialog.showModal();
+    };
+
+    squad.innerHTML=players.length?players.map((player,index)=>{
+      const name=((player.first_name||'')+' '+(player.last_name||'')).trim();
+      const photo=player.photo
+        ? `<img src="${escapeHtml(player.photo)}" alt="${escapeHtml(name)}" loading="lazy" onerror="this.remove()">`
+        : '';
+      return `<article class="player-card">
+        <div class="player-photo">${photo}<span class="player-number">${escapeHtml(player.number||'')}</span></div>
+        <div class="player-info">
+          <small>${escapeHtml(player.position||'ČLAN')}</small>
+          <h3><button type="button" class="player-name-button" data-player-index="${index}" aria-haspopup="dialog">${escapeHtml(name)}</button></h3>
+        </div>
+      </article>`;
     }).join(''):'<div class="squad-empty">Seznam igralcev trenutno ni na voljo.</div>';
+
+    squad.addEventListener('click',event=>{
+      const button=event.target.closest('.player-name-button');
+      if(!button) return;
+      const player=players[Number(button.dataset.playerIndex)];
+      if(player) openPlayerDialog(player);
+    });
+
+    closePlayerDialog?.addEventListener('click',()=>playerDialog.close());
+    playerDialog?.addEventListener('click',event=>{
+      if(event.target===playerDialog) playerDialog.close();
+    });
   }
-}
 function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 document.getElementById('year').textContent=new Date().getFullYear();
 const toggle=document.querySelector('.menu-toggle'),nav=document.getElementById('main-nav');
