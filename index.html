@@ -15,7 +15,7 @@
       <a class="brand" href="#domov"><img src="assets/grb-nk-serdica.webp" alt="Grb NK Serdica"><span><b>NK SERDICA</b><small>OD LETA 1974</small></span></a>
       <button class="menu-toggle" aria-label="Odpri meni" aria-expanded="false">☰</button>
       <nav id="main-nav">
-        <a href="#domov">Domov</a><a href="#klub">Klub</a><a href="#ekipa">Ekipa</a><a href="#zgodovina">Zgodovina</a><a href="#vodstvo">Vodstvo</a><a href="#rezultati">Tekme</a><a href="#lestvica">Lestvica</a><a href="#novice">Novice</a><a href="#tekmovanje">Tekmovanje</a><a href="#kontakt">Kontakt</a>
+        <a href="#domov">Domov</a><a href="#klub">Klub</a><a href="#ekipa">Ekipa</a><a href="#zgodovina">Zgodovina</a><a href="#vodstvo">Vodstvo</a><a href="#rezultati">Tekme</a><a href="#lestvica">Lestvica</a><a href="#strelci">Strelci</a><a href="#novice">Novice</a><a href="#tekmovanje">Tekmovanje</a><a href="#kontakt">Kontakt</a>
       </nav>
     </div>
   </header>
@@ -82,6 +82,26 @@
       <div class="wrap"><div class="section-head light"><div><p class="eyebrow">1. MNL MURSKA SOBOTA</p><h2>LESTVICA <span>2026/27.</span></h2></div><p class="section-note">Samodejni izračun točk, zmag, remijev, porazov in gol-razlike.</p></div>
       <div class="table-wrap"><table class="standings-table"><thead><tr><th>#</th><th>Klub</th><th>T</th><th>Z</th><th>N</th><th>P</th><th>Goli</th><th>Točke</th></tr></thead><tbody id="standings-body"></tbody></table></div>
       <p class="data-note light-note" id="standings-note">Lestvica se samodejno izračuna iz vnesenih rezultatov tekem.</p></div>
+    </section>
+
+    <section class="section wrap" id="strelci">
+      <div class="section-head">
+        <div><p class="eyebrow red-text">NAJBOLJŠI STRELCI</p><h2>KLUBSKA <span>LESTVICA STRELCЕV.</span></h2></div>
+        <p class="section-note">Seštevek zadetkov igralcev na podlagi statistike, vnesene v rubriki Ekipa.</p>
+      </div>
+      <div class="scorers-toolbar">
+        <label for="scorer-season">Prikaz statistike:</label>
+        <select id="scorer-season" aria-label="Izberi sezono">
+          <option value="all">Vse sezone</option>
+        </select>
+      </div>
+      <div class="table-wrap scorers-table-wrap">
+        <table class="standings-table scorers-table">
+          <thead><tr><th>#</th><th>Igralec</th><th>Št. dresa</th><th>Zadetki</th></tr></thead>
+          <tbody id="scorers-body"><tr><td colspan="4">Lestvica se nalaga …</td></tr></tbody>
+        </table>
+      </div>
+      <p class="data-note" id="scorers-note">Lestvica se samodejno izračuna iz statistike igralcev.</p>
     </section>
 
     <section class="news-section" id="novice">
