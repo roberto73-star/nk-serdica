@@ -5,7 +5,8 @@
     "home": "Cankova",
     "away": "Serdica Kl. Šinko",
     "home_goals": 9,
-    "away_goals": 0
+    "away_goals": 0,
+    "scorers": []
   },
   {
     "round": 2,
@@ -14,52 +15,75 @@
     "away": "Tišina",
     "home_goals": 0,
     "away_goals": 9,
-    "scorers": [
-      {
-        "player": "Davorin Sampl",
-        "minute": 23
-      },
-      {
-        "player": "Andrej Horvat",
-        "minute": 26
-      }
-    ]
+    "scorers": []
   },
   {
     "round": 3,
     "date": "6. 9. 2026",
     "home": "ŠD Bogojina",
-    "away": "Serdica Kl. Šinko"
+    "away": "Serdica Kl. Šinko",
+    "home_goals": 6,
+    "away_goals": 0,
+    "scorers": []
   },
   {
     "round": 4,
     "date": "13. 9. 2026",
     "home": "Serdica Kl. Šinko",
-    "away": "ŠD Cven"
+    "away": "ŠD Cven",
+    "home_goals": 0,
+    "away_goals": 5,
+    "scorers": []
   },
   {
     "round": 5,
     "date": "20. 9. 2026",
     "home": "Hodoš",
-    "away": "Serdica Kl. Šinko"
+    "away": "Serdica Kl. Šinko",
+    "home_goals": 6,
+    "away_goals": 0,
+    "scorers": []
   },
   {
     "round": 6,
     "date": "27. 9. 2026",
     "home": "Serdica Kl. Šinko",
-    "away": "Goričanka"
+    "away": "Goričanka",
+    "home_goals": 1,
+    "away_goals": 1,
+    "scorers": [
+      {
+        "player": "Taiy Gyergyek",
+        "minute": 17
+      }
+    ]
   },
   {
     "round": 7,
     "date": "3. 10. 2026",
     "home": "Radenska Slatina Radgona",
-    "away": "Serdica Kl. Šinko"
+    "away": "Serdica Kl. Šinko",
+    "home_goals": 4,
+    "away_goals": 0,
+    "scorers": []
   },
   {
     "round": 8,
     "date": "11. 10. 2026",
     "home": "Serdica Kl. Šinko",
-    "away": "Rakičan"
+    "away": "Rakičan",
+    "home_goals": 2,
+    "away_goals": 4,
+    "scorers": [
+      {
+        "player": "Florian Ratko",
+        "minute": 47
+      },
+      {
+        "player": "Anej Svetanič",
+        "minute": 75
+      }
+    ]
   },
   {
     "round": 9,
@@ -70,16 +94,16 @@
     "away_goals": 4,
     "scorers": [
       {
-        "player": "Anej Svetanič"
+        "player": "Jožek Šarkezi",
+        "minute": 4
       },
       {
-        "player": "Jožek Šarkezi"
+        "player": "Jožek Šarkezi",
+        "minute": 75
       },
       {
-        "player": "Jožek Šarkezi"
-      },
-      {
-        "player": "Taiy Gyergyek"
+        "player": "Taiy Gyergyek",
+        "minute": 85
       }
     ],
     "cards": [
@@ -97,18 +121,27 @@
     "round": 10,
     "date": "31. 10. 2026",
     "home": "Serdica Kl. Šinko",
-    "away": "Tromejnik Kuzma"
+    "away": "Tromejnik Kuzma",
+    "home_goals": 1,
+    "away_goals": 2,
+    "scorers": []
   },
   {
     "round": 11,
     "date": "8. 11. 2026",
     "home": "Lipa",
-    "away": "Serdica Kl. Šinko"
+    "away": "Serdica Kl. Šinko",
+    "home_goals": 5,
+    "away_goals": 0,
+    "scorers": []
   },
   {
     "round": 12,
     "date": "15. 11. 2026",
     "home": "Serdica Kl. Šinko",
-    "away": "Kema Puconci"
+    "away": "Kema Puconci",
+    "home_goals": 0,
+    "away_goals": 6,
+    "scorers": []
   }
 ]
