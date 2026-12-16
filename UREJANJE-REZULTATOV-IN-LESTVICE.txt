@@ -1,0 +1,29 @@
+UREJANJE REZULTATOV IN LESTVICE – NK SERDICA
+
+Po objavi strani v Cloudflare Pages in povezavi GitHub repozitorija s Pages CMS lahko rezultate in lestvico urejate brez poseganja v HTML ali JavaScript.
+
+1. ODPIRANJE UREDNIKA
+- Odprite https://app.pagescms.org/
+- Prijavite se z GitHub računom, ki ima dostop do klubskega repozitorija.
+- Izberite repozitorij spletne strani NK Serdica.
+
+2. VNOS REZULTATA TEKME
+- V levem meniju izberite »Rezultati tekem«.
+- Odprite obstoječo tekmo ali dodajte nov zapis.
+- Izpolnite: Krog, Datum, Domača ekipa, Gostujoča ekipa in Rezultat.
+- Rezultat vpišite v obliki 2:1 (najprej goli domače ekipe, nato goli gostujoče ekipe).
+- Shranite spremembo in objavite/ustvarite commit v Pages CMS.
+
+3. POSODOBITEV LESTVICE
+- V meniju izberite »Lestvica«.
+- Uredite podatke ekip: mesto, klub, odigrane tekme, zmage, remiji, porazi, goli in točke.
+- Po spremembi shranite in objavite/ustvarite commit.
+
+POMEMBNO:
+- Rezultati tekem in lestvica sta trenutno ločena podatkovna seznama. Vnos rezultata NE preračuna lestvice samodejno.
+- Po vsaki tekmi je zato treba posebej posodobiti lestvico.
+- Pred javno objavo preverite pravilnost vseh vnesenih rezultatov in lestvice. Podatki, ki so trenutno v demonstracijski različici, so delovni in niso potrjeni kot uradni.
+- Objavljanje strani se izvede samodejno, ko je GitHub repozitorij povezan s Cloudflare Pages in je sprememba poslana v glavno vejo.
+
+NASVET:
+Po tekmi naj urednik najprej vnese rezultat, nato posodobi lestvico in na koncu preveri spletno stran.

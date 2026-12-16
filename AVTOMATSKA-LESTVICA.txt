@@ -1,0 +1,26 @@
+SAMODEJNA LESTVICA NK SERDICA
+
+Lestvica se zdaj izračuna iz datoteke data/matches.json.
+Za vsako tekmo vnesi:
+- krog
+- datum
+- domačo ekipo
+- gostujočo ekipo
+- končni rezultat v obliki 2:1
+
+Izračun:
+- zmaga = 3 točke
+- neodločen rezultat = 1 točka za vsako ekipo
+- poraz = 0 točk
+- vrstni red: točke, gol-razlika, doseženi goli, nato ime ekipe
+
+Tekme brez rezultata (prazno polje score) se pri izračunu preskočijo.
+
+POMEMBNO:
+Trenutna datoteka vsebuje samo 12 rezultatov tekem, v katerih je igrala NK Serdica.
+Zato prikazana lestvica trenutno NI popolna ligaška lestvica: za popolno lestvico
+je treba v Pages CMS v rubriki »Rezultati tekem« vnesti rezultate vseh tekem
+vseh klubov v ligi. Ko bodo rezultati dodani, se bo lestvica preračunala sama.
+
+Rubrika »Lestvica« v Pages CMS ni več namenjena ročnemu urejanju; vir podatkov
+za lestvico so izključno rezultati tekem.

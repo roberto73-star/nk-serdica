@@ -1,0 +1,44 @@
+{
+  "leadership": [
+    {
+      "role": "Predsednik",
+      "name": "Alojz Buček"
+    },
+    {
+      "role": "Podpredsednik",
+      "name": "Robert Lang"
+    },
+    {
+      "role": "Direktor",
+      "name": "Marjan Vidonja"
+    },
+    {
+      "role": "Blagajnik",
+      "name": "Jože Jud"
+    },
+    {
+      "role": "Tajnik",
+      "name": "Stanko Čerpnjak"
+    }
+  ],
+  "executive_committee": [
+    {
+      "role": "Član Izvršnega odbora",
+      "name": "Aleš Svetanič"
+    },
+    {
+      "role": "Član Izvršnega odbora",
+      "name": "Karel Horvat"
+    },
+    {
+      "role": "Član Izvršnega odbora",
+      "name": "Samuel Flajšoker"
+    }
+  ],
+  "coaching": [
+    {
+      "role": "Trener članov",
+      "name": "Slobodan Djurić"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "pos": 1,
+    "team": "Cankova",
+    "played": 11,
+    "won": 9,
+    "drawn": 0,
+    "lost": 2,
+    "goals": "31:10",
+    "points": 27
+  },
+  {
+    "pos": 2,
+    "team": "ŠD Bogojina",
+    "played": 11,
+    "won": 9,
+    "drawn": 0,
+    "lost": 2,
+    "goals": "40:18",
+    "points": 27
+  },
+  {
+    "pos": 3,
+    "team": "Tromejnik Kuzma",
+    "played": 11,
+    "won": 8,
+    "drawn": 1,
+    "lost": 2,
+    "goals": "27:8",
+    "points": 25
+  },
+  {
+    "pos": 4,
+    "team": "Hodoš",
+    "played": 11,
+    "won": 8,
+    "drawn": 0,
+    "lost": 3,
+    "goals": "44:16",
+    "points": 24
+  },
+  {
+    "pos": 5,
+    "team": "Rakičan",
+    "played": 11,
+    "won": 6,
+    "drawn": 3,
+    "lost": 2,
+    "goals": "37:17",
+    "points": 21
+  },
+  {
+    "pos": 6,
+    "team": "Kema Puconci",
+    "played": 11,
+    "won": 6,
+    "drawn": 3,
+    "lost": 2,
+    "goals": "24:7",
+    "points": 21
+  },
+  {
+    "pos": 7,
+    "team": "ŠD Cven",
+    "played": 11,
+    "won": 6,
+    "drawn": 2,
+    "lost": 3,
+    "goals": "32:13",
+    "points": 20
+  },
+  {
+    "pos": 8,
+    "team": "Radenska Slatina Radgona",
+    "played": 12,
+    "won": 5,
+    "drawn": 3,
+    "lost": 4,
+    "goals": "32:29",
+    "points": 18
+  },
+  {
+    "pos": 9,
+    "team": "Tišina",
+    "played": 11,
+    "won": 5,
+    "drawn": 2,
+    "lost": 4,
+    "goals": "35:25",
+    "points": 17
+  },
+  {
+    "pos": 10,
+    "team": "ŠD NK Križevci",
+    "played": 11,
+    "won": 4,
+    "drawn": 1,
+    "lost": 6,
+    "goals": "27:31",
+    "points": 13
+  },
+  {
+    "pos": 11,
+    "team": "Lipa",
+    "played": 11,
+    "won": 3,
+    "drawn": 2,
+    "lost": 6,
+    "goals": "32:33",
+    "points": 11
+  },
+  {
+    "pos": 12,
+    "team": "Goričanka",
+    "played": 12,
+    "won": 2,
+    "drawn": 2,
+    "lost": 8,
+    "goals": "24:43",
+    "points": 8
+  },
+  {
+    "pos": 13,
+    "team": "Serdica Kleparstvo Šinko",
+    "played": 12,
+    "won": 1,
+    "drawn": 1,
+    "lost": 10,
+    "goals": "8:60",
+    "points": 4
+  },
+  {
+    "pos": 14,
+    "team": "Pušča",
+    "played": 10,
+    "won": 1,
+    "drawn": 0,
+    "lost": 9,
+    "goals": "13:59",
+    "points": 3
+  },
+  {
+    "pos": 15,
+    "team": "Roma",
+    "played": 10,
+    "won": 0,
+    "drawn": 0,
+    "lost": 10,
+    "goals": "8:45",
+    "points": 0
+  }
+]
