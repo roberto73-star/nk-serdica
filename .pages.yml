@@ -87,5 +87,6 @@ content:
       - name: home_goals
         type: number
       - name: away_goals
+      
         type: number
 
