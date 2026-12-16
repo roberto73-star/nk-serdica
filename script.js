@@ -70,7 +70,7 @@ async function loadContent(){
       }).join('')
       : '<tr><td colspan="8">Uradna lestvica trenutno ni na voljo.</td></tr>';
     const note=document.getElementById('standings-note');
-    if(note) note.textContent='Lestvica povzeta po uradnih podatkih MNZ Murska Sobota za jesenski del sezone 2026/27 (26. 11. 2026).';
+    if(note) note.innerHTML='Lestvica povzeta po uradnih podatkih MNZ Murska Sobota za jesenski del sezone 2026/27 (26. 11. 2026). <a href="https://www.mnzveza-ms.si/storage/app/media/2026/statistika_1mnl_26_jesen.pdf" target="_blank" rel="noopener">Uradni pregled MNZ (PDF)</a>.';
   }
 
   // Klubska lestvica strelcev se izračuna iz statistike posameznih igralcev.
