@@ -91,6 +91,70 @@ async function loadContent(){
     };
   });
 
+
+  // Skupni profil igralca: enako okno se uporablja na vseh mestih spletne strani.
+  const playerDialog=document.getElementById('player-dialog');
+  const playerDialogContent=document.getElementById('player-dialog-content');
+  const closePlayerDialog=document.getElementById('player-dialog-close');
+
+  const makePlayerStats=(statistics)=>{
+    const sorted=(Array.isArray(statistics)?statistics:[])
+      .slice()
+      .sort((a,b)=>String(b.season||'').localeCompare(String(a.season||''),'sl'));
+    if(!sorted.length) return '<p class="stats-empty">Statistika igralca še ni vnesena.</p>';
+    return `<div class="player-dialog-table-wrap"><table class="player-dialog-table">
+      <thead><tr>
+        <th>Sezona</th><th>Tekme</th><th>Zadetki</th><th>Rumeni</th><th>Rdeči</th><th>Avtogoli</th>
+      </tr></thead>
+      <tbody>${sorted.map(stat=>`<tr>
+        <td>${escapeHtml(stat.season||'')}</td>
+        <td>${escapeHtml(stat.appearances??0)}</td>
+        <td>${escapeHtml(stat.goals??0)}</td>
+        <td>${escapeHtml(stat.yellow_cards??0)}</td>
+        <td>${escapeHtml(stat.red_cards??0)}</td>
+        <td>${escapeHtml(stat.own_goals??0)}</td>
+      </tr>`).join('')}</tbody>
+    </table></div>`;
+  };
+
+  const openPlayerDialog=(player)=>{
+    if(!playerDialog||!playerDialogContent||!player) return;
+    const name=((player.first_name||'')+' '+(player.last_name||'')).trim();
+    const photo=player.photo
+      ? `<img src="${escapeHtml(player.photo)}" alt="${escapeHtml(name)}">`
+      : '<div class="player-dialog-no-photo">Fotografija ni dodana.</div>';
+    playerDialogContent.innerHTML=`
+      <div class="player-dialog-layout">
+        <div class="player-dialog-photo">${photo}</div>
+        <div class="player-dialog-info">
+          <p class="player-dialog-kicker">${escapeHtml(player.position||'ČLAN')} · DRES ŠT. ${escapeHtml(player.number||'–')}</p>
+          <h2 id="player-dialog-title">${escapeHtml(name)}</h2>
+          <h3>Statistika po sezonah</h3>
+          ${makePlayerStats(player.statistics)}
+        </div>
+      </div>`;
+    if(!playerDialog.open) playerDialog.showModal();
+  };
+
+  const playerProfileLink=(name)=>{
+    const playerIndex=calculatedPlayers.findIndex(player=>
+      normalizePlayerName(`${player.first_name||''} ${player.last_name||''}`)===normalizePlayerName(name)
+    );
+    if(playerIndex<0) return escapeHtml(name||'');
+    return `<button type="button" class="player-name-button player-inline-link" data-player-index="${playerIndex}" aria-haspopup="dialog">${escapeHtml(name)}</button>`;
+  };
+
+  document.addEventListener('click',event=>{
+    const button=event.target?.closest?.('.player-name-button');
+    if(!button) return;
+    const player=calculatedPlayers[Number(button.dataset.playerIndex)];
+    if(player) openPlayerDialog(player);
+  });
+  closePlayerDialog?.addEventListener('click',()=>playerDialog.close());
+  playerDialog?.addEventListener('click',event=>{
+    if(event.target===playerDialog) playerDialog.close();
+  });
+
   const set=(id,value)=>{const el=document.getElementById(id);if(el&&value)el.textContent=value};
   set('competition',s.competition);set('competition-large',s.competition);
   set('next-match',s.next_match);set('last-result',s.last_result);
@@ -193,12 +257,12 @@ async function loadContent(){
         const eventHtml=eventItems.length
           ? `<ol class="match-event-list">${eventItems.map(item=>{
               const teamName=item.category==='other'?(item.team_side==='home'?match.home:item.team_side==='away'?match.away:''):'';
-              const detail=[item.player,teamName,item.note].filter(Boolean).join(' · ');
+              const detail=[item.player?playerProfileLink(item.player):'',teamName?escapeHtml(teamName):'',item.note?escapeHtml(item.note):''].filter(Boolean).join(' · ');
               const minute=item.minute!==undefined&&item.minute!==null&&item.minute!==''?`${escapeHtml(item.minute)}'`:'–';
               return `<li class="match-event ${escapeHtml(item.category)}">
                 <span class="event-minute">${minute}</span>
                 <span class="event-icon" aria-hidden="true">${item.icon}</span>
-                <span class="event-description"><strong>${escapeHtml(item.title)}</strong>${detail?`<small>${escapeHtml(detail)}</small>`:''}</span>
+                <span class="event-description"><strong>${escapeHtml(item.title)}</strong>${detail?`<small>${detail}</small>`:''}</span>
               </li>`;
             }).join('')}</ol>`
           : '<p class="match-events-empty">Dogodki za to tekmo še niso vneseni.</p>';
@@ -293,7 +357,7 @@ async function loadContent(){
       scorersBody.innerHTML=ranking.map((player,index)=>
         `<tr class="${index===0?'top-scorer-row':''}">
           <td>${index+1}</td>
-          <td>${escapeHtml(player.name)}</td>
+          <td>${playerProfileLink(player.name)}</td>
           <td>${escapeHtml(player.number)}</td>
           <td class="scorer-goals">${player.goals}</td>
         </tr>`
@@ -333,55 +397,12 @@ async function loadContent(){
   const management=document.getElementById('management-content');
   if(management&&m){
     const groups=[['Vodstvo kluba',m.leadership||[]],['Izvršni odbor',m.executive_committee||[]],['Strokovni štab',m.coaching||[]]];
-    management.innerHTML=groups.map(([title,people])=>`<article class="management-group"><h3>${escapeHtml(title)}</h3>${people.map(person=>`<div class="management-person"><small>${escapeHtml(person.role||'')}</small><strong>${escapeHtml(person.name||'')}</strong></div>`).join('')}</article>`).join('');
+    management.innerHTML=groups.map(([title,people])=>`<article class="management-group"><h3>${escapeHtml(title)}</h3>${people.map(person=>`<div class="management-person"><small>${escapeHtml(person.role||'')}</small><strong>${playerProfileLink(person.name||'')}</strong></div>`).join('')}</article>`).join('');
   }
 
   const squad=document.getElementById('squad-grid');
   if(squad){
     const players=calculatedPlayers;
-    const playerDialog=document.getElementById('player-dialog');
-    const playerDialogContent=document.getElementById('player-dialog-content');
-    const closePlayerDialog=document.getElementById('player-dialog-close');
-
-    const makePlayerStats=(statistics)=>{
-      const sorted=(Array.isArray(statistics)?statistics:[])
-        .slice()
-        .sort((a,b)=>String(b.season||'').localeCompare(String(a.season||''),'sl'));
-      if(!sorted.length) return '<p class="stats-empty">Statistika igralca še ni vnesena.</p>';
-      return `<div class="player-dialog-table-wrap"><table class="player-dialog-table">
-        <thead><tr>
-          <th>Sezona</th><th>Tekme</th><th>Zadetki</th><th>Rumeni</th><th>Rdeči</th><th>Avtogoli</th>
-        </tr></thead>
-        <tbody>${sorted.map(stat=>`<tr>
-          <td>${escapeHtml(stat.season||'')}</td>
-          <td>${escapeHtml(stat.appearances??0)}</td>
-          <td>${escapeHtml(stat.goals??0)}</td>
-          <td>${escapeHtml(stat.yellow_cards??0)}</td>
-          <td>${escapeHtml(stat.red_cards??0)}</td>
-          <td>${escapeHtml(stat.own_goals??0)}</td>
-        </tr>`).join('')}</tbody>
-      </table></div>`;
-    };
-
-    const openPlayerDialog=(player)=>{
-      if(!playerDialog||!playerDialogContent) return;
-      const name=((player.first_name||'')+' '+(player.last_name||'')).trim();
-      const photo=player.photo
-        ? `<img src="${escapeHtml(player.photo)}" alt="${escapeHtml(name)}">`
-        : '<div class="player-dialog-no-photo">Fotografija ni dodana.</div>';
-      playerDialogContent.innerHTML=`
-        <div class="player-dialog-layout">
-          <div class="player-dialog-photo">${photo}</div>
-          <div class="player-dialog-info">
-            <p class="player-dialog-kicker">${escapeHtml(player.position||'ČLAN')} · DRES ŠT. ${escapeHtml(player.number||'–')}</p>
-            <h2 id="player-dialog-title">${escapeHtml(name)}</h2>
-            <h3>Statistika po sezonah</h3>
-            ${makePlayerStats(player.statistics)}
-          </div>
-        </div>`;
-      playerDialog.showModal();
-    };
-
     squad.innerHTML=players.length?players.map((player,index)=>{
       const name=((player.first_name||'')+' '+(player.last_name||'')).trim();
       const photo=player.photo
@@ -396,17 +417,6 @@ async function loadContent(){
       </article>`;
     }).join(''):'<div class="squad-empty">Seznam igralcev trenutno ni na voljo.</div>';
 
-    squad.addEventListener('click',event=>{
-      const button=event.target.closest('.player-name-button');
-      if(!button) return;
-      const player=players[Number(button.dataset.playerIndex)];
-      if(player) openPlayerDialog(player);
-    });
-
-    closePlayerDialog?.addEventListener('click',()=>playerDialog.close());
-    playerDialog?.addEventListener('click',event=>{
-      if(event.target===playerDialog) playerDialog.close();
-    });
   }
 }
 function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
