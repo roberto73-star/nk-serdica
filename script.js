@@ -47,36 +47,30 @@ async function loadContent(){
     }).join('');
   }
 
+  // Uradna ligaška lestvica se bere iz data/standings.json,
+  // da se prikažejo vsi klubi in ne le nasprotniki iz tekem Serdice.
   const standingsBody=document.getElementById('standings-body');
-  if(standingsBody&&Array.isArray(matches)){
-    const table=new Map();
-    const getTeam=name=>{
-      const key=String(name||'').trim();
-      if(!table.has(key)) table.set(key,{team:key,played:0,won:0,drawn:0,lost:0,gf:0,ga:0,points:0});
-      return table.get(key);
-    };
-    matches.forEach(match=>{
-      let homeGoals, awayGoals;
-      if(match.score){
-        const parsed=String(match.score).trim().match(/^(\d+)\s*[:：-]\s*(\d+)$/);
-        if(!parsed) return;
-        homeGoals=Number(parsed[1]); awayGoals=Number(parsed[2]);
-      } else {
-        if(match.home_goals===undefined||match.away_goals===undefined) return;
-        homeGoals=Number(match.home_goals); awayGoals=Number(match.away_goals);
-        if(!Number.isFinite(homeGoals)||!Number.isFinite(awayGoals)) return;
-      }
-      if(!match.home||!match.away) return;
-      const home=getTeam(match.home), away=getTeam(match.away);
-      home.played++; away.played++; home.gf+=homeGoals; home.ga+=awayGoals; away.gf+=awayGoals; away.ga+=homeGoals;
-      if(homeGoals>awayGoals){home.won++;home.points+=3;away.lost++;}
-      else if(homeGoals<awayGoals){away.won++;away.points+=3;home.lost++;}
-      else{home.drawn++;away.drawn++;home.points++;away.points++;}
-    });
-    const ranking=[...table.values()].sort((a,b)=>b.points-a.points || (b.gf-b.ga)-(a.gf-a.ga) || b.gf-a.gf || a.team.localeCompare(b.team,'sl'));
-    standingsBody.innerHTML=ranking.map((team,index)=>`<tr class="${team.team.toLowerCase().includes('serdica')?'serdica-row':''}"><td>${index+1}</td><td>${escapeHtml(team.team)}</td><td>${team.played}</td><td>${team.won}</td><td>${team.drawn}</td><td>${team.lost}</td><td>${team.gf}:${team.ga}</td><td>${team.points}</td></tr>`).join('');
+  if(standingsBody){
+    const teams=Array.isArray(officialStandings)?officialStandings:[];
+    standingsBody.innerHTML=teams.length?teams
+      .slice()
+      .sort((a,b)=>Number(a.pos||999)-Number(b.pos||999))
+      .map((team,index)=>{
+        const isSerdica=String(team.team||'').toLowerCase().includes('serdica');
+        return `<tr class="${isSerdica?'serdica-row':''}">
+          <td>${escapeHtml(team.pos||index+1)}</td>
+          <td>${escapeHtml(team.team||'')}</td>
+          <td>${escapeHtml(team.played??0)}</td>
+          <td>${escapeHtml(team.won??0)}</td>
+          <td>${escapeHtml(team.drawn??0)}</td>
+          <td>${escapeHtml(team.lost??0)}</td>
+          <td>${escapeHtml(team.goals||'')}</td>
+          <td>${escapeHtml(team.points??0)}</td>
+        </tr>`;
+      }).join('')
+      : '<tr><td colspan="8">Uradna lestvica trenutno ni na voljo.</td></tr>';
     const note=document.getElementById('standings-note');
-    if(note) note.textContent=`Samodejni izračun iz ${ranking.reduce((sum,t)=>sum+t.played,0)/2} vnesenih tekem. Za uradno popolno lestvico morajo biti vneseni rezultati vseh tekem lige.`;
+    if(note) note.textContent='Lestvica povzeta po uradnih podatkih MNZ Murska Sobota za jesenski del sezone 2026/27 (26. 11. 2026).';
   }
 
   // Klubska lestvica strelcev se izračuna iz statistike posameznih igralcev.
