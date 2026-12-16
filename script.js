@@ -589,7 +589,6 @@ function setupSectionAccordions(){
     if(!section||!heading) return;
 
     const parent=heading.parentNode;
-    parent.classList.add('section-heading-container');
     const details=document.createElement('details');
     details.className='page-accordion';
     const summary=document.createElement('summary');
@@ -606,7 +605,10 @@ function setupSectionAccordions(){
     topLink.textContent='↑';
     topLink.setAttribute('aria-label','Na vrh strani');
     topLink.title='Na vrh strani';
-    parent.insertBefore(topLink,details);
+    const headingRow=document.createElement('div');
+    headingRow.className='section-heading-row';
+    parent.insertBefore(headingRow,details);
+    headingRow.append(details,topLink);
 
     section.classList.add('accordion-collapsed');
     details.addEventListener('toggle',()=>{
@@ -621,7 +623,7 @@ function setupSectionAccordions(){
     const heading=contactInner.firstElementChild;
     const info=contactInner.querySelector('.contact-info');
     if(heading&&info){
-      contactInner.classList.add('section-heading-container','contact-heading-container');
+      contactInner.classList.add('section-heading-row');
       const details=document.createElement('details');
       details.className='page-accordion contact-accordion';
       const summary=document.createElement('summary');
