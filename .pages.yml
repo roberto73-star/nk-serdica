@@ -1,0 +1,71 @@
+media:
+  input: assets
+  output: /assets
+content:
+  - name: management
+    label: Management
+    type: file
+    path: data/management.json
+    fields:
+      - name: leadership
+        type: object
+        list: true
+        fields:
+          - name: role
+            type: string
+          - name: name
+            type: string
+      - name: executive_committee
+        type: object
+        list: true
+        fields:
+          - name: role
+            type: string
+          - name: name
+            type: string
+      - name: coaching
+        type: object
+        list: true
+        fields:
+          - name: role
+            type: string
+          - name: name
+            type: string
+  - name: roster
+    label: Roster
+    type: file
+    path: data/roster.json
+    list: true
+    fields:
+      - name: first_name
+        type: string
+      - name: last_name
+        type: string
+      - name: number
+        type: string
+      - name: position
+        type: string
+      - name: photo
+        type: image
+  - name: standings
+    label: Standings
+    type: file
+    path: data/standings.json
+    list: true
+    fields:
+      - name: pos
+        type: number
+      - name: team
+        type: string
+      - name: played
+        type: number
+      - name: won
+        type: number
+      - name: drawn
+        type: number
+      - name: lost
+        type: number
+      - name: goals
+        type: string
+      - name: points
+        type: number
