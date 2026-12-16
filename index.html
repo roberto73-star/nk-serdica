@@ -6,7 +6,7 @@
   <meta name="description" content="Uradna spletna stran Nogometnega kluba Serdica.">
   <meta name="theme-color" content="#111111">
   <title>NK Serdica | Uradna spletna stran</title>
-  <link rel="stylesheet" href="style.css?v=20261216-10">
+  <link rel="stylesheet" href="style.css?v=20261216-11">
 </head>
 <body>
   <div class="topline"><div class="wrap topinner"><span>⚽ NK SERDICA · 1974</span><a id="top-email" href="mailto:nkserdica1@gmail.com">nkserdica1@gmail.com</a></div></div>
@@ -15,7 +15,7 @@
       <a class="brand" href="#domov"><img src="assets/grb-nk-serdica.webp" alt="Grb NK Serdica"><span><b>NK SERDICA</b><small>OD LETA 1974</small></span></a>
       <button class="menu-toggle" aria-label="Odpri meni" aria-expanded="false">☰</button>
       <nav id="main-nav">
-        <a href="#domov">Domov</a><a href="#klub">Klub</a><a href="#ekipa">Ekipa</a><a href="#zgodovina">Zgodovina</a><a href="#vodstvo">Vodstvo</a><a href="#rezultati">Tekme</a><a href="#lestvica">Lestvica</a><a href="#strelci">Strelci</a><a href="#novice">Novice</a><a href="#tekmovanje">Tekmovanje</a><a href="#kontakt">Kontakt</a>
+        <a href="#domov">Domov</a><a href="#klub">Klub</a><a href="#ekipa">Ekipa</a><a href="#koledar">Koledar</a><a href="#rezultati">Rezultati</a><a href="#lestvica">Lestvica</a><a href="#strelci">Strelci</a><a href="#statistika">Statistika</a><a href="#galerija">Galerija</a><a href="#arhiv">Arhiv</a><a href="#pokrovitelji">Pokrovitelji</a><a href="#zgodovina">Zgodovina</a><a href="#vodstvo">Vodstvo</a><a href="#novice">Novice</a><a href="#tekmovanje">Tekmovanje</a><a href="#kontakt">Kontakt</a>
       </nav>
     </div>
   </header>
@@ -37,6 +37,18 @@
       <article class="quick-card red"><span class="mini-label">TEKMOVANJE</span><strong id="competition">1. MNL Murska Sobota</strong><small>Članska ekipa</small></article>
       <article class="quick-card"><span class="mini-label">NASLEDNJA TEKMA</span><strong id="next-match">Podatki bodo objavljeni.</strong><small>Spremljaj naše nastope</small></article>
       <article class="quick-card"><span class="mini-label">ZADNJI REZULTAT</span><strong id="last-result">Podatki bodo objavljeni.</strong><small>Rezultati članske ekipe</small></article>
+    </section>
+
+
+    <section class="section wrap" id="koledar">
+      <div class="section-head">
+        <div><p class="eyebrow red-text">NASLEDNJI NASTOPI</p><h2>KOLEDAR <span>TEKEM.</span></h2></div>
+        <p class="section-note">Prihajajoče tekme članske ekipe, termini in prizorišča.</p>
+      </div>
+      <div class="upcoming-grid" id="upcoming-matches">
+        <p class="section-empty">Razpored prihodnjih tekem še ni vnesen.</p>
+      </div>
+      <p class="data-note">Termine, uro in prizorišče urejamo v Pages CMS v rubriki Tekme.</p>
     </section>
 
     <section class="section wrap" id="klub">
@@ -113,6 +125,22 @@
       <p class="data-note" id="scorers-note">Lestvica se samodejno izračuna iz zadetkov, vnesenih pri tekmah.</p>
     </section>
 
+
+    <section class="section wrap" id="statistika">
+      <div class="section-head">
+        <div><p class="eyebrow red-text">ŠTEVILKE KLUBA</p><h2>KLUBSKA <span>STATISTIKA.</span></h2></div>
+        <p class="section-note">Pregled nastopov članske ekipe in vnesenih dogodkov po sezonah.</p>
+      </div>
+      <div class="stats-toolbar">
+        <label for="team-stats-season">Sezona:</label>
+        <select id="team-stats-season" aria-label="Izberi sezono za klubsko statistiko"><option value="all">Vse sezone</option></select>
+      </div>
+      <div class="club-stats-grid" id="club-stats-grid">
+        <p class="section-empty">Statistika se nalaga …</p>
+      </div>
+      <p class="data-note">Kartoni so prikazani glede na podatke, vnesene v zapisnike tekem. Nepopolnih zapisnikov ne dopolnjujemo z ocenami.</p>
+    </section>
+
     <section class="news-section" id="novice">
       <div class="wrap">
         <div class="section-head light"><div><p class="eyebrow">IZ KLUBA</p><h2>AKTUALNE <span>NOVICE.</span></h2></div><p class="section-note">Dogajanje, obvestila in utrinki iz življenja NK Serdica.</p></div>
@@ -120,21 +148,61 @@
       </div>
     </section>
 
+
+    <section class="section wrap gallery-section" id="galerija">
+      <div class="section-head">
+        <div><p class="eyebrow red-text">UTRINKI IZ KLUBA</p><h2>FOTO <span>GALERIJA.</span></h2></div>
+        <p class="section-note">Fotografije tekem, ekipe in klubskega dogajanja.</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <p class="section-empty">Galerija se nalaga …</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="arhiv">
+      <div class="section-head">
+        <div><p class="eyebrow red-text">NAŠA ZGODOVINA</p><h2>ARHIV <span>SEZON.</span></h2></div>
+        <p class="section-note">Dosežki, rezultati in strelci iz preteklih sezon NK Serdica.</p>
+      </div>
+      <div class="archive-grid" id="season-archive">
+        <p class="section-empty">Arhiv sezon se nalaga …</p>
+      </div>
+      <p class="data-note">Arhiv bomo postopno dopolnjevali s tekmami, lestvicami in strelci posameznih sezon.</p>
+    </section>
+
+    <section class="section wrap" id="pokrovitelji">
+      <div class="section-head">
+        <div><p class="eyebrow red-text">HVALA ZA PODPORO</p><h2>NAŠI <span>POKROVITELJI.</span></h2></div>
+        <p class="section-note">Partnerji in podjetja, ki podpirajo delovanje NK Serdica.</p>
+      </div>
+      <div class="sponsors-grid" id="sponsors-grid">
+        <p class="section-empty">Pokrovitelji bodo predstavljeni kmalu.</p>
+      </div>
+    </section>
+
     <section class="section wrap" id="tekmovanje">
       <div class="section-head"><div><p class="eyebrow red-text">SEZONA 2026/27</p><h2>NAŠE <span>TEKMOVANJE.</span></h2></div><p class="section-note">Spremljaj razpored, rezultate in uvrstitev članske ekipe.</p></div>
-      <div class="competition-panel"><div class="panel-badge"><img src="assets/grb-nk-serdica.webp" alt="Grb NK Serdica"></div><div><p class="eyebrow red-text">ČLANSKA EKIPA</p><h3 id="competition-large">1. MNL Murska Sobota</h3><p>Razpored tekem, rezultati in lestvica bodo dodani v naslednji fazi.</p></div><span class="panel-arrow">⚽</span></div>
+      <div class="competition-panel"><div class="panel-badge"><img src="assets/grb-nk-serdica.webp" alt="Grb NK Serdica"></div><div><p class="eyebrow red-text">ČLANSKA EKIPA</p><h3 id="competition-large">1. MNL Murska Sobota</h3><p>V koledarju spremljaj prihajajoče tekme, rezultate pa v rubriki Rezultati.</p></div><span class="panel-arrow">⚽</span></div>
     </section>
 
     <section class="contact-section" id="kontakt"><div class="wrap contact-inner"><div><p class="eyebrow">POVEŽIMO SE</p><h2>EN KLUB.<br><span>ENA SKUPNOST.</span></h2></div><div class="contact-info"><p>Za informacije, sodelovanje in vprašanja nam piši.</p><a id="contact-email" href="mailto:nkserdica1@gmail.com">nkserdica1@gmail.com</a><p class="contact-small">NK Serdica · ustanovljen 1974</p></div></div></section>
   </main>
 
   <footer><div class="wrap footer-inner"><a class="footer-brand" href="#domov">NK SERDICA <span>1974</span></a><span>© <span id="year"></span> Nogometni klub Serdica. Vse pravice pridržane.</span><a href="#domov">NA VRH ↑</a></div></footer>
+
+  <dialog id="gallery-dialog" class="gallery-dialog" aria-label="Fotografija iz galerije">
+    <div class="gallery-dialog-inner">
+      <button type="button" id="gallery-dialog-close" class="gallery-dialog-close" aria-label="Zapri fotografijo">×</button>
+      <img id="gallery-dialog-image" src="" alt="">
+      <p id="gallery-dialog-caption"></p>
+    </div>
+  </dialog>
   <dialog id="player-dialog" class="player-dialog" aria-labelledby="player-dialog-title">
     <div class="player-dialog-inner">
       <button type="button" id="player-dialog-close" class="player-dialog-close" aria-label="Zapri okno">×</button>
       <div id="player-dialog-content"></div>
     </div>
   </dialog>
-  <script src="script.js?v=20261216-6"></script>
+  <script src="script.js?v=20261216-7"></script>
 </body>
 </html>
