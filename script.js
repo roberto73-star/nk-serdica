@@ -337,6 +337,7 @@ async function loadContent(){
       if(event.target===playerDialog) playerDialog.close();
     });
   }
+}
 function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 document.getElementById('year').textContent=new Date().getFullYear();
 const toggle=document.querySelector('.menu-toggle'),nav=document.getElementById('main-nav');
