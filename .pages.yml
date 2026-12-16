@@ -134,51 +134,94 @@ content:
     list: true
     fields:
       - name: round
+        label: Tekmovalni krog
         type: number
       - name: date
+        label: Datum tekme
         type: string
       - name: home
+        label: Domača ekipa
         type: string
       - name: away
+        label: Gostujoča ekipa
         type: string
       - name: home_goals
+        label: Goli domače ekipe
         type: number
       - name: away_goals
-      
+        label: Goli gostujoče ekipe
         type: number
       - name: scorers
         label: Strelci
         type: object
         list: true
         fields:
-              - name: player
-                label: Igralec
-                type: select
-                options:
-                  values:
-                    - Anej Svetanič
-                    - Rok Rogač
-                    - Anej Kranclbinder
-                    - Alan Jurij Husar
-                    - Miran Cener
-                    - Davorin Sampl
-                    - Florian Ratko
-                    - Andrej Horvat
-                    - Taiy Gyergyek
-                    - Denis Kočiš
-                    - Tino Bedič
-                    - Aleš Svetanič
-                    - Jakob Rojko
-                    - Leon Sukič
-                    - Mitja Kovač
-                    - Niko Škrobar
-                    - Amadej Horvat
-                    - Adel Kramberger
-                    - Aljoša Uhan
-                    - Vid Benjamin Kranjc
-              - name: minute
-                label: Minuta zadetka
-                
-                type: number
-                
-
+          - name: player
+            label: Igralec
+            type: string
+          - name: minute
+            label: Minuta zadetka
+            type: number
+          - name: team_side
+            label: Ekipa
+            type: select
+            options:
+              values:
+                - home
+                - away
+      - name: cards
+        label: Kartoni
+        type: object
+        list: true
+        fields:
+          - name: player
+            label: Igralec
+            type: string
+          - name: card_type
+            label: Vrsta kartona
+            type: select
+            options:
+              values:
+                - Rumeni karton
+                - Rdeči karton
+          - name: minute
+            label: Minuta
+            type: number
+          - name: team_side
+            label: Ekipa
+            type: select
+            options:
+              values:
+                - home
+                - away
+      - name: events
+        label: Drugi dogodki
+        type: object
+        list: true
+        fields:
+          - name: event_type
+            label: Dogodek
+            type: select
+            options:
+              values:
+                - Avtogol
+                - Menjava
+                - Enajstmetrovka
+                - Poškodba
+                - Drugo
+          - name: player
+            label: Igralec
+            type: string
+          - name: minute
+            label: Minuta
+            type: number
+          - name: team_side
+            label: Ekipa
+            type: select
+            options:
+              values:
+                - home
+                - away
+          - name: note
+            label: Opomba
+            type: string
