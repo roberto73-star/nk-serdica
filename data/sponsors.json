@@ -5,7 +5,8 @@
   },
   {
     "name": "Estrihi Mario, Marjan Vidonja s.p.",
-    "logo": "/assets/mario.jpg"
+    "logo": "/assets/mario.jpg",
+    "order": 1
   },
   {
     "name": "Gasilko bar, Petina Gyergyek, s.p.",
