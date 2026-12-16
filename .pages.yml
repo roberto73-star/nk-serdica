@@ -87,13 +87,13 @@ content:
       - name: home_goals
         type: number
       - name: away_goals
+      
         type: number
-        
-          - name: scorers
-            label: Strelci
-            type: object
-            list: true
-            fields:
+      - name: scorers
+        label: Strelci
+        type: object
+        list: true
+        fields:
               - name: player
                 label: Igralec
                 type: select
@@ -121,49 +121,7 @@ content:
                     - Vid Benjamin Kranjc
               - name: minute
                 label: Minuta zadetka
-                type: number
-
-          - name: cards
-            label: Kartoni
-            type: object
-            list: true
-            fields:
-              - name: player
-                label: Igralec
-                type: select
-                options:
-                  values:
-                    - Anej Svetanič
-                    - Rok Rogač
-                    - Anej Kranclbinder
-                    - Alan Jurij Husar
-                    - Miran Cener
-                    - Davorin Sampl
-                    - Florian Ratko
-                    - Andrej Horvat
-                    - Taiy Gyergyek
-                    - Denis Kočiš
-                    - Tino Bedič
-                    - Aleš Svetanič
-                    - Jakob Rojko
-                    - Leon Sukič
-                    - Mitja Kovač
-                    - Niko Škrobar
-                    - Amadej Horvat
-                    - Adel Kramberger
-                    - Aljoša Uhan
-                    - Vid Benjamin Kranjc
-              - name: card
-                label: Vrsta kartona
-                type: select
-                options:
-                  values:
-                    - Rumeni
-                    - Rdeči
-              - name: minute
-                label: Minuta kartona
+                
                 type: number
                 
-
-        
 
