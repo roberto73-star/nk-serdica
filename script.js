@@ -10,12 +10,13 @@ async function loadContent(){
     }
   };
 
-  const [s,n,r,m,matches] = await Promise.all([
+  const [s,n,r,m,matches,h] = await Promise.all([
     readJson('data/settings.json', {}),
     readJson('data/news.json', []),
     readJson('data/roster.json', []),
     readJson('data/management.json', {}),
-    readJson('data/matches.json', [])
+    readJson('data/matches.json', []),
+    readJson('data/history.json', {})
   ]);
 
   const set=(id,value)=>{const el=document.getElementById(id);if(el&&value)el.textContent=value};
@@ -133,6 +134,29 @@ async function loadContent(){
 
     scorerSelect.addEventListener('change',renderScorers);
     renderScorers();
+  }
+
+  // Zgodovina kluba se ureja v Pages CMS prek data/history.json.
+  const historyHeading=document.getElementById('history-heading');
+  if(historyHeading&&h.section_heading) historyHeading.textContent=h.section_heading;
+  const historySubtitle=document.getElementById('history-subtitle');
+  if(historySubtitle&&h.section_subtitle) historySubtitle.textContent=h.section_subtitle;
+  const historyYear=document.getElementById('history-year');
+  if(historyYear&&h.foundation_year) historyYear.textContent=h.foundation_year;
+  const historyTitle=document.getElementById('history-title');
+  if(historyTitle&&h.intro_title) historyTitle.textContent=h.intro_title;
+  const historyText=document.getElementById('history-text');
+  if(historyText&&h.intro_text) historyText.textContent=h.intro_text;
+  const historyAchievements=document.getElementById('history-achievements');
+  if(historyAchievements&&Array.isArray(h.achievements)){
+    historyAchievements.innerHTML=h.achievements.map(item=>
+      `<article class="achievement">
+        <span class="achievement-mark">🏆</span>
+        <strong>${escapeHtml(item.year??'')}</strong>
+        <span>${escapeHtml(item.title||'')}</span>
+        ${item.description?`<p class="achievement-detail">${escapeHtml(item.description)}</p>`:''}
+      </article>`
+    ).join('');
   }
 
   const management=document.getElementById('management-content');
