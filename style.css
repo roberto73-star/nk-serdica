@@ -93,3 +93,5 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 /* CMS-managed history section */
 .history-achievements{display:contents}
 .achievement-detail{font-size:11px;line-height:1.6;color:#aaa;margin:0}
+
+.achievement span:not(.achievement-mark){font-size:12px;color:#ddd;line-height:1.5}
