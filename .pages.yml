@@ -163,6 +163,7 @@ content:
               - name: minute
                 label: Minuta kartona
                 type: number
+                
 
         
 
