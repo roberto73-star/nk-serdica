@@ -105,7 +105,7 @@ content:
             label: Avtogoli
             type: number
   - name: standings
-    label: Standings
+    label: Lestvica 1. MNL MS
     type: file
     path: data/standings.json
     list: true
