@@ -60,24 +60,90 @@ async function loadContent(){
             : ''
         );
 
-        if(!scoreText){
-          return `<div class="match-row">
-            <span class="match-date">${escapeHtml(match.date||'')}</span>
-            <span class="match-teams">${escapeHtml(match.home||'')}<br>${escapeHtml(match.away||'')}</span>
-            <strong class="match-score">–</strong>
-          </div>`;
+        let outcome='';
+        if(scoreText){
+          const score=String(scoreText).split(':').map(Number);
+          if(score.length===2&&score.every(Number.isFinite)){
+            const isHome=String(match.home||'').toLowerCase().includes('serdica');
+            const gf=isHome?score[0]:score[1], ga=isHome?score[1]:score[0];
+            outcome=gf>ga?'win':gf===ga?'draw':'loss';
+          }
         }
 
-        const score=String(scoreText).split(':').map(Number);
-        const isHome=String(match.home||'').toLowerCase().includes('serdica');
-        const gf=isHome?score[0]:score[1], ga=isHome?score[1]:score[0];
-        const outcome=gf>ga?'win':gf===ga?'draw':'loss';
+        const eventItems=[];
+        (Array.isArray(match.scorers)?match.scorers:[]).forEach(item=>{
+          eventItems.push({
+            minute:item.minute,
+            category:'goal',
+            icon:'⚽',
+            title:'Zadetek',
+            player:item.player,
+            team_side:item.team_side,
+            note:item.note
+          });
+        });
+        (Array.isArray(match.cards)?match.cards:[]).forEach(item=>{
+          const isRed=String(item.card_type||'').toLowerCase().includes('rde');
+          eventItems.push({
+            minute:item.minute,
+            category:isRed?'red-card':'yellow-card',
+            icon:isRed?'🟥':'🟨',
+            title:item.card_type||'Karton',
+            player:item.player,
+            team_side:item.team_side
+          });
+        });
+        (Array.isArray(match.events)?match.events:[]).forEach(item=>{
+          const eventType=item.event_type||'Dogodek';
+          const iconMap={
+            'Avtogol':'🥅',
+            'Menjava':'🔄',
+            'Enajstmetrovka':'⚽',
+            'Poškodba':'🩹',
+            'Drugo':'📌'
+          };
+          eventItems.push({
+            minute:item.minute,
+            category:'other',
+            icon:iconMap[eventType]||'📌',
+            title:eventType,
+            player:item.player,
+            team_side:item.team_side,
+            note:item.note
+          });
+        });
 
-        return `<div class="match-row ${outcome}">
-          <span class="match-date">${escapeHtml(match.date||'')}</span>
-          <span class="match-teams">${escapeHtml(match.home||'')}<br>${escapeHtml(match.away||'')}</span>
-          <strong class="match-score">${escapeHtml(scoreText)}</strong>
-        </div>`;
+        eventItems.sort((a,b)=>{
+          const minuteA=a.minute===undefined||a.minute===null||a.minute===''?999:Number(a.minute);
+          const minuteB=b.minute===undefined||b.minute===null||b.minute===''?999:Number(b.minute);
+          return minuteA-minuteB;
+        });
+
+        const eventHtml=eventItems.length
+          ? `<ol class="match-event-list">${eventItems.map(item=>{
+              const teamName=item.team_side==='home'?match.home:item.team_side==='away'?match.away:'';
+              const detail=[item.player,teamName,item.note].filter(Boolean).join(' · ');
+              const minute=item.minute!==undefined&&item.minute!==null&&item.minute!==''?`${escapeHtml(item.minute)}'`:'–';
+              return `<li class="match-event ${escapeHtml(item.category)}">
+                <span class="event-minute">${minute}</span>
+                <span class="event-icon" aria-hidden="true">${item.icon}</span>
+                <span class="event-description"><strong>${escapeHtml(item.title)}</strong>${detail?`<small>${escapeHtml(detail)}</small>`:''}</span>
+              </li>`;
+            }).join('')}</ol>`
+          : '<p class="match-events-empty">Dogodki za to tekmo še niso vneseni.</p>';
+
+        return `<details class="match-details">
+          <summary class="match-row ${outcome}">
+            <span class="match-date">${escapeHtml(match.date||'')}</span>
+            <span class="match-teams">${escapeHtml(match.home||'')}<br>${escapeHtml(match.away||'')}</span>
+            <strong class="match-score">${escapeHtml(scoreText||'–')}</strong>
+            <span class="match-expand" aria-hidden="true">＋</span>
+          </summary>
+          <div class="match-event-panel">
+            <h4>Dogodki na tekmi</h4>
+            ${eventHtml}
+          </div>
+        </details>`;
       }).join('');
 
       return `<section class="match-round-group">
