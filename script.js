@@ -20,6 +20,77 @@ async function loadContent(){
     readJson('data/standings.json', [])
   ]);
 
+  // Statistika zadetkov in kartonov se izračuna iz dogodkov na tekmah.
+  const rawPlayers=Array.isArray(r)?r:[];
+  const normalizePlayerName=value=>String(value||'').trim().toLocaleLowerCase('sl')
+    .normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/\\s+/g,' ');
+  const getMatchSeason=match=>{
+    if(match.season) return String(match.season).trim();
+    const date=String(match.date||'');
+    let year=0,month=0;
+    const sl=date.match(/(\\d{1,2})\\.\\s*(\\d{1,2})\\.\\s*(\\d{4})/);
+    const iso=date.match(/(\\d{4})-(\\d{1,2})-(\\d{1,2})/);
+    if(sl){month=Number(sl[2]);year=Number(sl[3]);}
+    else if(iso){year=Number(iso[1]);month=Number(iso[2]);}
+    if(!year||month<1||month>12) return '';
+    const startYear=month>=7?year:year-1;
+    return `${startYear}/${String(startYear+1).slice(-2)}`;
+  };
+  const eventStatsByPlayer=new Map();
+  const getEventStat=(playerName,season)=>{
+    const playerKey=normalizePlayerName(playerName);
+    if(!playerKey||!season) return null;
+    if(!eventStatsByPlayer.has(playerKey)) eventStatsByPlayer.set(playerKey,new Map());
+    const seasons=eventStatsByPlayer.get(playerKey);
+    if(!seasons.has(season)) seasons.set(season,{season,goals:0,yellow_cards:0,red_cards:0});
+    return seasons.get(season);
+  };
+  (Array.isArray(matches)?matches:[]).forEach(match=>{
+    const season=getMatchSeason(match);
+    (Array.isArray(match.scorers)?match.scorers:[]).forEach(item=>{
+      const stat=getEventStat(item.player,season);
+      if(stat) stat.goals+=1;
+    });
+    (Array.isArray(match.cards)?match.cards:[]).forEach(item=>{
+      const stat=getEventStat(item.player,season);
+      if(!stat) return;
+      if(String(item.card_type||'').toLocaleLowerCase('sl').includes('rde')) stat.red_cards+=1;
+      else if(String(item.card_type||'').toLocaleLowerCase('sl').includes('rum')) stat.yellow_cards+=1;
+    });
+  });
+  const calculatedPlayers=rawPlayers.map(player=>{
+    const playerKey=normalizePlayerName(`${player.first_name||''} ${player.last_name||''}`);
+    const bySeason=new Map();
+    (Array.isArray(player.statistics)?player.statistics:[]).forEach(stat=>{
+      const season=String(stat.season||'').trim();
+      if(!season) return;
+      bySeason.set(season,{
+        ...stat,
+        season,
+        goals:0,
+        yellow_cards:0,
+        red_cards:0
+      });
+    });
+    const eventSeasons=eventStatsByPlayer.get(playerKey);
+    if(eventSeasons){
+      eventSeasons.forEach(eventStat=>{
+        const current=bySeason.get(eventStat.season)||{
+          season:eventStat.season,appearances:0,own_goals:0,
+          goals:0,yellow_cards:0,red_cards:0
+        };
+        current.goals=eventStat.goals;
+        current.yellow_cards=eventStat.yellow_cards;
+        current.red_cards=eventStat.red_cards;
+        bySeason.set(eventStat.season,current);
+      });
+    }
+    return {
+      ...player,
+      statistics:[...bySeason.values()].sort((a,b)=>String(b.season).localeCompare(String(a.season),'sl'))
+    };
+  });
+
   const set=(id,value)=>{const el=document.getElementById(id);if(el&&value)el.textContent=value};
   set('competition',s.competition);set('competition-large',s.competition);
   set('next-match',s.next_match);set('last-result',s.last_result);
@@ -121,7 +192,7 @@ async function loadContent(){
 
         const eventHtml=eventItems.length
           ? `<ol class="match-event-list">${eventItems.map(item=>{
-              const teamName=item.team_side==='home'?match.home:item.team_side==='away'?match.away:'';
+              const teamName=item.category==='other'?(item.team_side==='home'?match.home:item.team_side==='away'?match.away:''):'';
               const detail=[item.player,teamName,item.note].filter(Boolean).join(' · ');
               const minute=item.minute!==undefined&&item.minute!==null&&item.minute!==''?`${escapeHtml(item.minute)}'`:'–';
               return `<li class="match-event ${escapeHtml(item.category)}">
@@ -184,7 +255,7 @@ async function loadContent(){
   const scorersBody=document.getElementById('scorers-body');
   const scorersNote=document.getElementById('scorers-note');
   if(scorerSelect&&scorersBody){
-    const players=Array.isArray(r)?r:[];
+    const players=calculatedPlayers;
     const seasons=[...new Set(players.flatMap(player=>
       (Array.isArray(player.statistics)?player.statistics:[])
         .map(stat=>String(stat.season||'').trim())
@@ -214,7 +285,7 @@ async function loadContent(){
       if(!ranking.length){
         scorersBody.innerHTML='<tr><td colspan="4">Za izbrano obdobje še ni vnesenih zadetkov.</td></tr>';
         if(scorersNote) scorersNote.textContent=selectedSeason==='all'
-          ? 'Vnesi zadetke pri igralcih v rubriki Ekipa → Statistika po sezonah. Lestvica se bo nato izračunala samodejno.'
+          ? 'Zadetki se samodejno seštevajo iz strelcev, vnesenih pri posameznih tekmah.'
           : `Za sezono ${escapeHtml(selectedSeason)} še ni vnesenih zadetkov.`;
         return;
       }
@@ -267,7 +338,7 @@ async function loadContent(){
 
   const squad=document.getElementById('squad-grid');
   if(squad){
-    const players=Array.isArray(r)?r:[];
+    const players=calculatedPlayers;
     const playerDialog=document.getElementById('player-dialog');
     const playerDialogContent=document.getElementById('player-dialog-content');
     const closePlayerDialog=document.getElementById('player-dialog-close');
