@@ -48,8 +48,11 @@ async function loadContent(){
     return null;
   };
   const getMatchScore=match=>{
-    if(match?.home_goals!==undefined&&match?.away_goals!==undefined)
-      return [Number(match.home_goals),Number(match.away_goals)];
+    const home=match?.home_goals,away=match?.away_goals;
+    if(home!==undefined&&away!==undefined&&String(home).trim()!==''&&String(away).trim()!==''){
+      const homeNumber=Number(home),awayNumber=Number(away);
+      return Number.isFinite(homeNumber)&&Number.isFinite(awayNumber)?[homeNumber,awayNumber]:null;
+    }
     const score=String(match?.score||'').match(/^(\d+)\s*:\s*(\d+)$/);
     return score?[Number(score[1]),Number(score[2])]:null;
   };
