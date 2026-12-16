@@ -23,13 +23,13 @@ async function loadContent(){
   // Statistika zadetkov in kartonov se izračuna iz dogodkov na tekmah.
   const rawPlayers=Array.isArray(r)?r:[];
   const normalizePlayerName=value=>String(value||'').trim().toLocaleLowerCase('sl')
-    .normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/\\s+/g,' ');
+    .normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ');
   const getMatchSeason=match=>{
     if(match.season) return String(match.season).trim();
     const date=String(match.date||'');
     let year=0,month=0;
-    const sl=date.match(/(\\d{1,2})\\.\\s*(\\d{1,2})\\.\\s*(\\d{4})/);
-    const iso=date.match(/(\\d{4})-(\\d{1,2})-(\\d{1,2})/);
+    const sl=date.match(/(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/);
+    const iso=date.match(/(\d{4})-(\d{1,2})-(\d{1,2})/);
     if(sl){month=Number(sl[2]);year=Number(sl[3]);}
     else if(iso){year=Number(iso[1]);month=Number(iso[2]);}
     if(!year||month<1||month>12) return '';
