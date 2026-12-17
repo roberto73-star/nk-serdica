@@ -67,12 +67,17 @@ def main() -> None:
     # Obrazec nove tekme dobi po eno vrstico za vsakega trenutno aktivnega igralca.
     # Že shranjeni zapisniki v data/matches.json se ne spreminjajo.
     appearances["default"] = [
-        {"player": name, "status": DEFAULT_APPEARANCE_STATUS}
+        {
+            "player": name,
+            "status": DEFAULT_APPEARANCE_STATUS,
+            "goalkeeper": False,
+            "captain": False,
+        }
         for name in active_names
     ]
     appearances["description"] = (
         "Seznam aktivnih igralcev se samodejno pripravi iz Baze igralcev. "
-        "Pri vsakem izberi stanje. Pri vstopu s klopi dodaj minuto in igralca, ki ga je zamenjal. "
+        "Pri vsakem izberi stanje. Pri prvi postavi označi vratarja in kapetana; vratar bo prvi, kapetan z oznako K. ""Pri vstopu s klopi dodaj minuto in igralca, ki ga je zamenjal. "
         "Že shranjeni zapisniki se ob deaktivaciji ne spreminjajo."
     )
 
