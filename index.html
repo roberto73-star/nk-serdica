@@ -6,7 +6,7 @@
   <meta name="description" content="Uradna spletna stran Nogometnega kluba Serdica.">
   <meta name="theme-color" content="#111111">
   <title>NK Serdica | Uradna spletna stran</title>
-  <link rel="stylesheet" href="style.css?v=20261216-15">
+  <link rel="stylesheet" href="style.css?v=20261217-1">
 </head>
 <body>
   <div class="topline" id="vrh-strani"><div class="wrap topinner"><span>⚽ NK SERDICA · 1974</span><a id="top-email" href="mailto:nkserdica1@gmail.com">nkserdica1@gmail.com</a></div></div>
@@ -144,7 +144,18 @@
     <section class="news-section" id="novice">
       <div class="wrap">
         <div class="section-head light"><div><p class="eyebrow">IZ KLUBA</p><h2>AKTUALNE <span>NOVICE.</span></h2></div><p class="section-note">Dogajanje, obvestila in utrinki iz življenja NK Serdica.</p></div>
-        <div class="news-grid" id="news-grid"><article class="news-card"><div class="news-placeholder">NK</div><div class="news-body"><span>KLUB</span><h3>Dobrodošli na spletni strani NK Serdica</h3><p>Novice bomo sproti dopolnjevali.</p></div></article></div>
+        <div class="news-carousel" id="news-carousel">
+          <div class="news-grid" id="news-grid" aria-live="polite">
+            <article class="news-card"><div class="news-placeholder">NK</div><div class="news-body"><span>KLUB</span><h3>Dobrodošli na spletni strani NK Serdica</h3><p>Novice bomo sproti dopolnjevali.</p></div></article>
+          </div>
+          <div class="news-controls">
+            <div class="news-dots" id="news-dots" aria-label="Izberi novico"></div>
+            <div class="news-arrows">
+              <button type="button" class="news-arrow" id="news-prev" aria-label="Prejšnja novica">←</button>
+              <button type="button" class="news-arrow" id="news-next" aria-label="Naslednja novica">→</button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -203,6 +214,6 @@
       <div id="player-dialog-content"></div>
     </div>
   </dialog>
-  <script src="script.js?v=20261216-10"></script>
+  <script src="script.js?v=20261217-1"></script>
 </body>
 </html>
