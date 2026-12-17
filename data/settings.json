@@ -1,4 +1,5 @@
 {
+  "hero_image": "/assets/_DSC0717.jpg",
   "club_name": "NK Serdica",
   "full_name": "Nogometni klub Serdica",
   "established": "1974",
@@ -6,7 +7,5 @@
   "tagline": "Skupaj za Serdico.",
   "email": "nkserdica1@gmail.com",
   "next_match": "Podatki o naslednji tekmi bodo objavljeni.",
-  "last_result": "Rezultat zadnje tekme bo objavljen.",
-  "facebook_url": "",
-  "hero_image": "/assets/nk-serdica-hero.webp"
+  "last_result": "Rezultat zadnje tekme bo objavljen."
 }
