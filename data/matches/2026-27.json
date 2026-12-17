@@ -335,13 +335,13 @@
         },
         {
           "player": "Anej Krancelbinder",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Alan Jurij Husar",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
@@ -353,7 +353,7 @@
         },
         {
           "player": "Mihael Čerpnjak",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
@@ -365,37 +365,39 @@
         },
         {
           "player": "Taiy Gyergyek",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Anej Svetanič",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Jožek Šarkezi",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Matija Šinko",
-          "status": "— Ni vneseno —",
+          "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
-          "captain": false
+          "captain": false,
+          "replaced_player": "Stanko Čerpnjak",
+          "minute": 75
         },
         {
           "player": "David Gergar",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Stanko Čerpnjak",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
@@ -407,9 +409,9 @@
         },
         {
           "player": "Davorin Sampl",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
-          "captain": false
+          "captain": true
         },
         {
           "player": "Aljoša Uhan",
@@ -419,7 +421,7 @@
         },
         {
           "player": "Florian Ratko",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
@@ -431,8 +433,8 @@
         },
         {
           "player": "Aleš Svetanič",
-          "status": "— Ni vneseno —",
-          "goalkeeper": false,
+          "status": "🔴 Prva postava",
+          "goalkeeper": true,
           "captain": false
         },
         {
