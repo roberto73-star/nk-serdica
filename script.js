@@ -458,21 +458,30 @@ async function loadContent(){
 
   const matchesList=document.getElementById('matches-list');
   if(matchesList&&Array.isArray(matches)){
-    const rounds=new Map();
+    const groupedSeasons=new Map();
     matches.forEach(match=>{
+      const season=getMatchSeason(match)||'Brez sezone';
+      if(!groupedSeasons.has(season)) groupedSeasons.set(season,new Map());
+      const rounds=groupedSeasons.get(season);
       const roundNumber=Number(match.round);
       const roundKey=Number.isFinite(roundNumber)&&roundNumber>0?roundNumber:'other';
       if(!rounds.has(roundKey)) rounds.set(roundKey,[]);
       rounds.get(roundKey).push(match);
     });
 
-    const orderedRounds=[...rounds.entries()].sort((a,b)=>{
-      if(a[0]==='other') return 1;
-      if(b[0]==='other') return -1;
-      return Number(b[0])-Number(a[0]);
+    const orderedSeasons=[...groupedSeasons.entries()].sort((a,b)=>{
+      const yearA=Number(String(a[0]).match(/\\d{4}/)?.[0]||0);
+      const yearB=Number(String(b[0]).match(/\\d{4}/)?.[0]||0);
+      return yearB-yearA||String(b[0]).localeCompare(String(a[0]),'sl');
     });
 
-    matchesList.innerHTML=orderedRounds.map(([round,roundMatches])=>{
+    matchesList.innerHTML=orderedSeasons.map(([season,rounds])=>{
+      const orderedRounds=[...rounds.entries()].sort((a,b)=>{
+        if(a[0]==='other') return 1;
+        if(b[0]==='other') return -1;
+        return Number(b[0])-Number(a[0]);
+      });
+      const roundHtml=orderedRounds.map(([round,roundMatches])=>{
       const title=round==='other'?'DODATNE TEKME':`${round}. TEKMOVALNI KROG`;
       const rows=roundMatches.map(match=>{
         const scoreText=match.score || (
@@ -614,6 +623,11 @@ async function loadContent(){
       return `<section class="match-round-group">
         <h3 class="match-round-heading">${escapeHtml(title)}</h3>
         <div class="match-round-games">${rows}</div>
+      </section>`;
+      }).join('');
+      return `<section class="match-season-group">
+        <h3 class="match-season-heading">SEZONA ${escapeHtml(season)}</h3>
+        ${roundHtml}
       </section>`;
     }).join('');
   }
