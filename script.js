@@ -10,12 +10,35 @@ async function loadContent(){
     }
   };
 
+  // Tekme so shranjene v ločenih datotekah po sezonah.
+  // Manifest vsebuje poti do vseh sezonskih datotek.
+  const readSeasonMatches = async () => {
+    const seasonFiles = await readJson('data/match-seasons.json', []);
+    if (!Array.isArray(seasonFiles) || !seasonFiles.length) {
+      // Združljivost s staro lokacijo za primer nepopolne selitve.
+      return await readJson('data/matches.json', []);
+    }
+
+    const seasonDocuments = await Promise.all(
+      seasonFiles.map(path => readJson(path, null))
+    );
+
+    return seasonDocuments.flatMap(document => {
+      if (!document || !Array.isArray(document.matches)) return [];
+      const season = String(document.season || '').trim();
+      return document.matches.map(match => ({
+        ...match,
+        season: match.season || season
+      }));
+    });
+  };
+
   const [s,n,r,m,matches,h,officialStandings,gallery,sponsors,archive] = await Promise.all([
     readJson('data/settings.json', {}),
     readJson('data/news.json', []),
     readJson('data/roster.json', []),
     readJson('data/management.json', {}),
-    readJson('data/matches.json', []),
+    readSeasonMatches(),
     readJson('data/history.json', {}),
     readJson('data/standings.json', []),
     readJson('data/gallery.json', []),
