@@ -836,7 +836,7 @@ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classLis
 
 // Spustne rubrike na glavni strani.
 function setupSectionAccordions(){
-  const sectionIds=['klub','ekipa','koledar','zgodovina','vodstvo','rezultati','lestvica','strelci','statistika','novice','galerija','arhiv','tekmovanje'];
+  const sectionIds=['klub','ekipa','koledar','vodstvo','rezultati','lestvica','strelci','statistika','galerija','arhiv','tekmovanje'];
   sectionIds.forEach(id=>{
     const section=document.getElementById(id);
     const heading=section?.querySelector('.section-head');
