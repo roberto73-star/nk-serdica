@@ -218,8 +218,96 @@ async function loadContent(){
   }
 
   const grid=document.getElementById('news-grid');
-  if(grid&&Array.isArray(n)&&n.length){
-    grid.innerHTML=n.slice(0,4).map(item=>`<article class="news-card">${item.image?`<img src="${escapeHtml(item.image)}" alt="">`:'<div class="news-placeholder">NK</div>'}<div class="news-body"><span>${escapeHtml(item.category||'NOVICA')} · ${escapeHtml(item.date||'')}</span><h3>${escapeHtml(item.title||'')}</h3><p>${escapeHtml(item.summary||'')}</p></div></article>`).join('');
+  const newsCarousel=document.getElementById('news-carousel');
+  const newsDots=document.getElementById('news-dots');
+  const newsPrev=document.getElementById('news-prev');
+  const newsNext=document.getElementById('news-next');
+  if(grid&&newsCarousel){
+    const newsItems=(Array.isArray(n)?n:[])
+      .filter(item=>item&&item.title)
+      .slice()
+      .sort((a,b)=>{
+        const dateA=Date.parse(a.date||'')||0;
+        const dateB=Date.parse(b.date||'')||0;
+        return dateB-dateA;
+      })
+      .slice(0,5);
+    let newsIndex=0;
+    let newsTimer=null;
+
+    const formatNewsDate=value=>{
+      const match=String(value||'').match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+      return match? `${match[3].padStart(2,'0')}. ${match[2].padStart(2,'0')}. ${match[1]}` : String(value||'');
+    };
+    const stopNewsTimer=()=>{
+      if(newsTimer){clearInterval(newsTimer);newsTimer=null;}
+    };
+    const startNewsTimer=()=>{
+      stopNewsTimer();
+      if(newsItems.length>1&&!newsCarousel.matches(':hover')&&!newsCarousel.contains(document.activeElement)&&!document.hidden){
+        newsTimer=setInterval(()=>showNews(newsIndex+1),6500);
+      }
+    };
+    const showNews=index=>{
+      if(!newsItems.length) return;
+      newsIndex=(index+newsItems.length)%newsItems.length;
+      const item=newsItems[newsIndex];
+      const image=item.image
+        ? `<img class="news-cover-image" src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title||'Naslovna fotografija novice')}" loading="${newsIndex===0?'eager':'lazy'}">`
+        : '<div class="news-placeholder">NK SERDICA</div>';
+      const link=String(item.link||'').trim();
+      const safeLink=/^(https?:\/\/|\/|#)/i.test(link)?link:'';
+      grid.innerHTML=`<article class="news-card">
+        <div class="news-image">${image}<span class="news-image-mark">NK SERDICA · 1974</span></div>
+        <div class="news-body">
+          <span class="news-meta">${escapeHtml(item.category||'NOVICE')}${item.date?` · ${escapeHtml(formatNewsDate(item.date))}`:''}</span>
+          <h3>${escapeHtml(item.title||'')}</h3>
+          ${item.summary?`<p>${escapeHtml(item.summary)}</p>`:''}
+          ${safeLink?`<a class="news-read-more" href="${escapeHtml(safeLink)}" ${/^https?:\/\//i.test(safeLink)?'target="_blank" rel="noopener"':''}>PREBERI VEČ <span>→</span></a>`:''}
+        </div>
+      </article>`;
+      if(newsDots){
+        [...newsDots.children].forEach((dot,dotIndex)=>{
+          dot.classList.toggle('active',dotIndex===newsIndex);
+          dot.setAttribute('aria-current',dotIndex===newsIndex?'true':'false');
+        });
+      }
+      startNewsTimer();
+    };
+
+    if(newsItems.length){
+      if(newsDots){
+        newsDots.innerHTML=newsItems.map((item,index)=>
+          `<button type="button" class="news-dot${index===0?' active':''}" data-news-index="${index}" aria-label="Prikaži novico: ${escapeHtml(item.title)}" aria-current="${index===0?'true':'false'}"></button>`
+        ).join('');
+        newsDots.addEventListener('click',event=>{
+          const dot=event.target.closest('.news-dot');
+          if(dot){showNews(Number(dot.dataset.newsIndex));}
+        });
+      }
+      newsPrev?.addEventListener('click',()=>showNews(newsIndex-1));
+      newsNext?.addEventListener('click',()=>showNews(newsIndex+1));
+      newsCarousel.addEventListener('mouseenter',stopNewsTimer);
+      newsCarousel.addEventListener('mouseleave',startNewsTimer);
+      newsCarousel.addEventListener('focusin',stopNewsTimer);
+      newsCarousel.addEventListener('focusout',()=>{
+        if(!newsCarousel.contains(document.activeElement)) startNewsTimer();
+      });
+      document.addEventListener('visibilitychange',()=>{
+        if(document.hidden) stopNewsTimer();
+        else startNewsTimer();
+      });
+      showNews(0);
+    }else{
+      grid.innerHTML='<article class="news-card"><div class="news-placeholder">NK SERDICA</div><div class="news-body"><span>IZ KLUBA</span><h3>Novice pripravljamo.</h3><p>Nove novice bodo kmalu objavljene.</p></div></article>';
+      if(newsDots) newsDots.innerHTML='';
+      if(newsPrev) newsPrev.hidden=true;
+      if(newsNext) newsNext.hidden=true;
+    }
+    if(newsItems.length<=1){
+      if(newsPrev) newsPrev.hidden=true;
+      if(newsNext) newsNext.hidden=true;
+    }
   }
 
   // Galerija fotografij.
