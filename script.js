@@ -752,32 +752,26 @@ async function loadContent(){
   }
 
   const squad=document.getElementById('squad-grid');
-  const inactiveSquadWrap=document.getElementById('inactive-squad-wrap');
-  const inactiveSquad=document.getElementById('inactive-squad-grid');
-  const renderPlayerCards=players=>players.map(player=>{
+  // Na javni strani so predstavljeni samo aktivni igralci.
+  // Neaktivni ostanejo v interni bazi in v zgodovinskih dogodkih/statistiki.
+  const activeRoster=calculatedPlayers.filter(isActivePlayer);
+  const renderActivePlayerCards=players=>players.map(player=>{
     const index=calculatedPlayers.indexOf(player);
     const name=((player.first_name||'')+' '+(player.last_name||'')).trim();
-    const active=isActivePlayer(player);
     const photo=player.photo
       ? `<img src="${escapeHtml(player.photo)}" alt="${escapeHtml(name)}" loading="lazy" onerror="this.remove()">`
       : '';
-    return `<article class="player-card${active?'':' inactive-player-card'}">
+    return `<article class="player-card">
       <div class="player-photo">${photo}<span class="player-number">${escapeHtml(player.number||'')}</span></div>
       <div class="player-info">
-        <small>${escapeHtml(player.position||'ČLAN')}${active?'':' · NEAKTIVEN'}</small>
+        <small>${escapeHtml(player.position||'ČLAN')}</small>
         <h3><button type="button" class="player-name-button" data-player-index="${index}" aria-haspopup="dialog">${escapeHtml(name)}</button></h3>
       </div>
     </article>`;
   }).join('');
   if(squad){
-    const activePlayers=calculatedPlayers.filter(isActivePlayer);
-    squad.innerHTML=activePlayers.length?renderPlayerCards(activePlayers)
+    squad.innerHTML=activeRoster.length?renderActivePlayerCards(activeRoster)
       :'<div class="squad-empty">Trenutno ni aktivnih igralcev.</div>';
-  }
-  if(inactiveSquadWrap&&inactiveSquad){
-    const inactivePlayers=calculatedPlayers.filter(player=>!isActivePlayer(player));
-    inactiveSquadWrap.hidden=!inactivePlayers.length;
-    inactiveSquad.innerHTML=renderPlayerCards(inactivePlayers);
   }
 }
 function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
