@@ -90,7 +90,7 @@ content:
             label: Sezona
             type: string
           - name: appearances
-            label: Odigrane tekme
+            label: Odigrane tekme (ročno za arhivske sezone brez postav)
             type: number
           - name: own_goals
             label: Avtogoli
