@@ -25,6 +25,7 @@ async function loadContent(){
 
   // Statistika zadetkov in kartonov se izračuna iz dogodkov na tekmah.
   const rawPlayers=Array.isArray(r)?r:[];
+  const isActivePlayer=player=>player?.active!==false;
   const normalizePlayerName=value=>String(value||'').trim().toLocaleLowerCase('sl')
     .normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ');
   const getMatchSeason=match=>{
@@ -198,7 +199,7 @@ async function loadContent(){
       <div class="player-dialog-layout">
         <div class="player-dialog-photo">${photo}</div>
         <div class="player-dialog-info">
-          <p class="player-dialog-kicker">${escapeHtml(player.position||'ČLAN')} · DRES ŠT. ${escapeHtml(player.number||'–')}</p>
+          <p class="player-dialog-kicker">${escapeHtml(player.position||'ČLAN')} · DRES ŠT. ${escapeHtml(player.number||'–')} · ${isActivePlayer(player)?'AKTIVEN':'NEAKTIVEN'}</p>
           <h2 id="player-dialog-title">${escapeHtml(name)}</h2>
           <h3>Statistika po sezonah</h3>
           ${makePlayerStats(player.statistics)}
@@ -751,22 +752,32 @@ async function loadContent(){
   }
 
   const squad=document.getElementById('squad-grid');
+  const inactiveSquadWrap=document.getElementById('inactive-squad-wrap');
+  const inactiveSquad=document.getElementById('inactive-squad-grid');
+  const renderPlayerCards=players=>players.map(player=>{
+    const index=calculatedPlayers.indexOf(player);
+    const name=((player.first_name||'')+' '+(player.last_name||'')).trim();
+    const active=isActivePlayer(player);
+    const photo=player.photo
+      ? `<img src="${escapeHtml(player.photo)}" alt="${escapeHtml(name)}" loading="lazy" onerror="this.remove()">`
+      : '';
+    return `<article class="player-card${active?'':' inactive-player-card'}">
+      <div class="player-photo">${photo}<span class="player-number">${escapeHtml(player.number||'')}</span></div>
+      <div class="player-info">
+        <small>${escapeHtml(player.position||'ČLAN')}${active?'':' · NEAKTIVEN'}</small>
+        <h3><button type="button" class="player-name-button" data-player-index="${index}" aria-haspopup="dialog">${escapeHtml(name)}</button></h3>
+      </div>
+    </article>`;
+  }).join('');
   if(squad){
-    const players=calculatedPlayers;
-    squad.innerHTML=players.length?players.map((player,index)=>{
-      const name=((player.first_name||'')+' '+(player.last_name||'')).trim();
-      const photo=player.photo
-        ? `<img src="${escapeHtml(player.photo)}" alt="${escapeHtml(name)}" loading="lazy" onerror="this.remove()">`
-        : '';
-      return `<article class="player-card">
-        <div class="player-photo">${photo}<span class="player-number">${escapeHtml(player.number||'')}</span></div>
-        <div class="player-info">
-          <small>${escapeHtml(player.position||'ČLAN')}</small>
-          <h3><button type="button" class="player-name-button" data-player-index="${index}" aria-haspopup="dialog">${escapeHtml(name)}</button></h3>
-        </div>
-      </article>`;
-    }).join(''):'<div class="squad-empty">Seznam igralcev trenutno ni na voljo.</div>';
-
+    const activePlayers=calculatedPlayers.filter(isActivePlayer);
+    squad.innerHTML=activePlayers.length?renderPlayerCards(activePlayers)
+      :'<div class="squad-empty">Trenutno ni aktivnih igralcev.</div>';
+  }
+  if(inactiveSquadWrap&&inactiveSquad){
+    const inactivePlayers=calculatedPlayers.filter(player=>!isActivePlayer(player));
+    inactiveSquadWrap.hidden=!inactivePlayers.length;
+    inactiveSquad.innerHTML=renderPlayerCards(inactivePlayers);
   }
 }
 function escapeHtml(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
