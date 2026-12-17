@@ -86,6 +86,7 @@
           "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
           "captain": false,
+          "replaced_player": "Tian Bertalanič",
           "minute": 46
         },
         {
@@ -140,19 +141,19 @@
         },
         {
           "player": "Adamo Baranja",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Alen Baranja",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Tian Bertalanič",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         }
