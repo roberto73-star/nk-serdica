@@ -99,6 +99,8 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 
 /* Results grouped by competition round */
 .matches-list{display:flex;flex-direction:column;gap:14px}
+.match-season-group{display:flex;flex-direction:column;gap:12px}
+.match-season-heading{margin:0;padding:9px 14px;background:#e8e8e6;border-left:4px solid var(--red);font-family:"Barlow Condensed",sans-serif;font-size:23px;line-height:1.1;letter-spacing:.06em;text-transform:uppercase}
 .match-round-group{background:#fff;box-shadow:0 8px 25px #00000008;border:1px solid #ececec}
 .match-round-heading{margin:0;background:#111;color:#fff;padding:12px 18px;border-left:4px solid var(--red);font-family:"Barlow Condensed",sans-serif;font-size:21px;line-height:1.1;letter-spacing:.04em}
 .match-round-games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}
