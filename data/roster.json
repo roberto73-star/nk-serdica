@@ -3,104 +3,124 @@
     "first_name": "Rok",
     "last_name": "Rogač",
     "number": "2",
-    "photo": "/assets/players/02-rok-rogac.webp"
+    "photo": "/assets/players/02-rok-rogac.webp",
+    "active": true
   },
   {
     "first_name": "Anej",
     "last_name": "Krancelbinder",
-    "number": "3"
+    "number": "3",
+    "active": true
   },
   {
     "first_name": "Alan Jurij",
     "last_name": "Husar",
-    "number": "4"
+    "number": "4",
+    "active": true
   },
   {
     "first_name": "Jakob",
     "last_name": "Rojko",
-    "number": "6"
+    "number": "6",
+    "active": true
   },
   {
     "first_name": "Mihael",
     "last_name": "Čerpnjak",
-    "number": "7"
+    "number": "7",
+    "active": true
   },
   {
     "first_name": "Andrej",
     "last_name": "Horvat",
-    "number": "8"
+    "number": "8",
+    "active": true
   },
   {
     "first_name": "Taiy",
     "last_name": "Gyergyek",
     "number": "9",
-    "photo": "/assets/players/09-taiy-gyergyek.webp"
+    "photo": "/assets/players/09-taiy-gyergyek.webp",
+    "active": true
   },
   {
     "first_name": "Anej",
     "last_name": "Svetanič",
     "number": "10",
-    "photo": "/assets/players/01-anej-svetanic.webp"
+    "photo": "/assets/players/01-anej-svetanic.webp",
+    "active": true
   },
   {
     "first_name": "Jožek",
     "last_name": "Šarkezi",
-    "number": "11"
+    "number": "11",
+    "active": true
   },
   {
     "first_name": "Matija",
     "last_name": "Šinko",
-    "number": "14"
+    "number": "14",
+    "active": true
   },
   {
     "first_name": "David",
     "last_name": "Gergar",
-    "number": "15"
+    "number": "15",
+    "active": true
   },
   {
     "first_name": "Stanko",
     "last_name": "Čerpnjak",
-    "number": "16"
+    "number": "16",
+    "active": true
   },
   {
     "first_name": "Aleks",
     "last_name": "Ropoša",
-    "number": "17"
+    "number": "17",
+    "active": true
   },
   {
     "first_name": "Davorin",
     "last_name": "Sampl",
-    "number": "18"
+    "number": "18",
+    "active": true
   },
   {
     "first_name": "Aljoša",
     "last_name": "Uhan",
-    "number": "19"
+    "number": "19",
+    "active": true
   },
   {
     "first_name": "Florian",
     "last_name": "Ratko",
-    "number": "20"
+    "number": "20",
+    "active": true
   },
   {
     "first_name": "Denis",
     "last_name": "Kočiš",
-    "number": "21"
+    "number": "21",
+    "active": true
   },
   {
     "first_name": "Aleš",
     "last_name": "Svetanič",
     "number": "86",
-    "position": "VRATAR"
+    "position": "VRATAR",
+    "active": true
   },
   {
     "first_name": "Klaudio",
     "last_name": "Zavec",
-    "number": "2"
+    "number": "2",
+    "active": true
   },
   {
     "first_name": "Jožek",
     "last_name": "Fartek",
-    "number": "5"
+    "number": "5",
+    "active": true
   }
 ]
