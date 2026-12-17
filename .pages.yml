@@ -151,88 +151,59 @@ content:
       - name: away_goals
         label: Goli gostujoče ekipe
         type: number
-      - name: starting_lineup
-        label: Začetna enajsterica
+      - name: appearances
+        label: Nastopi igralcev
         type: object
-        list: true
+        list:
+          min: 18
+          max: 18
+          collapsible:
+            collapsed: true
+            summary: '{player} — {status}'
+        description: Pri vsaki tekmi je pripravljen seznam vseh 18 igralcev. Pri vsakem izberi stanje. Pri zelenem stanju vnesi še minuto in igralca, ki ga je zamenjal.
         fields:
           - name: player
-            label: Igralec v začetni postavi
+            label: Igralec
+            type: string
+            readonly: true
+          - name: status
+            label: Nastop
+            type: select
+            default: "— Ni vneseno —"
+            options:
+              placeholder: Izberi stanje
+              values:
+                - "— Ni vneseno —"
+                - "⚪ Ni nastopil"
+                - "🔴 Prva postava"
+                - "🟢 Vstopil s klopi"
+          - name: replaced_player
+            label: Koga je zamenjal (samo pri vstopu)
             type: select
             options:
+              placeholder: Izberi igralca
               values:
-                - Anej Krancelbinder
-                - Alan Jurij Husar
-                - Jakob Rojko
-                - Mihael Čerpnjak
-                - Andrej Horvat
-                - Taiy Gyergyek
-                - Anej Svetanič
-                - Jožek Šarkezi
-                - Matija Šinko
-                - David Gergar
-                - Stanko Čerpnjak
-                - Davorin Sampl
-                - Aljoša Uhan
-                - Florian Ratko
-                - Denis Kočiš
-                - Aleš Svetanič
-                - Rok Rogač
-                - Aleks Ropoša
-      - name: substitutions
-        label: Menjave
-        type: object
-        list: true
-        fields:
+                - "Rok Rogač"
+                - "Anej Krancelbinder"
+                - "Alan Jurij Husar"
+                - "Jakob Rojko"
+                - "Mihael Čerpnjak"
+                - "Andrej Horvat"
+                - "Taiy Gyergyek"
+                - "Anej Svetanič"
+                - "Jožek Šarkezi"
+                - "Matija Šinko"
+                - "David Gergar"
+                - "Stanko Čerpnjak"
+                - "Aleks Ropoša"
+                - "Davorin Sampl"
+                - "Aljoša Uhan"
+                - "Florian Ratko"
+                - "Denis Kočiš"
+                - "Aleš Svetanič"
           - name: minute
-            label: Minuta menjave
+            label: Minuta vstopa (neobvezno)
             type: number
-          - name: player_in
-            label: Igralec, ki je vstopil
-            type: select
-            options:
-              values:
-                - Anej Krancelbinder
-                - Alan Jurij Husar
-                - Jakob Rojko
-                - Mihael Čerpnjak
-                - Andrej Horvat
-                - Taiy Gyergyek
-                - Anej Svetanič
-                - Jožek Šarkezi
-                - Matija Šinko
-                - David Gergar
-                - Stanko Čerpnjak
-                - Davorin Sampl
-                - Aljoša Uhan
-                - Florian Ratko
-                - Denis Kočiš
-                - Aleš Svetanič
-                - Rok Rogač
-                - Aleks Ropoša
-          - name: player_out
-            label: Igralec, ki je zapustil igro
-            type: select
-            options:
-              values:
-                - Anej Krancelbinder
-                - Alan Jurij Husar
-                - Jakob Rojko
-                - Mihael Čerpnjak
-                - Andrej Horvat
-                - Taiy Gyergyek
-                - Anej Svetanič
-                - Jožek Šarkezi
-                - Matija Šinko
-                - David Gergar
-                - Stanko Čerpnjak
-                - Davorin Sampl
-                - Aljoša Uhan
-                - Florian Ratko
-                - Denis Kočiš
-                - Aleš Svetanič
-                - Rok Rogač
-                - Aleks Ropoša
       - name: scorers
         label: Strelci NK Serdica
         type: object
