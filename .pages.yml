@@ -81,7 +81,7 @@ content:
         label: Aktiven v ekipi
         type: boolean
         default: true
-        description: Izklopi, ko igralec ni več član aktivne ekipe. Njegovi pretekli nastopi, zadetki in kartoni ostanejo v zgodovini.
+        description: Izklopi, ko igralec ni več član aktivne ekipe. Pretekli nastopi, zadetki in kartoni ostanejo v zgodovini. Ob spremembi statusa je treba uskladiti tudi statične sezname igralcev v obrazcu tekem.
       - name: position
         type: string
       - name: photo
