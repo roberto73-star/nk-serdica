@@ -409,7 +409,7 @@ content:
     
     
     
-      - name: news
+  - name: news
     label: Novice
     type: file
     path: data/news.json
