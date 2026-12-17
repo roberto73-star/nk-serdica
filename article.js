@@ -105,17 +105,19 @@
       const image=item.image
         ? '<img class="article-cover" src="'+escapeHtml(item.image)+'" alt="'+escapeHtml(item.title||'Naslovna fotografija novice')+'">'
         : '';
-      const content=item.content||item.body||item.summary||'';
+      const content=item.content||item.body||'';
+      const showLead=Boolean(item.summary&&String(item.summary).trim()!==String(content).trim());
+      const bodyContent=String(content).trim()?renderMarkdown(content):'<p>'+escapeHtml(item.summary||'Celoten članek še ni dodan.')+'</p>';
       const date=formatDate(item.date);
       container.innerHTML='<article class="full-article">'+
         '<a class="article-back-inline" href="index.html#novice">← VSE NOVICE</a>'+
         '<header class="article-header">'+
           '<p class="article-kicker">'+escapeHtml(item.category||'NOVICE')+(date?' · '+escapeHtml(date):'')+'</p>'+
           '<h1>'+escapeHtml(item.title||'')+'</h1>'+
-          (item.summary?'<p class="article-lead">'+escapeHtml(item.summary)+'</p>':'')+
+          (showLead?'<p class="article-lead">'+escapeHtml(item.summary)+'</p>':'')+
         '</header>'+
         (image?'<figure class="article-cover-wrap">'+image+'</figure>':'')+
-        '<div class="article-content">'+renderMarkdown(content)+'</div>'+
+        '<div class="article-content">'+bodyContent+'</div>'+
         (item.link&&safeUrl(item.link)?'<p class="article-source-link"><a href="'+escapeHtml(safeUrl(item.link))+'" target="_blank" rel="noopener">Dodatna povezava →</a></p>':'')+
         '<div class="article-bottom"><a class="btn" href="index.html#novice">← VSE NOVICE</a><a class="article-top-link" href="#vrh-strani">NA VRH ↑</a></div>'+
       '</article>';
