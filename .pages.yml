@@ -10,7 +10,7 @@ content:
       - name: hero_image
         label: Naslovna fotografija
         type: image
-        description: Izberi ali naloži fotografijo za veliko naslovno sliko. Priporočeno: ležeči format 16:9, najmanj 1600 × 900 px.
+        description: "Izberi ali naloži fotografijo za veliko naslovno sliko. Priporočeno: ležeči format 16:9, najmanj 1600 × 900 px."
       - name: club_name
         label: Ime kluba
         type: string
