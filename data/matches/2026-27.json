@@ -138,6 +138,13 @@
           "goalkeeper": false,
           "captain": false
         }
+      ],
+      "cards": [
+        {
+          "player": "Mihael Čerpnjak",
+          "card_type": "Rumeni karton",
+          "minute": 55
+        }
       ]
     },
     {
