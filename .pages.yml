@@ -166,45 +166,81 @@ content:
             collapsed: true
             summary: '{player} — {status}'
         description: Seznam aktivnih igralcev se samodejno pripravi iz Baze igralcev. Pri vsakem izberi stanje. Pri 
-          vstopu s klopi dodaj minuto in igralca, ki ga je zamenjal. Že shranjeni zapisniki se ob deaktivaciji ne 
+          vstopu s klopi dodaj minuto in igralca, ki ga je zamenjal. Pri prvi postavi označi vratarja in kapetana. Vratar bo prikazan prvi, kapetan pa z oznako K. Na tekmi označi največ enega vratarja in enega kapetana. Že shranjeni zapisniki se ob deaktivaciji ne 
           spreminjajo.
         default:
           - player: Rok Rogač
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Anej Krancelbinder
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Alan Jurij Husar
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Jakob Rojko
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Mihael Čerpnjak
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Andrej Horvat
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Taiy Gyergyek
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Anej Svetanič
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Jožek Šarkezi
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Matija Šinko
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: David Gergar
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Stanko Čerpnjak
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Aleks Ropoša
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Davorin Sampl
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Aljoša Uhan
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Florian Ratko
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Denis Kočiš
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
           - player: Aleš Svetanič
             status: — Ni vneseno —
+            goalkeeper: false
+            captain: false
         fields:
           - name: player
             label: Igralec
@@ -221,6 +257,16 @@ content:
                 - "⚪ Ni nastopil"
                 - "🔴 Prva postava"
                 - "🟢 Vstopil s klopi"
+          - name: goalkeeper
+            label: Vratar
+            type: boolean
+            default: false
+            description: Označi vratarja začetne postave. Na prikazu začetne enajsterice bo vedno prvi.
+          - name: captain
+            label: Kapetan
+            type: boolean
+            default: false
+            description: Označi kapetana začetne postave. Ob imenu bo na spletni strani prikazana oznaka K.
           - name: replaced_player
             label: Koga je zamenjal (samo pri vstopu)
             type: select
