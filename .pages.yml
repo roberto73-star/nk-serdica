@@ -81,7 +81,7 @@ content:
         label: Aktiven v ekipi
         type: boolean
         default: true
-        description: Izklopi, ko igralec ni več član aktivne ekipe. Pretekli nastopi, zadetki in kartoni ostanejo v zgodovini. Ob spremembi statusa je treba uskladiti tudi statične sezname igralcev v obrazcu tekem.
+        description: Izklopi, ko igralec ni več član aktivne ekipe. Igralca ne briši. Neaktivni igralec izgine iz obrazca za nove tekme, vsi že shranjeni nastopi, zadetki in kartoni pa ostanejo v zgodovini. Seznami v obrazcu tekem se po shranjevanju samodejno posodobijo.
       - name: position
         type: string
       - name: photo
@@ -165,7 +165,7 @@ content:
           collapsible:
             collapsed: true
             summary: '{player} — {status}'
-        description: Pri vsaki tekmi je seznam trenutnih članov ekipe. Pri vsakem izberi stanje. Pri zelenem stanju vnesi še minuto in igralca, ki ga je zamenjal.
+        description: Seznam aktivnih igralcev se samodejno pripravi iz Baze igralcev. Pri vsakem izberi stanje. Pri vstopu s klopi dodaj minuto in igralca, ki ga je zamenjal. Že shranjeni zapisniki se ob deaktivaciji ne spreminjajo.
         default:
           - player: "Rok Rogač"
             status: "— Ni vneseno —"
