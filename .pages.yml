@@ -225,6 +225,10 @@ content:
                 status: — Ni vneseno —
                 goalkeeper: false
                 captain: false
+              - player: Aleks Ropoša
+                status: — Ni vneseno —
+                goalkeeper: false
+                captain: false
               - player: Davorin Sampl
                 status: — Ni vneseno —
                 goalkeeper: false
@@ -288,6 +292,7 @@ content:
                     - Jožek Šarkezi
                     - David Gergar
                     - Stanko Čerpnjak
+                    - Aleks Ropoša
                     - Davorin Sampl
                     - Aljoša Uhan
                     - Florian Ratko
@@ -317,6 +322,7 @@ content:
                     - Jožek Šarkezi
                     - David Gergar
                     - Stanko Čerpnjak
+                    - Aleks Ropoša
                     - Davorin Sampl
                     - Aljoša Uhan
                     - Florian Ratko
@@ -346,6 +352,7 @@ content:
                     - Jožek Šarkezi
                     - David Gergar
                     - Stanko Čerpnjak
+                    - Aleks Ropoša
                     - Davorin Sampl
                     - Aljoša Uhan
                     - Florian Ratko
