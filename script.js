@@ -470,8 +470,8 @@ async function loadContent(){
     });
 
     const orderedSeasons=[...groupedSeasons.entries()].sort((a,b)=>{
-      const yearA=Number(String(a[0]).match(/\\d{4}/)?.[0]||0);
-      const yearB=Number(String(b[0]).match(/\\d{4}/)?.[0]||0);
+      const yearA=Number(String(a[0]).match(/\d{4}/)?.[0]||0);
+      const yearB=Number(String(b[0]).match(/\d{4}/)?.[0]||0);
       return yearB-yearA||String(b[0]).localeCompare(String(a[0]),'sl');
     });
 
