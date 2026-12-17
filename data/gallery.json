@@ -1,8 +1,14 @@
 [
   {
-    "title": "Članska ekipa NK Serdica",
+    "title": "NK Serdica prvak 2022/2023",
     "category": "Članska ekipa",
-    "image": "/assets/clanska-ekipa.webp",
+    "image": "/assets/IMG_20230604_193454.jpg",
+    "google_photos_url": "https://photos.app.goo.gl/rWFCPnwYyTw8y6a48",
     "description": "Članska ekipa in vodstvo NK Serdica."
+  },
+  {
+    "title": "NK Serdica Kl. Šinko - NK Kema Puconci 2025",
+    "image": "/assets/_DSC0567.jpg",
+    "google_photos_url": "https://photos.app.goo.gl/bZ6jk9mgeEeDPLdg7"
   }
 ]
