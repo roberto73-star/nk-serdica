@@ -46,6 +46,12 @@ async function loadContent(){
     readJson('data/seasons.json', [])
   ]);
 
+  // Naslovno fotografijo prebere iz Nastavitev spletne strani (Pages CMS).
+  const heroPhoto = document.querySelector('.hero-photo');
+  if (heroPhoto && typeof s.hero_image === 'string' && s.hero_image.trim()) {
+    heroPhoto.src = s.hero_image.trim();
+  }
+
   // Statistika zadetkov in kartonov se izračuna iz dogodkov na tekmah.
   const rawPlayers=Array.isArray(r)?r:[];
   const isActivePlayer=player=>player?.active!==false;
