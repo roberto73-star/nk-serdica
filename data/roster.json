@@ -4,6 +4,7 @@
     "last_name": "Rogač",
     "number": "2",
     "active": true,
+    "position": "bočni",
     "photo": "/assets/players/02-rok-rogac.webp"
   },
   {
@@ -19,6 +20,7 @@
     "last_name": "Husar",
     "number": "4",
     "active": true,
+    "position": "štoper",
     "photo": "/assets/husa.jpg"
   },
   {
@@ -26,6 +28,7 @@
     "last_name": "Rojko",
     "number": "6",
     "active": true,
+    "position": "bočni",
     "photo": "/assets/jakob.jpg"
   },
   {
@@ -49,6 +52,7 @@
     "last_name": "Gyergyek",
     "number": "9",
     "active": true,
+    "position": "bočni",
     "photo": "/assets/players/09-taiy-gyergyek.webp"
   },
   {
@@ -56,6 +60,7 @@
     "last_name": "Svetanič",
     "number": "10",
     "active": true,
+    "position": "vratar, vezist",
     "photo": "/assets/players/01-anej-svetanic.webp"
   },
   {
@@ -99,6 +104,7 @@
     "last_name": "Sampl",
     "number": "18",
     "active": true,
+    "position": "štoper",
     "photo": "/assets/sampa.jpg"
   },
   {
@@ -114,7 +120,7 @@
     "last_name": "Ratko",
     "number": "20",
     "active": true,
-    "position": "napadalec",
+    "position": "krilni napadalec",
     "photo": "/assets/flo.jpg"
   },
   {
@@ -130,19 +136,21 @@
     "last_name": "Svetanič",
     "number": "86",
     "active": true,
-    "position": "VRATAR",
+    "position": "vratar",
     "photo": "/assets/ales.jpg"
   },
   {
     "first_name": "Klaudio",
     "last_name": "Zavec",
     "number": "2",
-    "active": false
+    "active": false,
+    "position": "bočni"
   },
   {
     "first_name": "Jožek",
     "last_name": "Fartek",
     "number": "5",
-    "active": false
+    "active": false,
+    "position": "štoper"
   }
 ]
