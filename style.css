@@ -712,3 +712,28 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 .match-event.starting-lineup .event-description small{line-height:1.9;display:block}
 .match-event.starting-lineup .player-name-button{display:inline}
 .match-event.substitution .event-description small{line-height:1.6}
+
+
+/* Začetna enajsterica in menjave so del časovnice dogodkov tekme */
+.match-event.starting-lineup{
+  border-left-color:var(--red);
+  background:#fff7f7;
+  padding-top:11px;
+  padding-bottom:11px;
+}
+.match-event.starting-lineup .event-minute{
+  color:var(--red);
+  font-size:9px;
+  letter-spacing:.04em;
+  padding-top:4px;
+}
+.match-event.starting-lineup .event-description small{
+  display:block;
+  line-height:1.9;
+  margin-top:3px;
+}
+.match-event.starting-lineup .player-name-button{
+  display:inline;
+  font-size:10px;
+}
+.match-event.substitution .event-description small{line-height:1.6}
