@@ -28,7 +28,11 @@ async function loadContent(){
   const normalizePlayerName=value=>String(value||'').trim().toLocaleLowerCase('sl')
     .normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ');
   const getMatchSeason=match=>{
-    if(match.season) return String(match.season).trim();
+    if(match.season){
+      const explicit=String(match.season).trim();
+      const fullYear=explicit.match(/^(\d{4})\/(\d{4})$/);
+      return fullYear?`${fullYear[1]}/${fullYear[2].slice(-2)}`:explicit;
+    }
     const date=String(match.date||'');
     let year=0,month=0;
     const sl=date.match(/(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/);
@@ -63,16 +67,33 @@ async function loadContent(){
   ].join('|'));
 
   const eventStatsByPlayer=new Map();
+  const appearanceTrackedSeasons=new Set();
   const getEventStat=(playerName,season)=>{
     const playerKey=normalizePlayerName(playerName);
     if(!playerKey||!season) return null;
     if(!eventStatsByPlayer.has(playerKey)) eventStatsByPlayer.set(playerKey,new Map());
     const seasons=eventStatsByPlayer.get(playerKey);
-    if(!seasons.has(season)) seasons.set(season,{season,goals:0,yellow_cards:0,red_cards:0});
+    if(!seasons.has(season)) seasons.set(season,{season,appearances:0,goals:0,yellow_cards:0,red_cards:0});
     return seasons.get(season);
   };
   (Array.isArray(matches)?matches:[]).forEach(match=>{
     const season=getMatchSeason(match);
+    const startingLineup=Array.isArray(match.starting_lineup)?match.starting_lineup:[];
+    const substitutions=Array.isArray(match.substitutions)?match.substitutions:[];
+    const hasAppearanceData=Array.isArray(match.starting_lineup)||Array.isArray(match.substitutions);
+    if(hasAppearanceData&&season) appearanceTrackedSeasons.add(season);
+    const appearedPlayers=new Set();
+    startingLineup.forEach(entry=>{
+      const name=typeof entry==='string'?entry:entry?.player;
+      if(name) appearedPlayers.add(name);
+    });
+    substitutions.forEach(entry=>{
+      if(entry?.player_in) appearedPlayers.add(entry.player_in);
+    });
+    appearedPlayers.forEach(name=>{
+      const stat=getEventStat(name,season);
+      if(stat) stat.appearances+=1;
+    });
     (Array.isArray(match.scorers)?match.scorers:[]).forEach(item=>{
       const stat=getEventStat(item.player,season);
       if(stat) stat.goals+=1;
@@ -111,6 +132,13 @@ async function loadContent(){
         bySeason.set(eventStat.season,current);
       });
     }
+    appearanceTrackedSeasons.forEach(season=>{
+      const current=bySeason.get(season)||{
+        season,appearances:0,own_goals:0,goals:0,yellow_cards:0,red_cards:0
+      };
+      current.appearances=eventSeasons?.get(season)?.appearances||0;
+      bySeason.set(season,current);
+    });
     return {
       ...player,
       statistics:[...bySeason.values()].sort((a,b)=>String(b.season).localeCompare(String(a.season),'sl'))
@@ -445,6 +473,16 @@ async function loadContent(){
             team_side:item.team_side
           });
         });
+        (Array.isArray(match.substitutions)?match.substitutions:[]).forEach(item=>{
+          eventItems.push({
+            minute:item.minute,
+            category:'substitution',
+            icon:'🔄',
+            title:'Menjava',
+            player:item.player_in,
+            note:item.player_out?`Vstopil namesto ${item.player_out}`:'Vstopil v igro'
+          });
+        });
         (Array.isArray(match.events)?match.events:[]).forEach(item=>{
           const eventType=item.event_type||'Dogodek';
           const iconMap={
@@ -484,6 +522,22 @@ async function loadContent(){
             }).join('')}</ol>`
           : '<p class="match-events-empty">Dogodki za to tekmo še niso vneseni.</p>';
 
+        const startingNames=(Array.isArray(match.starting_lineup)?match.starting_lineup:[])
+          .map(entry=>typeof entry==='string'?entry:entry?.player)
+          .filter(Boolean);
+        const substitutionRows=(Array.isArray(match.substitutions)?match.substitutions:[])
+          .slice()
+          .sort((a,b)=>(Number(a.minute)||999)-(Number(b.minute)||999));
+        const lineupHtml=(startingNames.length||substitutionRows.length)
+          ? `<div class="match-lineup">
+              ${startingNames.length?`<section class="match-lineup-block"><h4>Začetna enajsterica</h4><ol class="starting-lineup-list">${startingNames.map(name=>`<li>${playerProfileLink(name)}</li>`).join('')}</ol></section>`:''}
+              ${substitutionRows.length?`<section class="match-lineup-block"><h4>Menjave</h4><ol class="substitution-list">${substitutionRows.map(item=>{
+                const minute=item.minute!==undefined&&item.minute!==null&&item.minute!==''?`${escapeHtml(item.minute)}'`:'–';
+                return `<li><span class="event-minute">${minute}</span><span class="substitution-description"><strong>${item.player_in?playerProfileLink(item.player_in):'Igralec ni izbran'}</strong><small>je vstopil namesto ${item.player_out?playerProfileLink(item.player_out):'–'}</small></span></li>`;
+              }).join('')}</ol></section>`:''}
+            </div>`
+          : '<p class="match-events-empty">Postava in menjave za to tekmo še niso vnesene.</p>';
+
         return `<details class="match-details" data-match-key="${getMatchKey(match)}">
           <summary class="match-row ${outcome}">
             <span class="match-date">${escapeHtml(match.date||'')}</span>
@@ -492,8 +546,14 @@ async function loadContent(){
             <span class="match-expand" aria-hidden="true">＋</span>
           </summary>
           <div class="match-event-panel">
-            <h4>Dogodki na tekmi</h4>
-            ${eventHtml}
+            <div class="match-lineup-panel">
+              <h4>Nastopi igralcev</h4>
+              ${lineupHtml}
+            </div>
+            <div class="match-timeline-panel">
+              <h4>Dogodki na tekmi</h4>
+              ${eventHtml}
+            </div>
           </div>
         </details>`;
       }).join('');
