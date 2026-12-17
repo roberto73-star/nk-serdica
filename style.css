@@ -963,3 +963,37 @@ body.holiday-mode .holiday-effects{visibility:visible}
   .facebook-header:hover,.contact-info .facebook-contact:hover{transform:none}
 }
 
+/* Povezava na MNZ Murska Sobota v razdelku Naše tekmovanje */
+.competition-link{
+  color:inherit;
+  text-decoration:none;
+  cursor:pointer;
+  position:relative;
+  transform:translateZ(0);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+@media (hover:hover) and (pointer:fine){
+  .competition-link:hover{
+    transform:scale(1.025);
+    border-left-color:#ed0012;
+    box-shadow:0 12px 32px rgba(0,0,0,.10),
+               0 0 0 1px rgba(218,0,20,.14),
+               0 0 20px rgba(218,0,20,.26);
+  }
+  .competition-link:hover .panel-arrow{
+    transform:scale(1.12);
+    text-shadow:0 0 12px rgba(218,0,20,.6);
+  }
+}
+.competition-link .panel-arrow{transition:transform .28s ease,text-shadow .28s ease}
+.competition-link:focus-visible{
+  outline:3px solid var(--red);
+  outline-offset:4px;
+}
+.competition-link:active{transform:scale(1.01)}
+@media(prefers-reduced-motion:reduce){
+  .competition-link,.competition-link .panel-arrow{transition:none}
+  .competition-link:hover,.competition-link:active{transform:none}
+  .competition-link:hover .panel-arrow{transform:none}
+}
+
