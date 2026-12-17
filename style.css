@@ -758,3 +758,88 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 .inactive-player-card .player-photo img{filter:grayscale(100%)}
 .inactive-player-card .player-info{border-top-color:#999}
 .inactive-player-card .player-info small{color:#777}
+
+
+/* Praznično vzdušje – stikalo, lučke, smrečice in sneženje */
+.topinner{gap:12px}
+.topinner #top-email{margin-left:auto}
+.holiday-toggle{
+  display:inline-flex;align-items:center;gap:6px;flex:none;
+  padding:5px 10px;border:1px solid #ffffff45;border-radius:999px;
+  background:#202820;color:#fff;font:800 9px/1 Inter,Arial,sans-serif;
+  letter-spacing:.04em;white-space:nowrap;cursor:pointer;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease
+}
+.holiday-toggle:hover{background:#315c3f;border-color:#f1d58a;transform:translateY(-1px)}
+.holiday-toggle:focus-visible{outline:2px solid #f1d58a;outline-offset:3px}
+.holiday-toggle>span:first-child{font-size:13px}
+.holiday-toggle-state{color:#f3d37b}
+.holiday-toggle[aria-pressed="false"] .holiday-toggle-state{color:#ccc}
+.hero-holiday-lights,.holiday-tree{display:none}
+body.holiday-mode .hero-holiday-lights,
+body.holiday-mode .holiday-tree{display:block}
+.hero-holiday-lights{
+  position:absolute;z-index:1;top:0;left:0;right:0;height:35px;pointer-events:none;
+  background:
+    radial-gradient(circle,#ffe7a0 0 2.5px,rgba(255,215,120,.2) 3.5px,transparent 6px) 18px 17px/46px 30px repeat-x,
+    radial-gradient(circle,#ff7777 0 2px,transparent 4px) 41px 20px/92px 28px repeat-x,
+    radial-gradient(circle,#9be3b0 0 2px,transparent 4px) 64px 21px/138px 28px repeat-x;
+  filter:drop-shadow(0 0 4px #f4cf77);
+  animation:holiday-lights-glow 2.8s ease-in-out infinite alternate
+}
+.hero-holiday-lights::before{
+  content:"";position:absolute;left:-2%;right:-2%;top:-9px;height:29px;
+  border-top:2px solid rgba(27,38,27,.9);border-radius:0 0 50% 50%
+}
+@keyframes holiday-lights-glow{from{opacity:.72}to{opacity:1}}
+.holiday-tree{
+  position:absolute;z-index:1;bottom:15px;width:82px;height:128px;
+  pointer-events:none;filter:drop-shadow(0 4px 5px #0005);opacity:.9
+}
+.holiday-tree-left{left:max(20px,calc((100vw - 1160px)/2 - 4px))}
+.holiday-tree-right{right:max(112px,calc((100vw - 1160px)/2 + 96px));transform:scale(.82);transform-origin:bottom center}
+.holiday-tree-layer{position:absolute;left:50%;transform:translateX(-50%);clip-path:polygon(50% 0,100% 100%,0 100%);background:linear-gradient(90deg,#0d422d,#19764a 52%,#0b3828)}
+.tree-layer-one{top:18px;width:42px;height:43px}
+.tree-layer-two{top:38px;width:61px;height:53px}
+.tree-layer-three{top:62px;width:82px;height:57px}
+.holiday-tree-trunk{position:absolute;left:37px;bottom:0;width:9px;height:18px;background:#70472c;border-radius:1px}
+.holiday-tree-star{position:absolute;top:1px;left:34px;color:#f5d477;font-size:17px;text-shadow:0 0 8px #f5d477}
+.holiday-tree::after{
+  content:"";position:absolute;top:48px;left:16px;width:53px;height:60px;
+  background:
+    radial-gradient(circle at 20% 27%,#f2d177 0 2.5px,transparent 3.5px),
+    radial-gradient(circle at 70% 22%,#e65b61 0 2.5px,transparent 3.5px),
+    radial-gradient(circle at 46% 52%,#f2d177 0 2.5px,transparent 3.5px),
+    radial-gradient(circle at 81% 66%,#e65b61 0 2.5px,transparent 3.5px),
+    radial-gradient(circle at 18% 82%,#e6e9f1 0 2.5px,transparent 3.5px);
+  filter:drop-shadow(0 0 3px #f2d177)
+}
+.holiday-effects{
+  position:fixed;inset:0;z-index:4;overflow:hidden;pointer-events:none;
+  visibility:hidden;contain:strict
+}
+body.holiday-mode .holiday-effects{visibility:visible}
+.holiday-snow{position:absolute;inset:0;overflow:hidden}
+.holiday-snowflake{
+  position:absolute;top:-22px;color:#fff;text-shadow:0 1px 5px #42627b90;
+  line-height:1;user-select:none;animation:holiday-snow-fall linear infinite
+}
+@keyframes holiday-snow-fall{
+  0%{transform:translate3d(0,-25px,0) rotate(0deg)}
+  50%{transform:translate3d(24px,52vh,0) rotate(150deg)}
+  100%{transform:translate3d(-12px,105vh,0) rotate(330deg)}
+}
+@media(max-width:760px){
+  .topinner{height:auto;min-height:38px;flex-wrap:wrap;gap:7px;padding-top:6px;padding-bottom:6px}
+  .topinner #top-email{margin-left:auto;font-size:9px;letter-spacing:.03em}
+  .holiday-toggle{padding:5px 8px;font-size:8px}
+  .holiday-toggle-label{display:none}
+  .holiday-tree{transform:scale(.58);transform-origin:bottom left;bottom:8px}
+  .holiday-tree-left{left:-8px}
+  .holiday-tree-right{right:50px;transform:scale(.5);transform-origin:bottom right}
+  .hero-holiday-lights{height:27px;background-size:38px 26px,76px 24px,114px 24px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-holiday-lights{animation:none}
+  .holiday-snowflake{animation:none;top:auto}
+}

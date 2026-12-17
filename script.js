@@ -908,5 +908,51 @@ function setupSectionAccordions(){
   });
 }
 
+
+function setupHolidayEffects(){
+  const toggle=document.getElementById('holiday-toggle');
+  const snow=document.getElementById('holiday-snow');
+  if(!toggle||!snow) return;
+
+  const flakes=document.createDocumentFragment();
+  for(let i=0;i<32;i++){
+    const flake=document.createElement('span');
+    flake.className='holiday-snowflake';
+    flake.textContent=i%4===0?'❄':'•';
+    flake.style.left=((i*37)%100)+'%';
+    flake.style.animationDuration=(9+(i%9)*1.25)+'s';
+    flake.style.animationDelay=(-(i%13)*1.35)+'s';
+    flake.style.fontSize=(8+(i%5)*3)+'px';
+    flake.style.opacity=String(.38+(i%5)*.12);
+    flakes.appendChild(flake);
+  }
+  snow.replaceChildren(flakes);
+
+  let enabled=true;
+  try{
+    const saved=window.localStorage.getItem('nk-serdica-holiday-mode');
+    if(saved==='off') enabled=false;
+    if(saved==='on') enabled=true;
+  }catch(error){ /* Nastavitve ostanejo uporabne tudi brez localStorage. */ }
+
+  const applyHolidayMode=()=>{
+    document.body.classList.toggle('holiday-mode',enabled);
+    toggle.setAttribute('aria-pressed',String(enabled));
+    toggle.setAttribute('aria-label',enabled?'Izklopi praznično vzdušje':'Vklopi praznično vzdušje');
+    const state=toggle.querySelector('.holiday-toggle-state');
+    if(state) state.textContent=enabled?'VKLOPLJENO':'IZKLOPLJENO';
+    try{
+      window.localStorage.setItem('nk-serdica-holiday-mode',enabled?'on':'off');
+    }catch(error){ /* Stran deluje tudi, če brskalnik ne dovoli shranjevanja. */ }
+  };
+
+  toggle.addEventListener('click',()=>{
+    enabled=!enabled;
+    applyHolidayMode();
+  });
+  applyHolidayMode();
+}
+
 setupSectionAccordions();
+setupHolidayEffects();
 loadContent();

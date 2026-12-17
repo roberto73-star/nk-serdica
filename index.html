@@ -6,10 +6,10 @@
   <meta name="description" content="Uradna spletna stran Nogometnega kluba Serdica.">
   <meta name="theme-color" content="#111111">
   <title>NK Serdica | Uradna spletna stran</title>
-  <link rel="stylesheet" href="style.css?v=20261217-14">
+  <link rel="stylesheet" href="style.css?v=20261217-15">
 </head>
 <body>
-  <div class="topline" id="vrh-strani"><div class="wrap topinner"><span>⚽ NK SERDICA · 1974</span><a id="top-email" href="mailto:nkserdica1@gmail.com">nkserdica1@gmail.com</a></div></div>
+  <div class="topline" id="vrh-strani"><div class="wrap topinner"><span>⚽ NK SERDICA · 1974</span><a id="top-email" href="mailto:nkserdica1@gmail.com">nkserdica1@gmail.com</a><button type="button" class="holiday-toggle" id="holiday-toggle" aria-pressed="true" aria-label="Izklopi praznično vzdušje"><span aria-hidden="true">🎄</span><span class="holiday-toggle-label">Praznično vzdušje</span><span class="holiday-toggle-state">VKLOPLJENO</span></button></div></div>
   <header class="header">
     <div class="wrap nav">
       <a class="brand" href="#domov"><img src="assets/grb-nk-serdica.webp" alt="Grb NK Serdica"><span><b>NK SERDICA</b><small>OD LETA 1974</small></span></a>
@@ -24,6 +24,9 @@
     <section class="hero" id="domov">
       <img class="hero-photo" src="assets/nk-serdica-hero.webp" alt="Nogometna tekma članske ekipe NK Serdica na domačem igrišču">
       <div class="hero-shade"></div>
+      <div class="hero-holiday-lights" aria-hidden="true"></div>
+      <div class="holiday-tree holiday-tree-left" aria-hidden="true"><span class="holiday-tree-star">★</span><span class="holiday-tree-layer tree-layer-one"></span><span class="holiday-tree-layer tree-layer-two"></span><span class="holiday-tree-layer tree-layer-three"></span><span class="holiday-tree-trunk"></span></div>
+      <div class="holiday-tree holiday-tree-right" aria-hidden="true"><span class="holiday-tree-star">★</span><span class="holiday-tree-layer tree-layer-one"></span><span class="holiday-tree-layer tree-layer-two"></span><span class="holiday-tree-layer tree-layer-three"></span><span class="holiday-tree-trunk"></span></div>
       <div class="wrap hero-content">
         <p class="eyebrow">NOGOMETNI KLUB · OD 1974</p>
         <h1>SKUPAJ ZA<br><span>SERDICO.</span></h1>
@@ -211,6 +214,7 @@
       <div id="player-dialog-content"></div>
     </div>
   </dialog>
-  <script src="script.js?v=20261217-14"></script>
+  <div id="holiday-effects" class="holiday-effects" aria-hidden="true"><div id="holiday-snow" class="holiday-snow"></div></div>
+  <script src="script.js?v=20261217-15"></script>
 </body>
 </html>
