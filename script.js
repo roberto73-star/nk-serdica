@@ -465,6 +465,18 @@ async function loadContent(){
         }
 
         const eventItems=[];
+        const appearanceRows=getMatchAppearances(match);
+        const startingNames=appearanceRows.filter(isStartingAppearance).map(item=>item.player).filter(Boolean);
+        if(startingNames.length){
+          eventItems.push({
+            sortOrder:-1,
+            displayMinute:'ZAČETEK',
+            category:'starting-lineup',
+            icon:'🔴',
+            title:`Začetna enajsterica (${startingNames.length})`,
+            players:startingNames
+          });
+        }
         (Array.isArray(match.scorers)?match.scorers:[]).forEach(item=>{
           eventItems.push({
             minute:item.minute,
@@ -518,16 +530,21 @@ async function loadContent(){
         });
 
         eventItems.sort((a,b)=>{
-          const minuteA=a.minute===undefined||a.minute===null||a.minute===''?999:Number(a.minute);
-          const minuteB=b.minute===undefined||b.minute===null||b.minute===''?999:Number(b.minute);
+          const minuteA=a.sortOrder!==undefined?a.sortOrder:(a.minute===undefined||a.minute===null||a.minute===''?999:Number(a.minute));
+          const minuteB=b.sortOrder!==undefined?b.sortOrder:(b.minute===undefined||b.minute===null||b.minute===''?999:Number(b.minute));
           return minuteA-minuteB;
         });
 
         const eventHtml=eventItems.length
           ? `<ol class="match-event-list">${eventItems.map(item=>{
               const teamName=item.category==='other'?(item.team_side==='home'?match.home:item.team_side==='away'?match.away:''):'';
-              const detail=[item.player?playerProfileLink(item.player):'',teamName?escapeHtml(teamName):'',item.note?escapeHtml(item.note):''].filter(Boolean).join(' · ');
-              const minute=item.minute!==undefined&&item.minute!==null&&item.minute!==''?`${escapeHtml(item.minute)}'`:'–';
+              const playerDetails=Array.isArray(item.players)
+                ? item.players.map(playerProfileLink).join(' · ')
+                : (item.player?playerProfileLink(item.player):'');
+              const detail=[playerDetails,teamName?escapeHtml(teamName):'',item.note?escapeHtml(item.note):''].filter(Boolean).join(' · ');
+              const minute=item.displayMinute||(
+                item.minute!==undefined&&item.minute!==null&&item.minute!==''?`${escapeHtml(item.minute)}'`:'–'
+              );
               return `<li class="match-event ${escapeHtml(item.category)}">
                 <span class="event-minute">${minute}</span>
                 <span class="event-icon" aria-hidden="true">${item.icon}</span>
@@ -535,21 +552,6 @@ async function loadContent(){
               </li>`;
             }).join('')}</ol>`
           : '<p class="match-events-empty">Dogodki za to tekmo še niso vneseni.</p>';
-
-        const appearanceRows=getMatchAppearances(match);
-        const startingNames=appearanceRows.filter(isStartingAppearance).map(item=>item.player).filter(Boolean);
-        const substitutionRows=appearanceRows.filter(isSubstituteAppearance)
-          .slice()
-          .sort((a,b)=>(Number(a.minute)||999)-(Number(b.minute)||999));
-        const lineupHtml=(startingNames.length||substitutionRows.length)
-          ? `<div class="match-lineup">
-              ${startingNames.length?`<section class="match-lineup-block"><h4>Začetna enajsterica <span class="appearance-count">${startingNames.length}</span></h4><ol class="starting-lineup-list">${startingNames.map(name=>`<li><span class="appearance-status-dot starting" aria-label="Začetna postava"></span>${playerProfileLink(name)}</li>`).join('')}</ol></section>`:''}
-              ${substitutionRows.length?`<section class="match-lineup-block"><h4>Vstopili s klopi <span class="appearance-count">${substitutionRows.length}</span></h4><ol class="substitution-list">${substitutionRows.map(item=>{
-                const minute=item.minute!==undefined&&item.minute!==null&&item.minute!==''?`${escapeHtml(item.minute)}'`:'–';
-                return `<li><span class="event-minute">${minute}</span><span class="appearance-status-dot substitute" aria-label="Vstopil s klopi"></span><span class="substitution-description"><strong>${item.player?playerProfileLink(item.player):'Igralec ni izbran'}</strong><small>je vstopil namesto ${item.replaced_player?playerProfileLink(item.replaced_player):'–'}</small></span></li>`;
-              }).join('')}</ol></section>`:''}
-            </div>`
-          : '<p class="match-events-empty">Nastopi igralcev za to tekmo še niso vneseni.</p>';
 
         return `<details class="match-details" data-match-key="${getMatchKey(match)}">
           <summary class="match-row ${outcome}">
@@ -559,14 +561,8 @@ async function loadContent(){
             <span class="match-expand" aria-hidden="true">＋</span>
           </summary>
           <div class="match-event-panel">
-            <div class="match-lineup-panel">
-              <h4>Nastopi igralcev</h4>
-              ${lineupHtml}
-            </div>
-            <div class="match-timeline-panel">
-              <h4>Dogodki na tekmi</h4>
-              ${eventHtml}
-            </div>
+            <h4>Dogodki tekme in nastopi igralcev</h4>
+            ${eventHtml}
           </div>
         </details>`;
       }).join('');
