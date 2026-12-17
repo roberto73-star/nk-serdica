@@ -39,6 +39,15 @@ content:
       - name: facebook_url
         label: Facebook povezava
         type: string
+      - name: instagram_url
+        label: Instagram povezava
+        type: string
+      - name: youtube_url
+        label: YouTube povezava
+        type: string
+      - name: tiktok_url
+        label: TikTok povezava
+        type: string
   - name: history
     label: Zgodovina
     type: file
