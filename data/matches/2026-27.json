@@ -1,0 +1,1631 @@
+{
+  "season": "2026/27",
+  "matches": [
+    {
+      "round": 1,
+      "date": "22. 8. 2026",
+      "home": "Cankova",
+      "away": "Serdica Kl. Šinko",
+      "home_goals": 9,
+      "away_goals": 0,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "date": "30. 8. 2026",
+      "home": "Serdica Kl. Šinko",
+      "away": "Tišina",
+      "home_goals": 0,
+      "away_goals": 9,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "date": "6. 9. 2026",
+      "home": "ŠD Bogojina",
+      "away": "Serdica Kl. Šinko",
+      "home_goals": 6,
+      "away_goals": 0,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "date": "13. 9. 2026",
+      "home": "Serdica Kl. Šinko",
+      "away": "ŠD Cven",
+      "home_goals": 0,
+      "away_goals": 5,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "date": "20. 9. 2026",
+      "home": "Hodoš",
+      "away": "Serdica Kl. Šinko",
+      "home_goals": 6,
+      "away_goals": 0,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "date": "27. 9. 2026",
+      "time": "16.00",
+      "venue": "Igrišče NK Serdica",
+      "home": "Serdica Kl. Šinko",
+      "away": "Goričanka",
+      "home_goals": 1,
+      "away_goals": 1,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "⚪ Ni nastopil",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "🟢 Vstopil s klopi",
+          "goalkeeper": false,
+          "captain": false,
+          "minute": 66
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "🟢 Vstopil s klopi",
+          "goalkeeper": false,
+          "captain": false,
+          "replaced_player": "Jožek Šarkezi",
+          "minute": 46
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "🟢 Vstopil s klopi",
+          "goalkeeper": false,
+          "captain": false,
+          "replaced_player": "Andrej Horvat",
+          "minute": 78
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "🔴 Prva postava",
+          "goalkeeper": true,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "⚪ Ni nastopil",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": true
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "⚪ Ni nastopil",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "⚪ Ni nastopil",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "🔴 Prva postava",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ],
+      "scorers": [
+        {
+          "player": "Taiy Gyergyek",
+          "minute": 17
+        }
+      ],
+      "cards": [
+        {
+          "player": "Anej Svetanič",
+          "card_type": "Rumeni karton"
+        },
+        {
+          "player": "Davorin Sampl",
+          "card_type": "Rumeni karton"
+        },
+        {
+          "player": "Jakob Rojko",
+          "card_type": "Rumeni karton"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "date": "3. 10. 2026",
+      "home": "Radenska Slatina Radgona",
+      "away": "Serdica Kl. Šinko",
+      "home_goals": 4,
+      "away_goals": 0,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "date": "11. 10. 2026",
+      "home": "Serdica Kl. Šinko",
+      "away": "Rakičan",
+      "home_goals": 2,
+      "away_goals": 4,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ],
+      "scorers": [
+        {
+          "player": "Florian Ratko",
+          "minute": 47
+        },
+        {
+          "player": "Anej Svetanič",
+          "minute": 75
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "date": "17. 10. 2026",
+      "home": "Roma",
+      "away": "Serdica Kl. Šinko",
+      "home_goals": 3,
+      "away_goals": 4,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ],
+      "scorers": [
+        {
+          "player": "Jožek Šarkezi",
+          "minute": 4
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "minute": 75
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "minute": 85
+        }
+      ],
+      "cards": [
+        {
+          "player": "Jožek Šarkezi",
+          "card_type": "Rumeni karton"
+        },
+        {
+          "player": "Davorin Sampl",
+          "card_type": "Rumeni karton"
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "date": "31. 10. 2026",
+      "home": "Serdica Kl. Šinko",
+      "away": "Tromejnik Kuzma",
+      "home_goals": 1,
+      "away_goals": 2,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ],
+      "scorers": [
+        {
+          "player": "Aleks Ropoša"
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "date": "8. 11. 2026",
+      "home": "Lipa",
+      "away": "Serdica Kl. Šinko",
+      "home_goals": 5,
+      "away_goals": 0,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "date": "15. 11. 2026",
+      "home": "Serdica Kl. Šinko",
+      "away": "Kema Puconci",
+      "home_goals": 0,
+      "away_goals": 6,
+      "appearances": [
+        {
+          "player": "Rok Rogač",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Alan Jurij Husar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jakob Rojko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Mihael Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Andrej Horvat",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Anej Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Šarkezi",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Matija Šinko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "David Gergar",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Stanko Čerpnjak",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleks Ropoša",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Davorin Sampl",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aljoša Uhan",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Florian Ratko",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Denis Kočiš",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Aleš Svetanič",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Klaudio Zavec",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        },
+        {
+          "player": "Jožek Fartek",
+          "status": "— Ni vneseno —",
+          "goalkeeper": false,
+          "captain": false
+        }
+      ]
+    }
+  ]
+}
