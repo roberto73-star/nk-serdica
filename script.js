@@ -307,6 +307,24 @@ async function loadContent(){
     if(el){el.textContent=email;el.href='mailto:'+email}
   }
 
+  // Enaka Facebook povezava v glavi, pri kontaktu in v nogi strani.
+  const facebookUrl=String(s.facebook_url||'').trim();
+  let validFacebookUrl='';
+  try{
+    const parsedFacebookUrl=new URL(facebookUrl);
+    if(['http:','https:'].includes(parsedFacebookUrl.protocol)) validFacebookUrl=parsedFacebookUrl.href;
+  }catch{}
+  ['top-facebook','contact-facebook'].forEach(id=>{
+    const link=document.getElementById(id);
+    if(!link) return;
+    if(validFacebookUrl){
+      link.href=validFacebookUrl;
+      link.hidden=false;
+    }else{
+      link.hidden=true;
+    }
+  });
+
   // Družbena omrežja so nastavljiva v Pages CMS; prazne povezave ostanejo skrite.
   const socialNav=document.getElementById('social-links');
   const socialProfiles=[
