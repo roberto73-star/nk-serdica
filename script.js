@@ -506,7 +506,7 @@ async function loadContent(){
           eventItems.push({
             minute:item.minute,
             category:'substitution',
-            icon:'🔄',
+            icon:'🟢',
             title:'Menjava',
             player:item.player,
             note:item.replaced_player?`Vstopil namesto ${item.replaced_player}`:'Vstopil v igro'
