@@ -156,16 +156,16 @@
   {
     "first_name": "Adamo",
     "last_name": "Baranja",
-    "active": false
+    "active": true
   },
   {
     "first_name": "Alen",
     "last_name": "Baranja",
-    "active": false
+    "active": true
   },
   {
     "first_name": "Tian",
     "last_name": "Bertalanič",
-    "active": false
+    "active": true
   }
 ]
