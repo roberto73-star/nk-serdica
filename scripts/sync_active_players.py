@@ -111,7 +111,7 @@ def main() -> None:
     )
     manifest = [path.relative_to(ROOT).as_posix() for path in season_files]
     MATCHES_MANIFEST_PATH.write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
@@ -126,7 +126,7 @@ def main() -> None:
             "samodejno posodobijo."
         )
 
-    with CONFIG_PATH.open("w", encoding="utf-8", newline="\\n") as stream:
+    with CONFIG_PATH.open("w", encoding="utf-8", newline="\n") as stream:
         yaml.dump(config, stream)
 
     print(
