@@ -155,12 +155,12 @@ content:
         label: Nastopi igralcev
         type: object
         list:
-          min: 18
-          max: 18
+          min: 20
+          max: 20
           collapsible:
             collapsed: true
             summary: '{player} — {status}'
-        description: Pri vsaki tekmi je pripravljen seznam vseh 18 igralcev. Pri vsakem izberi stanje. Pri zelenem stanju vnesi še minuto in igralca, ki ga je zamenjal.
+        description: Pri vsaki tekmi je pripravljen seznam vseh 20 igralcev. Pri vsakem izberi stanje. Pri zelenem stanju vnesi še minuto in igralca, ki ga je zamenjal.
         default:
           - player: "Rok Rogač"
             status: "— Ni vneseno —"
@@ -197,6 +197,10 @@ content:
           - player: "Denis Kočiš"
             status: "— Ni vneseno —"
           - player: "Aleš Svetanič"
+            status: "— Ni vneseno —"
+          - player: "Klaudio Zavec"
+            status: "— Ni vneseno —"
+          - player: "Jožek Fartek"
             status: "— Ni vneseno —"
         fields:
           - name: player
@@ -238,6 +242,8 @@ content:
                 - "Florian Ratko"
                 - "Denis Kočiš"
                 - "Aleš Svetanič"
+                - "Klaudio Zavec"
+                - "Jožek Fartek"
           - name: minute
             label: Minuta vstopa (neobvezno)
             type: number
@@ -267,6 +273,8 @@ content:
                 - Florian Ratko
                 - Denis Kočiš
                 - Aleš Svetanič
+                - Klaudio Zavec
+                - Jožek Fartek
                 - Rok Rogač
                 - Aleks Ropoša
           - name: minute
@@ -298,6 +306,8 @@ content:
                 - Florian Ratko
                 - Denis Kočiš
                 - Aleš Svetanič
+                - Klaudio Zavec
+                - Jožek Fartek
                 - Rok Rogač
                 - Aleks Ropoša
           - name: card_type
