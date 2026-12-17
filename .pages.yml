@@ -160,8 +160,6 @@ content:
         label: Nastopi igralcev
         type: object
         list:
-          min: 20
-          max: 20
           collapsible:
             collapsed: true
             summary: '{player} — {status}'
