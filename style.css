@@ -927,3 +927,39 @@ body.holiday-mode .holiday-effects{visibility:visible}
   .social-link:hover{transform:none}
 }
 
+/* Facebook povezavi tudi v glavi strani in pri kontaktnih podatkih */
+.facebook-header[hidden],.facebook-contact[hidden]{display:none!important}
+.facebook-header{
+  width:25px;height:25px;flex:0 0 25px;
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;background:#1877f2;border-radius:50%;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.facebook-header svg{width:16px;height:16px;display:block}
+.facebook-header:hover{
+  transform:scale(1.14);
+  background:#0866e4;
+  box-shadow:0 0 10px rgba(24,119,242,.6);
+}
+.contact-info .facebook-contact{
+  display:inline-flex;align-items:center;gap:9px;
+  margin-top:17px;padding:10px 14px;
+  color:#fff;background:#1877f2;border:0;border-radius:5px;
+  font-size:12px;font-weight:800;letter-spacing:.02em;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.contact-info .facebook-contact svg{width:18px;height:18px;display:block;flex:0 0 18px}
+.contact-info .facebook-contact:hover{
+  transform:translateY(-2px);
+  background:#0866e4;
+  box-shadow:0 5px 16px rgba(0,0,0,.2);
+}
+@media(max-width:760px){
+  .topinner #top-facebook{margin-left:0}
+  .contact-info .facebook-contact{margin-top:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  .facebook-header,.contact-info .facebook-contact{transition:none}
+  .facebook-header:hover,.contact-info .facebook-contact:hover{transform:none}
+}
+
