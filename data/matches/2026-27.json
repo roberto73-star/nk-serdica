@@ -86,7 +86,6 @@
           "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
           "captain": false,
-          "replaced_player": "Tian Bertalanič",
           "minute": 46
         },
         {
@@ -180,7 +179,6 @@
           "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
           "captain": false,
-          "replaced_player": "Alen Baranja",
           "minute": 58
         },
         {
@@ -941,15 +939,18 @@
       "cards": [
         {
           "player": "Anej Svetanič",
-          "card_type": "Rumeni karton"
+          "card_type": "Rumeni karton",
+          "minute": 35
         },
         {
           "player": "Davorin Sampl",
-          "card_type": "Rumeni karton"
+          "card_type": "Rumeni karton",
+          "minute": 65
         },
         {
           "player": "Jakob Rojko",
-          "card_type": "Rumeni karton"
+          "card_type": "Rumeni karton",
+          "minute": 52
         }
       ]
     },
