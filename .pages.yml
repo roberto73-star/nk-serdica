@@ -165,9 +165,9 @@ content:
           collapsible:
             collapsed: true
             summary: '{player} — {status}'
-        description: Seznam aktivnih igralcev se samodejno pripravi iz Baze igralcev. Pri vsakem izberi stanje. Pri 
-          vstopu s klopi dodaj minuto in igralca, ki ga je zamenjal. Pri prvi postavi označi vratarja in kapetana. Vratar bo prikazan prvi, kapetan pa z oznako K. Na tekmi označi največ enega vratarja in enega kapetana. Že shranjeni zapisniki se ob deaktivaciji ne 
-          spreminjajo.
+        description: Seznam aktivnih igralcev se samodejno pripravi iz Baze igralcev. Pri vsakem izberi stanje. Pri prvi
+          postavi označi vratarja in kapetana; vratar bo prvi, kapetan z oznako K. Pri vstopu s klopi dodaj minuto in 
+          igralca, ki ga je zamenjal. Že shranjeni zapisniki se ob deaktivaciji ne spreminjajo.
         default:
           - player: Rok Rogač
             status: — Ni vneseno —
