@@ -161,6 +161,43 @@ content:
             collapsed: true
             summary: '{player} — {status}'
         description: Pri vsaki tekmi je pripravljen seznam vseh 18 igralcev. Pri vsakem izberi stanje. Pri zelenem stanju vnesi še minuto in igralca, ki ga je zamenjal.
+        default:
+          - player: "Rok Rogač"
+            status: "— Ni vneseno —"
+          - player: "Anej Krancelbinder"
+            status: "— Ni vneseno —"
+          - player: "Alan Jurij Husar"
+            status: "— Ni vneseno —"
+          - player: "Jakob Rojko"
+            status: "— Ni vneseno —"
+          - player: "Mihael Čerpnjak"
+            status: "— Ni vneseno —"
+          - player: "Andrej Horvat"
+            status: "— Ni vneseno —"
+          - player: "Taiy Gyergyek"
+            status: "— Ni vneseno —"
+          - player: "Anej Svetanič"
+            status: "— Ni vneseno —"
+          - player: "Jožek Šarkezi"
+            status: "— Ni vneseno —"
+          - player: "Matija Šinko"
+            status: "— Ni vneseno —"
+          - player: "David Gergar"
+            status: "— Ni vneseno —"
+          - player: "Stanko Čerpnjak"
+            status: "— Ni vneseno —"
+          - player: "Aleks Ropoša"
+            status: "— Ni vneseno —"
+          - player: "Davorin Sampl"
+            status: "— Ni vneseno —"
+          - player: "Aljoša Uhan"
+            status: "— Ni vneseno —"
+          - player: "Florian Ratko"
+            status: "— Ni vneseno —"
+          - player: "Denis Kočiš"
+            status: "— Ni vneseno —"
+          - player: "Aleš Svetanič"
+            status: "— Ni vneseno —"
         fields:
           - name: player
             label: Igralec
