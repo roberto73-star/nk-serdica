@@ -307,6 +307,51 @@ async function loadContent(){
     if(el){el.textContent=email;el.href='mailto:'+email}
   }
 
+  // Družbena omrežja so nastavljiva v Pages CMS; prazne povezave ostanejo skrite.
+  const socialNav=document.getElementById('social-links');
+  const socialProfiles=[
+    {
+      key:'facebook_url',
+      label:'Facebook',
+      icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.6-.1-1.4-.2-2.4-.2-2.6 0-4.3 1.6-4.3 4.5V10H7.2v3h2.9v8h3.4z"/></svg>'
+    },
+    {
+      key:'instagram_url',
+      label:'Instagram',
+      icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.8" cy="6.5" r="1.25" fill="currentColor"/></svg>'
+    },
+    {
+      key:'youtube_url',
+      label:'YouTube',
+      icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.2 7.1a3 3 0 0 0-2.1-2.1C19.2 4.5 12 4.5 12 4.5s-7.2 0-9.1.5A3 3 0 0 0 .8 7.1 31 31 0 0 0 .3 12a31 31 0 0 0 .5 4.9 3 3 0 0 0 2.1 2.1c1.9.5 9.1.5 9.1.5s7.2 0 9.1-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.9 31 31 0 0 0-.5-4.9ZM9.7 15.4V8.6l5.9 3.4-5.9 3.4Z"/></svg>'
+    },
+    {
+      key:'tiktok_url',
+      label:'TikTok',
+      icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.3 2.1 1.5 3.4 3.4 3.5v3.2a8.6 8.6 0 0 1-3.4-.9v6.6a6.4 6.4 0 1 1-6.4-6.4c.4 0 .8 0 1.2.1v3.3a3.1 3.1 0 1 0 2 3V3h3.2Z"/></svg>'
+    }
+  ];
+  if(socialNav){
+    socialNav.replaceChildren();
+    socialProfiles.forEach(profile=>{
+      const raw=String(s[profile.key]||'').trim();
+      if(!raw) return;
+      let url;
+      try{url=new URL(raw)}catch{return}
+      if(!['http:','https:'].includes(url.protocol)) return;
+      const link=document.createElement('a');
+      link.className='social-link';
+      link.href=url.href;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      link.setAttribute('aria-label',profile.label);
+      link.title=profile.label;
+      link.innerHTML=profile.icon;
+      socialNav.appendChild(link);
+    });
+    socialNav.hidden=socialNav.children.length===0;
+  }
+
   const grid=document.getElementById('news-grid');
   const newsCarousel=document.getElementById('news-carousel');
   const newsDots=document.getElementById('news-dots');
