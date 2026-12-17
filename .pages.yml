@@ -66,7 +66,7 @@ content:
           - name: name
             type: string
   - name: roster
-    label: Roster
+    label: Baza igralcev
     type: file
     path: data/roster.json
     list: true
@@ -77,6 +77,11 @@ content:
         type: string
       - name: number
         type: string
+      - name: active
+        label: Aktiven v ekipi
+        type: boolean
+        default: true
+        description: Izklopi, ko igralec ni več član aktivne ekipe. Njegovi pretekli nastopi, zadetki in kartoni ostanejo v zgodovini.
       - name: position
         type: string
       - name: photo
@@ -160,7 +165,7 @@ content:
           collapsible:
             collapsed: true
             summary: '{player} — {status}'
-        description: Pri vsaki tekmi je pripravljen seznam vseh 20 igralcev. Pri vsakem izberi stanje. Pri zelenem stanju vnesi še minuto in igralca, ki ga je zamenjal.
+        description: Pri vsaki tekmi je seznam trenutnih članov ekipe. Pri vsakem izberi stanje. Pri zelenem stanju vnesi še minuto in igralca, ki ga je zamenjal.
         default:
           - player: "Rok Rogač"
             status: "— Ni vneseno —"
