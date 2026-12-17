@@ -582,3 +582,66 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
   .news-card{animation:none}
   .news-cover-image,.news-dot,.news-arrow{transition:none}
 }
+
+
+/* Povezave v karuselu odprejo celoten članek */
+.news-image-link{display:block;color:inherit;text-decoration:none;cursor:pointer}
+.news-image-link:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.news-title-link{color:inherit;text-decoration:none;transition:color .18s ease}
+.news-title-link:hover,.news-title-link:focus-visible{color:var(--red);outline:none}
+.news-read-more{cursor:pointer}
+
+/* Samostojna stran posamezne novice */
+.article-site{min-height:100vh;display:flex;flex-direction:column;background:#f4f4f2}
+.article-nav{min-height:86px;padding:10px 0;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.article-back-link,.article-back-inline{font-size:10px;font-weight:900;letter-spacing:.13em;color:#333}
+.article-back-link:hover,.article-back-inline:hover{color:var(--red)}
+.article-main{flex:1;padding-top:54px;padding-bottom:90px}
+.article-container{max-width:920px;margin:0 auto}
+.full-article{background:#fff;box-shadow:0 12px 40px #0000000a}
+.article-back-inline{display:inline-block;margin:34px 42px 0}
+.article-header{max-width:790px;margin:30px auto 34px;padding:0 42px}
+.article-kicker{margin:0 0 15px;color:var(--red);font-size:10px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
+.article-header h1{margin:0;font-family:"Barlow Condensed",Impact,sans-serif;font-size:clamp(42px,7vw,76px);line-height:.92;font-weight:900;text-transform:uppercase;color:#111}
+.article-lead{margin:20px 0 0;font-size:16px;line-height:1.75;color:#777}
+.article-cover-wrap{margin:0;width:100%;max-height:560px;overflow:hidden;background:#171717}
+.article-cover{display:block;width:100%;max-height:560px;object-fit:cover}
+.article-content{max-width:740px;margin:0 auto;padding:42px 42px 54px;font-size:15px;line-height:1.9;color:#333;overflow-wrap:anywhere}
+.article-content h1,.article-content h2,.article-content h3{font-family:"Barlow Condensed",sans-serif;font-weight:900;line-height:1.05;text-transform:uppercase;color:#111}
+.article-content h1{font-size:38px;margin:34px 0 14px}
+.article-content h2{font-size:32px;margin:32px 0 13px}
+.article-content h3{font-size:25px;margin:25px 0 10px}
+.article-content p{margin:0 0 18px}
+.article-content a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.article-content ul,.article-content ol{padding-left:24px;margin:0 0 20px}
+.article-content li{padding-left:4px;margin:5px 0}
+.article-content blockquote{margin:22px 0;padding:14px 22px;border-left:4px solid var(--red);background:#f4f4f2;color:#555}
+.article-content hr{border:0;border-top:1px solid #e5e5e5;margin:30px 0}
+.article-inline-image{display:block;max-width:100%;height:auto;margin:22px auto;border-radius:2px}
+.article-content code{padding:2px 5px;background:#eee;border-radius:3px;font-size:.9em}
+.article-source-link{max-width:740px;margin:0 auto;padding:0 42px 25px;font-size:12px}
+.article-source-link a{color:var(--red);font-weight:800}
+.article-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:25px 42px;background:#111}
+.article-bottom .btn{font-size:10px}
+.article-top-link{color:#fff;font-size:10px;font-weight:900;letter-spacing:.1em}
+.article-top-link:hover{color:var(--red)}
+.article-loading{padding:60px;text-align:center;color:#777}
+.article-not-found{background:#fff;padding:55px 42px;text-align:center}
+.article-not-found h1{font-family:"Barlow Condensed";font-size:48px;text-transform:uppercase}
+.article-not-found p{color:#777;font-size:13px;margin:14px auto 25px}
+@media(max-width:700px){
+  .article-nav{min-height:72px}
+  .article-back-link{font-size:9px}
+  .article-main{padding-top:24px;padding-bottom:55px}
+  .article-back-inline{margin:24px 22px 0}
+  .article-header{padding:0 22px;margin:23px auto 25px}
+  .article-header h1{font-size:44px}
+  .article-lead{font-size:14px}
+  .article-content{padding:28px 22px 38px;font-size:14px}
+  .article-content h1{font-size:33px}
+  .article-content h2{font-size:28px}
+  .article-content h3{font-size:23px}
+  .article-source-link{padding:0 22px 22px}
+  .article-bottom{padding:20px 22px}
+  .article-not-found{padding:40px 22px}
+}
