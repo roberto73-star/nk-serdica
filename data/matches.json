@@ -5,7 +5,81 @@
     "home": "Cankova",
     "away": "Serdica Kl. Šinko",
     "home_goals": 9,
-    "away_goals": 0
+    "away_goals": 0,
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
+    ]
   },
   {
     "round": 2,
@@ -13,7 +87,81 @@
     "home": "Serdica Kl. Šinko",
     "away": "Tišina",
     "home_goals": 0,
-    "away_goals": 9
+    "away_goals": 9,
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
+    ]
   },
   {
     "round": 3,
@@ -21,7 +169,81 @@
     "home": "ŠD Bogojina",
     "away": "Serdica Kl. Šinko",
     "home_goals": 6,
-    "away_goals": 0
+    "away_goals": 0,
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
+    ]
   },
   {
     "round": 4,
@@ -29,7 +251,81 @@
     "home": "Serdica Kl. Šinko",
     "away": "ŠD Cven",
     "home_goals": 0,
-    "away_goals": 5
+    "away_goals": 5,
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
+    ]
   },
   {
     "round": 5,
@@ -37,7 +333,81 @@
     "home": "Hodoš",
     "away": "Serdica Kl. Šinko",
     "home_goals": 6,
-    "away_goals": 0
+    "away_goals": 0,
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
+    ]
   },
   {
     "round": 6,
@@ -67,6 +437,80 @@
         "player": "Jakob Rojko",
         "card_type": "Rumeni karton"
       }
+    ],
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
     ]
   },
   {
@@ -75,7 +519,81 @@
     "home": "Radenska Slatina Radgona",
     "away": "Serdica Kl. Šinko",
     "home_goals": 4,
-    "away_goals": 0
+    "away_goals": 0,
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
+    ]
   },
   {
     "round": 8,
@@ -92,6 +610,80 @@
       {
         "player": "Anej Svetanič",
         "minute": 75
+      }
+    ],
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
       }
     ]
   },
@@ -125,6 +717,80 @@
         "player": "Davorin Sampl",
         "card_type": "Rumeni karton"
       }
+    ],
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
     ]
   },
   {
@@ -138,6 +804,80 @@
       {
         "player": "Aleks Ropoša"
       }
+    ],
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
     ]
   },
   {
@@ -146,7 +886,81 @@
     "home": "Lipa",
     "away": "Serdica Kl. Šinko",
     "home_goals": 5,
-    "away_goals": 0
+    "away_goals": 0,
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
+    ]
   },
   {
     "round": 12,
@@ -154,6 +968,80 @@
     "home": "Serdica Kl. Šinko",
     "away": "Kema Puconci",
     "home_goals": 0,
-    "away_goals": 6
+    "away_goals": 6,
+    "appearances": [
+      {
+        "player": "Rok Rogač",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Krancelbinder",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Alan Jurij Husar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jakob Rojko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Mihael Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Andrej Horvat",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Taiy Gyergyek",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Anej Svetanič",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Jožek Šarkezi",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Matija Šinko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "David Gergar",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Stanko Čerpnjak",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleks Ropoša",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Davorin Sampl",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aljoša Uhan",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Florian Ratko",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Denis Kočiš",
+        "status": "— Ni vneseno —"
+      },
+      {
+        "player": "Aleš Svetanič",
+        "status": "— Ni vneseno —"
+      }
+    ]
   }
 ]
