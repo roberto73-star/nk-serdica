@@ -65,9 +65,7 @@
   {
     "first_name": "Aleks",
     "last_name": "Ropoša",
-    "number": "17",
-    "position": "",
-    "statistics": []
+    "number": "17"
   },
   {
     "first_name": "Davorin",
@@ -94,5 +92,15 @@
     "last_name": "Svetanič",
     "number": "86",
     "position": "VRATAR"
+  },
+  {
+    "first_name": "Klaudio",
+    "last_name": "Zavec",
+    "number": "2"
+  },
+  {
+    "first_name": "Jožek",
+    "last_name": "Fartek",
+    "number": "5"
   }
 ]
