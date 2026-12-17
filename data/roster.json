@@ -10,25 +10,31 @@
     "first_name": "Anej",
     "last_name": "Krancelbinder",
     "number": "3",
-    "active": true
+    "active": true,
+    "position": "bočni",
+    "photo": "/assets/kranca.jpg"
   },
   {
     "first_name": "Alan Jurij",
     "last_name": "Husar",
     "number": "4",
-    "active": true
+    "active": true,
+    "photo": "/assets/husa.jpg"
   },
   {
     "first_name": "Jakob",
     "last_name": "Rojko",
     "number": "6",
-    "active": true
+    "active": true,
+    "photo": "/assets/jakob.jpg"
   },
   {
     "first_name": "Mihael",
     "last_name": "Čerpnjak",
     "number": "7",
-    "active": true
+    "active": true,
+    "position": "napadalec",
+    "photo": "/assets/cerp.jpg"
   },
   {
     "first_name": "Andrej",
@@ -54,7 +60,9 @@
     "first_name": "Jožek",
     "last_name": "Šarkezi",
     "number": "11",
-    "active": true
+    "active": true,
+    "position": "napadalec",
+    "photo": "/assets/jozek.jpg"
   },
   {
     "first_name": "Matija",
@@ -66,13 +74,15 @@
     "first_name": "David",
     "last_name": "Gergar",
     "number": "15",
-    "active": true
+    "active": true,
+    "photo": "/assets/david.jpg"
   },
   {
     "first_name": "Stanko",
     "last_name": "Čerpnjak",
     "number": "16",
-    "active": true
+    "active": true,
+    "photo": "/assets/cerpi.jpg"
   },
   {
     "first_name": "Aleks",
@@ -84,32 +94,40 @@
     "first_name": "Davorin",
     "last_name": "Sampl",
     "number": "18",
-    "active": true
+    "active": true,
+    "photo": "/assets/sampa.jpg"
   },
   {
     "first_name": "Aljoša",
     "last_name": "Uhan",
     "number": "19",
-    "active": true
+    "active": true,
+    "position": "vezist",
+    "photo": "/assets/uhi.jpg"
   },
   {
     "first_name": "Florian",
     "last_name": "Ratko",
     "number": "20",
-    "active": true
+    "active": true,
+    "position": "napadalec",
+    "photo": "/assets/flo.jpg"
   },
   {
     "first_name": "Denis",
     "last_name": "Kočiš",
     "number": "21",
-    "active": true
+    "active": true,
+    "position": "vezist",
+    "photo": "/assets/koca.jpg"
   },
   {
     "first_name": "Aleš",
     "last_name": "Svetanič",
     "number": "86",
     "active": true,
-    "position": "VRATAR"
+    "position": "VRATAR",
+    "photo": "/assets/ales.jpg"
   },
   {
     "first_name": "Klaudio",
