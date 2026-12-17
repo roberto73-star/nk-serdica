@@ -81,7 +81,9 @@ content:
         label: Aktiven v ekipi
         type: boolean
         default: true
-        description: Izklopi, ko igralec ni več član aktivne ekipe. Igralca ne briši. Neaktivni igralec izgine iz obrazca za nove tekme, vsi že shranjeni nastopi, zadetki in kartoni pa ostanejo v zgodovini. Seznami v obrazcu tekem se po shranjevanju samodejno posodobijo.
+        description: Izklopi, ko igralec ni več član aktivne ekipe. Igralca ne briši. Neaktivni igralec izgine iz 
+          obrazca za nove tekme, vsi že shranjeni nastopi, zadetki in kartoni pa ostanejo v zgodovini. Seznami v obrazcu
+          tekem se po shranjevanju samodejno posodobijo.
       - name: position
         type: string
       - name: photo
@@ -122,7 +124,7 @@ content:
         type: string
       - name: points
         type: number
-        
+
   - name: matches
     label: Tekme
     type: file
@@ -163,48 +165,46 @@ content:
           collapsible:
             collapsed: true
             summary: '{player} — {status}'
-        description: Seznam aktivnih igralcev se samodejno pripravi iz Baze igralcev. Pri vsakem izberi stanje. Pri vstopu s klopi dodaj minuto in igralca, ki ga je zamenjal. Že shranjeni zapisniki se ob deaktivaciji ne spreminjajo.
+        description: Seznam aktivnih igralcev se samodejno pripravi iz Baze igralcev. Pri vsakem izberi stanje. Pri 
+          vstopu s klopi dodaj minuto in igralca, ki ga je zamenjal. Že shranjeni zapisniki se ob deaktivaciji ne 
+          spreminjajo.
         default:
-          - player: "Rok Rogač"
-            status: "— Ni vneseno —"
-          - player: "Anej Krancelbinder"
-            status: "— Ni vneseno —"
-          - player: "Alan Jurij Husar"
-            status: "— Ni vneseno —"
-          - player: "Jakob Rojko"
-            status: "— Ni vneseno —"
-          - player: "Mihael Čerpnjak"
-            status: "— Ni vneseno —"
-          - player: "Andrej Horvat"
-            status: "— Ni vneseno —"
-          - player: "Taiy Gyergyek"
-            status: "— Ni vneseno —"
-          - player: "Anej Svetanič"
-            status: "— Ni vneseno —"
-          - player: "Jožek Šarkezi"
-            status: "— Ni vneseno —"
-          - player: "Matija Šinko"
-            status: "— Ni vneseno —"
-          - player: "David Gergar"
-            status: "— Ni vneseno —"
-          - player: "Stanko Čerpnjak"
-            status: "— Ni vneseno —"
-          - player: "Aleks Ropoša"
-            status: "— Ni vneseno —"
-          - player: "Davorin Sampl"
-            status: "— Ni vneseno —"
-          - player: "Aljoša Uhan"
-            status: "— Ni vneseno —"
-          - player: "Florian Ratko"
-            status: "— Ni vneseno —"
-          - player: "Denis Kočiš"
-            status: "— Ni vneseno —"
-          - player: "Aleš Svetanič"
-            status: "— Ni vneseno —"
-          - player: "Klaudio Zavec"
-            status: "— Ni vneseno —"
-          - player: "Jožek Fartek"
-            status: "— Ni vneseno —"
+          - player: Rok Rogač
+            status: — Ni vneseno —
+          - player: Anej Krancelbinder
+            status: — Ni vneseno —
+          - player: Alan Jurij Husar
+            status: — Ni vneseno —
+          - player: Jakob Rojko
+            status: — Ni vneseno —
+          - player: Mihael Čerpnjak
+            status: — Ni vneseno —
+          - player: Andrej Horvat
+            status: — Ni vneseno —
+          - player: Taiy Gyergyek
+            status: — Ni vneseno —
+          - player: Anej Svetanič
+            status: — Ni vneseno —
+          - player: Jožek Šarkezi
+            status: — Ni vneseno —
+          - player: Matija Šinko
+            status: — Ni vneseno —
+          - player: David Gergar
+            status: — Ni vneseno —
+          - player: Stanko Čerpnjak
+            status: — Ni vneseno —
+          - player: Aleks Ropoša
+            status: — Ni vneseno —
+          - player: Davorin Sampl
+            status: — Ni vneseno —
+          - player: Aljoša Uhan
+            status: — Ni vneseno —
+          - player: Florian Ratko
+            status: — Ni vneseno —
+          - player: Denis Kočiš
+            status: — Ni vneseno —
+          - player: Aleš Svetanič
+            status: — Ni vneseno —
         fields:
           - name: player
             label: Igralec
@@ -227,26 +227,24 @@ content:
             options:
               placeholder: Izberi igralca
               values:
-                - "Rok Rogač"
-                - "Anej Krancelbinder"
-                - "Alan Jurij Husar"
-                - "Jakob Rojko"
-                - "Mihael Čerpnjak"
-                - "Andrej Horvat"
-                - "Taiy Gyergyek"
-                - "Anej Svetanič"
-                - "Jožek Šarkezi"
-                - "Matija Šinko"
-                - "David Gergar"
-                - "Stanko Čerpnjak"
-                - "Aleks Ropoša"
-                - "Davorin Sampl"
-                - "Aljoša Uhan"
-                - "Florian Ratko"
-                - "Denis Kočiš"
-                - "Aleš Svetanič"
-                - "Klaudio Zavec"
-                - "Jožek Fartek"
+                - Rok Rogač
+                - Anej Krancelbinder
+                - Alan Jurij Husar
+                - Jakob Rojko
+                - Mihael Čerpnjak
+                - Andrej Horvat
+                - Taiy Gyergyek
+                - Anej Svetanič
+                - Jožek Šarkezi
+                - Matija Šinko
+                - David Gergar
+                - Stanko Čerpnjak
+                - Aleks Ropoša
+                - Davorin Sampl
+                - Aljoša Uhan
+                - Florian Ratko
+                - Denis Kočiš
+                - Aleš Svetanič
           - name: minute
             label: Minuta vstopa (neobvezno)
             type: number
@@ -260,6 +258,7 @@ content:
             type: select
             options:
               values:
+                - Rok Rogač
                 - Anej Krancelbinder
                 - Alan Jurij Husar
                 - Jakob Rojko
@@ -271,15 +270,12 @@ content:
                 - Matija Šinko
                 - David Gergar
                 - Stanko Čerpnjak
+                - Aleks Ropoša
                 - Davorin Sampl
                 - Aljoša Uhan
                 - Florian Ratko
                 - Denis Kočiš
                 - Aleš Svetanič
-                - Klaudio Zavec
-                - Jožek Fartek
-                - Rok Rogač
-                - Aleks Ropoša
           - name: minute
             label: Minuta zadetka (neobvezno)
             type: number
@@ -293,6 +289,7 @@ content:
             type: select
             options:
               values:
+                - Rok Rogač
                 - Anej Krancelbinder
                 - Alan Jurij Husar
                 - Jakob Rojko
@@ -304,15 +301,12 @@ content:
                 - Matija Šinko
                 - David Gergar
                 - Stanko Čerpnjak
+                - Aleks Ropoša
                 - Davorin Sampl
                 - Aljoša Uhan
                 - Florian Ratko
                 - Denis Kočiš
                 - Aleš Svetanič
-                - Klaudio Zavec
-                - Jožek Fartek
-                - Rok Rogač
-                - Aleks Ropoša
           - name: card_type
             label: Vrsta kartona
             type: select
