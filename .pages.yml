@@ -482,13 +482,13 @@ content:
         label: Zunanja povezava (neobvezno)
         type: string
   - name: gallery
-    label: Galerija fotografij
+    label: Fotogalerija in albumi
     type: file
     path: data/gallery.json
     list: true
     fields:
       - name: title
-        label: Naslov fotografije
+        label: Naslov albuma ali fotografije
         type: string
       - name: category
         label: Kategorija
@@ -497,10 +497,15 @@ content:
         label: Datum (neobvezno)
         type: string
       - name: image
-        label: Fotografija
+        label: Naslovna sličica albuma / fotografija
         type: image
+        description: Za album naloži eno izbrano fotografijo iz Google Photos, ki bo prikazana kot sličica na spletni strani.
+      - name: google_photos_url
+        label: Povezava do Google Photos albuma
+        type: string
+        description: Prilepi povezavo za deljenje albuma iz Google Photos. Prazno polje pomeni, da se fotografija odpre v povečavi na spletni strani.
       - name: description
-        label: Opis
+        label: Opis albuma ali fotografije
         type: string
   - name: sponsors
     label: Pokrovitelji in partnerji
