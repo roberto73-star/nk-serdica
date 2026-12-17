@@ -97,7 +97,10 @@ async function loadContent(){
   (Array.isArray(matches)?matches:[]).forEach(match=>{
     const season=getMatchSeason(match);
     const appearanceRows=getMatchAppearances(match);
-    if(appearanceRows.length&&season) appearanceTrackedSeasons.add(season);
+    const hasRecordedAppearanceStatus=appearanceRows.some(entry=>
+      isStartingAppearance(entry)||isSubstituteAppearance(entry)||String(entry?.status||'').includes('Ni nastopil')
+    );
+    if(hasRecordedAppearanceStatus&&season) appearanceTrackedSeasons.add(season);
     const appearedPlayers=new Set();
     appearanceRows.forEach(entry=>{
       if(isStartingAppearance(entry)||isSubstituteAppearance(entry)){
