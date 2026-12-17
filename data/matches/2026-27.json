@@ -507,7 +507,8 @@
           "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
           "captain": false,
-          "replaced_player": "Rok Rogač"
+          "replaced_player": "Rok Rogač",
+          "minute": 53
         },
         {
           "player": "Mihael Čerpnjak",
@@ -639,31 +640,31 @@
       "appearances": [
         {
           "player": "Rok Rogač",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Anej Krancelbinder",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Alan Jurij Husar",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Jakob Rojko",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Mihael Čerpnjak",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
@@ -675,14 +676,14 @@
         },
         {
           "player": "Taiy Gyergyek",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Anej Svetanič",
-          "status": "— Ni vneseno —",
-          "goalkeeper": false,
+          "status": "🔴 Prva postava",
+          "goalkeeper": true,
           "captain": false
         },
         {
@@ -705,7 +706,7 @@
         },
         {
           "player": "Stanko Čerpnjak",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
@@ -723,7 +724,7 @@
         },
         {
           "player": "Aljoša Uhan",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
