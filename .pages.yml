@@ -10,7 +10,8 @@ content:
       - name: hero_image
         label: Naslovna fotografija
         type: image
-        description: "Izberi ali naloži fotografijo za veliko naslovno sliko. Priporočeno: ležeči format 16:9, najmanj 1600 × 900 px."
+        description: "Izberi ali naloži fotografijo za veliko naslovno sliko. Priporočeno: ležeči format 16:9, najmanj 1600
+          × 900 px."
       - name: club_name
         label: Ime kluba
         type: string
@@ -285,6 +286,22 @@ content:
                 status: — Ni vneseno —
                 goalkeeper: false
                 captain: false
+              - player: Jožek Fartek
+                status: — Ni vneseno —
+                goalkeeper: false
+                captain: false
+              - player: Adamo Baranja
+                status: — Ni vneseno —
+                goalkeeper: false
+                captain: false
+              - player: Alen Baranja
+                status: — Ni vneseno —
+                goalkeeper: false
+                captain: false
+              - player: Tian Bertalanič
+                status: — Ni vneseno —
+                goalkeeper: false
+                captain: false
             fields:
               - name: player
                 label: Igralec
@@ -334,6 +351,10 @@ content:
                     - Florian Ratko
                     - Denis Kočiš
                     - Aleš Svetanič
+                    - Jožek Fartek
+                    - Adamo Baranja
+                    - Alen Baranja
+                    - Tian Bertalanič
               - name: minute
                 label: Minuta vstopa (neobvezno)
                 type: number
@@ -364,6 +385,10 @@ content:
                     - Florian Ratko
                     - Denis Kočiš
                     - Aleš Svetanič
+                    - Jožek Fartek
+                    - Adamo Baranja
+                    - Alen Baranja
+                    - Tian Bertalanič
               - name: minute
                 label: Minuta zadetka (neobvezno)
                 type: number
@@ -394,6 +419,10 @@ content:
                     - Florian Ratko
                     - Denis Kočiš
                     - Aleš Svetanič
+                    - Jožek Fartek
+                    - Adamo Baranja
+                    - Alen Baranja
+                    - Tian Bertalanič
               - name: card_type
                 label: Vrsta kartona
                 type: select
