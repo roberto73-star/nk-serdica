@@ -9,83 +9,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ]
   },
@@ -99,83 +139,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ]
   },
@@ -189,83 +269,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ]
   },
@@ -279,83 +399,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ]
   },
@@ -369,83 +529,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ]
   },
@@ -461,88 +661,128 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "⚪ Ni nastopil",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "🔴 Prva postava"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
         "status": "🟢 Vstopil s klopi",
+        "goalkeeper": false,
+        "captain": false,
         "minute": 66
       },
       {
         "player": "Jakob Rojko",
         "status": "🟢 Vstopil s klopi",
+        "goalkeeper": false,
+        "captain": false,
         "replaced_player": "Jožek Šarkezi",
         "minute": 46
       },
       {
         "player": "Mihael Čerpnjak",
         "status": "🟢 Vstopil s klopi",
+        "goalkeeper": false,
+        "captain": false,
         "replaced_player": "Andrej Horvat",
         "minute": 78
       },
       {
         "player": "Andrej Horvat",
-        "status": "🔴 Prva postava"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "🔴 Prva postava"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "🔴 Prva postava"
+        "status": "🔴 Prva postava",
+        "goalkeeper": true,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "🔴 Prva postava"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "🔴 Prva postava"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "⚪ Ni nastopil",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "🔴 Prva postava"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": true
       },
       {
         "player": "Aljoša Uhan",
-        "status": "⚪ Ni nastopil"
+        "status": "⚪ Ni nastopil",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "🔴 Prva postava"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "🔴 Prva postava"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "⚪ Ni nastopil"
+        "status": "⚪ Ni nastopil",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "🔴 Prva postava",
+        "goalkeeper": false,
+        "captain": false
       }
     ],
     "scorers": [
@@ -576,83 +816,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ]
   },
@@ -666,83 +946,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ],
     "scorers": [
@@ -766,83 +1086,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ],
     "scorers": [
@@ -880,83 +1240,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ],
     "scorers": [
@@ -975,83 +1375,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ]
   },
@@ -1065,83 +1505,123 @@
     "appearances": [
       {
         "player": "Rok Rogač",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Krancelbinder",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jakob Rojko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Andrej Horvat",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Taiy Gyergyek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Anej Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Šarkezi",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Matija Šinko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "David Gergar",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Stanko Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleks Ropoša",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Davorin Sampl",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aljoša Uhan",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Florian Ratko",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Denis Kočiš",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Aleš Svetanič",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Klaudio Zavec",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       },
       {
         "player": "Jožek Fartek",
-        "status": "— Ni vneseno —"
+        "status": "— Ni vneseno —",
+        "goalkeeper": false,
+        "captain": false
       }
     ]
   }
