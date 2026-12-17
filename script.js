@@ -475,7 +475,7 @@ async function loadContent(){
       return yearB-yearA||String(b[0]).localeCompare(String(a[0]),'sl');
     });
 
-    matchesList.innerHTML=orderedSeasons.map(([season,rounds])=>{
+    matchesList.innerHTML=orderedSeasons.map(([season,rounds],seasonIndex)=>{
       const orderedRounds=[...rounds.entries()].sort((a,b)=>{
         if(a[0]==='other') return 1;
         if(b[0]==='other') return -1;
@@ -625,10 +625,10 @@ async function loadContent(){
         <div class="match-round-games">${rows}</div>
       </section>`;
       }).join('');
-      return `<section class="match-season-group">
-        <h3 class="match-season-heading">SEZONA ${escapeHtml(season)}</h3>
-        ${roundHtml}
-      </section>`;
+      return `<details class="match-season-group"${seasonIndex===0?' open':''}>
+        <summary class="match-season-heading">SEZONA ${escapeHtml(season)}</summary>
+        <div class="match-season-content">${roundHtml}</div>
+      </details>`;
     }).join('');
   }
 
