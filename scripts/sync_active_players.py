@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Keep Pages CMS match-entry player lists synchronized with the active roster."""
+"""Synchronize active players into every season's match-entry schema."""
 
 from __future__ import annotations
 
@@ -11,6 +11,8 @@ from ruamel.yaml import YAML
 
 ROOT = Path(__file__).resolve().parents[1]
 ROSTER_PATH = ROOT / "data" / "roster.json"
+MATCHES_DIR = ROOT / "data" / "matches"
+MATCHES_MANIFEST_PATH = ROOT / "data" / "match-seasons.json"
 CONFIG_PATH = ROOT / ".pages.yml"
 DEFAULT_APPEARANCE_STATUS = "— Ni vneseno —"
 
@@ -56,16 +58,18 @@ def main() -> None:
     config = yaml.load(CONFIG_PATH.read_text(encoding="utf-8"))
 
     content = config.get("content") or []
-    matches_config = next((item for item in content if item.get("name") == "matches"), None)
-    if matches_config is None:
-        raise ValueError("V .pages.yml ni razdelka 'matches'.")
+    seasons_config = next((item for item in content if item.get("name") == "match-seasons"), None)
+    if seasons_config is None:
+        raise ValueError("V .pages.yml ni zbirke 'match-seasons'.")
 
-    match_fields = matches_config.get("fields") or []
+    season_fields = seasons_config.get("fields") or []
+    match_rows = find_field(season_fields, "matches")
+    match_fields = match_rows.get("fields") or []
     appearances = find_field(match_fields, "appearances")
     appearance_fields = appearances.get("fields") or []
 
-    # Obrazec nove tekme dobi po eno vrstico za vsakega trenutno aktivnega igralca.
-    # Že shranjeni zapisniki v data/matches.json se ne spreminjajo.
+    # Vsaka nova tekma dobi seznam aktivnih igralcev in prazni oznaki vratar/kapetan.
+    # Že shranjeni zapisniki po sezonah se ne prepisujejo.
     appearances["default"] = [
         {
             "player": name,
@@ -77,14 +81,14 @@ def main() -> None:
     ]
     appearances["description"] = (
         "Seznam aktivnih igralcev se samodejno pripravi iz Baze igralcev. "
-        "Pri vsakem izberi stanje. Pri prvi postavi označi vratarja in kapetana; vratar bo prvi, kapetan z oznako K. ""Pri vstopu s klopi dodaj minuto in igralca, ki ga je zamenjal. "
-        "Že shranjeni zapisniki se ob deaktivaciji ne spreminjajo."
+        "Pri vsakem izberi stanje. Pri prvi postavi označi vratarja in kapetana; "
+        "vratar bo prvi, kapetan z oznako K. Pri vstopu s klopi dodaj minuto "
+        "in igralca, ki ga je zamenjal. Že shranjeni zapisniki se ob deaktivaciji ne spreminjajo."
     )
 
     list_options = appearances.get("list")
     if isinstance(list_options, dict):
-        # Do not constrain list length: historical match sheets may contain
-        # more players than the current active roster.
+        # Historical match sheets may contain a different number of players.
         list_options.pop("min", None)
         list_options.pop("max", None)
 
@@ -97,6 +101,20 @@ def main() -> None:
         player_field = find_field(group.get("fields") or [], "player")
         player_field.setdefault("options", {})["values"] = list(active_names)
 
+    # Vsaka datoteka v data/matches predstavlja eno sezono.
+    # Manifest omogoča spletni strani, da naloži vse sezone brez ročnega spreminjanja kode.
+    MATCHES_DIR.mkdir(parents=True, exist_ok=True)
+    season_files = sorted(
+        MATCHES_DIR.glob("*.json"),
+        key=lambda path: path.stem,
+        reverse=True,
+    )
+    manifest = [path.relative_to(ROOT).as_posix() for path in season_files]
+    MATCHES_MANIFEST_PATH.write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n",
+        encoding="utf-8",
+    )
+
     # Status v bazi igralcev naj spodbuja arhiviranje namesto brisanja.
     roster_config = next((item for item in content if item.get("name") == "roster"), None)
     if roster_config is not None:
@@ -108,10 +126,13 @@ def main() -> None:
             "samodejno posodobijo."
         )
 
-    with CONFIG_PATH.open("w", encoding="utf-8", newline="\n") as stream:
+    with CONFIG_PATH.open("w", encoding="utf-8", newline="\\n") as stream:
         yaml.dump(config, stream)
 
-    print(f"Sinhroniziranih {len(active_names)} aktivnih igralcev v .pages.yml.")
+    print(
+        f"Sinhroniziranih {len(active_names)} aktivnih igralcev; "
+        f"najdenih {len(season_files)} sezon."
+    )
 
 
 if __name__ == "__main__":
