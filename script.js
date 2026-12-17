@@ -255,15 +255,15 @@ async function loadContent(){
       const image=item.image
         ? `<img class="news-cover-image" src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title||'Naslovna fotografija novice')}" loading="${newsIndex===0?'eager':'lazy'}">`
         : '<div class="news-placeholder">NK SERDICA</div>';
-      const link=String(item.link||'').trim();
-      const safeLink=/^(https?:\/\/|\/|#)/i.test(link)?link:'';
+      const slug=String(item.slug||'').trim()||String(item.title||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+      const articleUrl=`novica.html?slug=${encodeURIComponent(slug)}`;
       grid.innerHTML=`<article class="news-card">
-        <div class="news-image">${image}<span class="news-image-mark">NK SERDICA · 1974</span></div>
+        <a class="news-image news-image-link" href="${escapeHtml(articleUrl)}" aria-label="Odpri članek: ${escapeHtml(item.title||'')}">${image}<span class="news-image-mark">NK SERDICA · 1974</span></a>
         <div class="news-body">
           <span class="news-meta">${escapeHtml(item.category||'NOVICE')}${item.date?` · ${escapeHtml(formatNewsDate(item.date))}`:''}</span>
-          <h3>${escapeHtml(item.title||'')}</h3>
+          <h3><a class="news-title-link" href="${escapeHtml(articleUrl)}">${escapeHtml(item.title||'')}</a></h3>
           ${item.summary?`<p>${escapeHtml(item.summary)}</p>`:''}
-          ${safeLink?`<a class="news-read-more" href="${escapeHtml(safeLink)}" ${/^https?:\/\//i.test(safeLink)?'target="_blank" rel="noopener"':''}>PREBERI VEČ <span>→</span></a>`:''}
+          <a class="news-read-more" href="${escapeHtml(articleUrl)}">PREBERI VEČ <span>→</span></a>
         </div>
       </article>`;
       if(newsDots){
