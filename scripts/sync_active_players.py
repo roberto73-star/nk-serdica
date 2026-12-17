@@ -78,8 +78,10 @@ def main() -> None:
 
     list_options = appearances.get("list")
     if isinstance(list_options, dict):
-        list_options["min"] = len(active_names)
-        list_options["max"] = len(active_names)
+        # Do not constrain list length: historical match sheets may contain
+        # more players than the current active roster.
+        list_options.pop("min", None)
+        list_options.pop("max", None)
 
     replaced_player = find_field(appearance_fields, "replaced_player")
     replaced_player.setdefault("options", {})["values"] = list(active_names)
