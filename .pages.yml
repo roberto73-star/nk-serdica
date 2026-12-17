@@ -253,6 +253,31 @@ content:
             type: string
 
 
+
+  - name: news
+    label: Novice
+    type: file
+    path: data/news.json
+    list: true
+    fields:
+      - name: title
+        label: Naslov novice
+        type: string
+      - name: date
+        label: Datum objave (YYYY-MM-DD)
+        type: string
+      - name: category
+        label: Kategorija
+        type: string
+      - name: summary
+        label: Kratek opis
+        type: string
+      - name: image
+        label: Naslovna fotografija
+        type: image
+      - name: link
+        label: Povezava do celotne novice (neobvezno)
+        type: string
   - name: gallery
     label: Galerija fotografij
     type: file
