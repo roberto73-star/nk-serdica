@@ -177,15 +177,19 @@
       "appearances": [
         {
           "player": "Rok Rogač",
-          "status": "— Ni vneseno —",
+          "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
-          "captain": false
+          "captain": false,
+          "replaced_player": "Alen Baranja",
+          "minute": 58
         },
         {
           "player": "Anej Krancelbinder",
-          "status": "🔴 Prva postava",
+          "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
-          "captain": false
+          "captain": false,
+          "replaced_player": "Alan Jurij Husar",
+          "minute": 7
         },
         {
           "player": "Alan Jurij Husar",
