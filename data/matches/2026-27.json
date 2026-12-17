@@ -169,6 +169,7 @@
     {
       "round": 2,
       "date": "30. 8. 2026",
+      "venue": "Igrišče NK Serdica",
       "home": "Serdica Kl. Šinko",
       "away": "Tišina",
       "home_goals": 0,
@@ -182,13 +183,13 @@
         },
         {
           "player": "Anej Krancelbinder",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Alan Jurij Husar",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
@@ -200,26 +201,28 @@
         },
         {
           "player": "Mihael Čerpnjak",
-          "status": "— Ni vneseno —",
+          "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
-          "captain": false
+          "captain": false,
+          "replaced_player": "Aljoša Uhan",
+          "minute": 30
         },
         {
           "player": "Andrej Horvat",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Taiy Gyergyek",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Anej Svetanič",
-          "status": "— Ni vneseno —",
-          "goalkeeper": false,
+          "status": "🔴 Prva postava",
+          "goalkeeper": true,
           "captain": false
         },
         {
@@ -242,9 +245,11 @@
         },
         {
           "player": "Stanko Čerpnjak",
-          "status": "— Ni vneseno —",
+          "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
-          "captain": false
+          "captain": false,
+          "replaced_player": "Andrej Horvat",
+          "minute": 64
         },
         {
           "player": "Aleks Ropoša",
@@ -254,13 +259,13 @@
         },
         {
           "player": "Davorin Sampl",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
-          "captain": false
+          "captain": true
         },
         {
           "player": "Aljoša Uhan",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
@@ -278,7 +283,7 @@
         },
         {
           "player": "Aleš Svetanič",
-          "status": "— Ni vneseno —",
+          "status": "⚪ Ni nastopil",
           "goalkeeper": false,
           "captain": false
         },
@@ -296,13 +301,13 @@
         },
         {
           "player": "Adamo Baranja",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Alen Baranja",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
