@@ -96,7 +96,7 @@
     "first_name": "Aleks",
     "last_name": "Ropoša",
     "number": "17",
-    "active": false,
+    "active": true,
     "position": "napadalec"
   },
   {
@@ -152,20 +152,5 @@
     "number": "5",
     "active": false,
     "position": "štoper"
-  },
-  {
-    "first_name": "Adamo",
-    "last_name": "Baranja",
-    "active": false
-  },
-  {
-    "first_name": "Alen",
-    "last_name": "Baranja",
-    "active": false
-  },
-  {
-    "first_name": "Tian",
-    "last_name": "Bertalanič",
-    "active": false
   }
 ]
