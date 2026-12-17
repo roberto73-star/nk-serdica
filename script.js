@@ -68,6 +68,24 @@ async function loadContent(){
 
   const eventStatsByPlayer=new Map();
   const appearanceTrackedSeasons=new Set();
+  const isStartingAppearance=appearance=>String(appearance?.status||'').includes('Prva postava');
+  const isSubstituteAppearance=appearance=>String(appearance?.status||'').includes('Vstopil s klopi');
+  const getMatchAppearances=match=>{
+    if(Array.isArray(match.appearances)) return match.appearances;
+    const legacy=[
+      ...(Array.isArray(match.starting_lineup)?match.starting_lineup.map(entry=>({
+        player:typeof entry==='string'?entry:entry?.player,
+        status:'🔴 Prva postava'
+      })) : []),
+      ...(Array.isArray(match.substitutions)?match.substitutions.map(entry=>({
+        player:entry?.player_in,
+        status:'🟢 Vstopil s klopi',
+        replaced_player:entry?.player_out,
+        minute:entry?.minute
+      })) : [])
+    ];
+    return legacy;
+  };
   const getEventStat=(playerName,season)=>{
     const playerKey=normalizePlayerName(playerName);
     if(!playerKey||!season) return null;
@@ -78,17 +96,13 @@ async function loadContent(){
   };
   (Array.isArray(matches)?matches:[]).forEach(match=>{
     const season=getMatchSeason(match);
-    const startingLineup=Array.isArray(match.starting_lineup)?match.starting_lineup:[];
-    const substitutions=Array.isArray(match.substitutions)?match.substitutions:[];
-    const hasAppearanceData=Array.isArray(match.starting_lineup)||Array.isArray(match.substitutions);
-    if(hasAppearanceData&&season) appearanceTrackedSeasons.add(season);
+    const appearanceRows=getMatchAppearances(match);
+    if(appearanceRows.length&&season) appearanceTrackedSeasons.add(season);
     const appearedPlayers=new Set();
-    startingLineup.forEach(entry=>{
-      const name=typeof entry==='string'?entry:entry?.player;
-      if(name) appearedPlayers.add(name);
-    });
-    substitutions.forEach(entry=>{
-      if(entry?.player_in) appearedPlayers.add(entry.player_in);
+    appearanceRows.forEach(entry=>{
+      if(isStartingAppearance(entry)||isSubstituteAppearance(entry)){
+        if(entry?.player) appearedPlayers.add(entry.player);
+      }
     });
     appearedPlayers.forEach(name=>{
       const stat=getEventStat(name,season);
@@ -473,14 +487,14 @@ async function loadContent(){
             team_side:item.team_side
           });
         });
-        (Array.isArray(match.substitutions)?match.substitutions:[]).forEach(item=>{
+        getMatchAppearances(match).filter(isSubstituteAppearance).forEach(item=>{
           eventItems.push({
             minute:item.minute,
             category:'substitution',
             icon:'🔄',
             title:'Menjava',
-            player:item.player_in,
-            note:item.player_out?`Vstopil namesto ${item.player_out}`:'Vstopil v igro'
+            player:item.player,
+            note:item.replaced_player?`Vstopil namesto ${item.replaced_player}`:'Vstopil v igro'
           });
         });
         (Array.isArray(match.events)?match.events:[]).forEach(item=>{
@@ -522,21 +536,20 @@ async function loadContent(){
             }).join('')}</ol>`
           : '<p class="match-events-empty">Dogodki za to tekmo še niso vneseni.</p>';
 
-        const startingNames=(Array.isArray(match.starting_lineup)?match.starting_lineup:[])
-          .map(entry=>typeof entry==='string'?entry:entry?.player)
-          .filter(Boolean);
-        const substitutionRows=(Array.isArray(match.substitutions)?match.substitutions:[])
+        const appearanceRows=getMatchAppearances(match);
+        const startingNames=appearanceRows.filter(isStartingAppearance).map(item=>item.player).filter(Boolean);
+        const substitutionRows=appearanceRows.filter(isSubstituteAppearance)
           .slice()
           .sort((a,b)=>(Number(a.minute)||999)-(Number(b.minute)||999));
         const lineupHtml=(startingNames.length||substitutionRows.length)
           ? `<div class="match-lineup">
-              ${startingNames.length?`<section class="match-lineup-block"><h4>Začetna enajsterica</h4><ol class="starting-lineup-list">${startingNames.map(name=>`<li>${playerProfileLink(name)}</li>`).join('')}</ol></section>`:''}
-              ${substitutionRows.length?`<section class="match-lineup-block"><h4>Menjave</h4><ol class="substitution-list">${substitutionRows.map(item=>{
+              ${startingNames.length?`<section class="match-lineup-block"><h4>Začetna enajsterica <span class="appearance-count">${startingNames.length}</span></h4><ol class="starting-lineup-list">${startingNames.map(name=>`<li><span class="appearance-status-dot starting" aria-label="Začetna postava"></span>${playerProfileLink(name)}</li>`).join('')}</ol></section>`:''}
+              ${substitutionRows.length?`<section class="match-lineup-block"><h4>Vstopili s klopi <span class="appearance-count">${substitutionRows.length}</span></h4><ol class="substitution-list">${substitutionRows.map(item=>{
                 const minute=item.minute!==undefined&&item.minute!==null&&item.minute!==''?`${escapeHtml(item.minute)}'`:'–';
-                return `<li><span class="event-minute">${minute}</span><span class="substitution-description"><strong>${item.player_in?playerProfileLink(item.player_in):'Igralec ni izbran'}</strong><small>je vstopil namesto ${item.player_out?playerProfileLink(item.player_out):'–'}</small></span></li>`;
+                return `<li><span class="event-minute">${minute}</span><span class="appearance-status-dot substitute" aria-label="Vstopil s klopi"></span><span class="substitution-description"><strong>${item.player?playerProfileLink(item.player):'Igralec ni izbran'}</strong><small>je vstopil namesto ${item.replaced_player?playerProfileLink(item.replaced_player):'–'}</small></span></li>`;
               }).join('')}</ol></section>`:''}
             </div>`
-          : '<p class="match-events-empty">Postava in menjave za to tekmo še niso vnesene.</p>';
+          : '<p class="match-events-empty">Nastopi igralcev za to tekmo še niso vneseni.</p>';
 
         return `<details class="match-details" data-match-key="${getMatchKey(match)}">
           <summary class="match-row ${outcome}">
