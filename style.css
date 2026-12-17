@@ -683,3 +683,25 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
   outline:none;
   cursor:pointer;
 }
+
+
+/* Začetna postava in menjave v podrobnostih tekme */
+.match-lineup-panel{margin-bottom:20px;padding-bottom:18px;border-bottom:1px solid #e8e8e8}
+.match-lineup-panel>h4,.match-timeline-panel>h4{margin:0 0 11px;font-family:"Barlow Condensed",sans-serif;font-size:19px;text-transform:uppercase;letter-spacing:.03em}
+.match-lineup{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.match-lineup-block{min-width:0;background:#f7f7f6;padding:14px 15px;border-left:3px solid #333}
+.match-lineup-block h4{margin:0 0 10px;color:#777;font-size:9px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+.starting-lineup-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:7px 12px;counter-reset:starting-player}
+.starting-lineup-list li{counter-increment:starting-player;display:flex;align-items:center;gap:7px;min-width:0;font-size:11px}
+.starting-lineup-list li::before{content:counter(starting-player);display:grid;place-items:center;flex:none;width:19px;height:19px;border-radius:50%;background:#222;color:#fff;font-size:9px;font-weight:900}
+.substitution-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.substitution-list li{display:grid;grid-template-columns:32px minmax(0,1fr);align-items:start;gap:8px}
+.substitution-description{display:flex;flex-direction:column;gap:3px;min-width:0;font-size:11px}
+.substitution-description small{font-size:10px;color:#777;line-height:1.45}
+.match-event.substitution{border-left-color:#777}
+.match-lineup-panel .player-name-button{font-size:11px}
+@media(max-width:600px){
+  .match-lineup{grid-template-columns:1fr}
+  .starting-lineup-list{grid-template-columns:1fr 1fr}
+  .match-lineup-block{padding:12px}
+}
