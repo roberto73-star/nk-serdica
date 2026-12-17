@@ -1,5 +1,13 @@
 [
   {
+    "first_name": "Anej",
+    "last_name": "Svetanič",
+    "number": "1",
+    "active": true,
+    "position": "vratar, vezist",
+    "photo": "/assets/players/01-anej-svetanic.webp"
+  },
+  {
     "first_name": "Rok",
     "last_name": "Rogač",
     "number": "2",
@@ -56,26 +64,12 @@
     "photo": "/assets/players/09-taiy-gyergyek.webp"
   },
   {
-    "first_name": "Anej",
-    "last_name": "Svetanič",
-    "number": "1",
-    "active": true,
-    "position": "vratar, vezist",
-    "photo": "/assets/players/01-anej-svetanic.webp"
-  },
-  {
     "first_name": "Jožek",
     "last_name": "Šarkezi",
     "number": "11",
     "active": true,
     "position": "napadalec",
     "photo": "/assets/jozek.jpg"
-  },
-  {
-    "first_name": "Matija",
-    "last_name": "Šinko",
-    "number": "14",
-    "active": false
   },
   {
     "first_name": "David",
@@ -106,6 +100,12 @@
     "active": true,
     "position": "štoper",
     "photo": "/assets/sampa.jpg"
+  },
+  {
+    "first_name": "Matija",
+    "last_name": "Šinko",
+    "number": "14",
+    "active": false
   },
   {
     "first_name": "Aljoša",
