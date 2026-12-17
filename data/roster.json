@@ -70,13 +70,14 @@
     "first_name": "Matija",
     "last_name": "Šinko",
     "number": "14",
-    "active": true
+    "active": false
   },
   {
     "first_name": "David",
     "last_name": "Gergar",
     "number": "15",
     "active": true,
+    "position": "krilni napadalec",
     "photo": "/assets/david.jpg"
   },
   {
@@ -90,7 +91,8 @@
     "first_name": "Aleks",
     "last_name": "Ropoša",
     "number": "17",
-    "active": false
+    "active": false,
+    "position": "napadalec"
   },
   {
     "first_name": "Davorin",
