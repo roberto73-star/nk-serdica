@@ -41,7 +41,8 @@
     "last_name": "Horvat",
     "number": "8",
     "active": true,
-    "position": "vezist"
+    "position": "vezist",
+    "photo": "/assets/drejc.jpg"
   },
   {
     "first_name": "Taiy",
