@@ -970,27 +970,29 @@
         },
         {
           "player": "Anej Krancelbinder",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Alan Jurij Husar",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Jakob Rojko",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Mihael Čerpnjak",
-          "status": "— Ni vneseno —",
+          "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
-          "captain": false
+          "captain": false,
+          "replaced_player": "Alan Jurij Husar",
+          "minute": 46
         },
         {
           "player": "Andrej Horvat",
@@ -1000,39 +1002,40 @@
         },
         {
           "player": "Taiy Gyergyek",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Anej Svetanič",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Jožek Šarkezi",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Matija Šinko",
-          "status": "— Ni vneseno —",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "David Gergar",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Stanko Čerpnjak",
-          "status": "— Ni vneseno —",
+          "status": "🟢 Vstopil s klopi",
           "goalkeeper": false,
-          "captain": false
+          "captain": false,
+          "replaced_player": "Anej Svetanič",
+          "minute": 80
         },
         {
           "player": "Aleks Ropoša",
@@ -1042,9 +1045,9 @@
         },
         {
           "player": "Davorin Sampl",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
-          "captain": false
+          "captain": true
         },
         {
           "player": "Aljoša Uhan",
@@ -1054,20 +1057,20 @@
         },
         {
           "player": "Florian Ratko",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Denis Kočiš",
-          "status": "— Ni vneseno —",
+          "status": "🔴 Prva postava",
           "goalkeeper": false,
           "captain": false
         },
         {
           "player": "Aleš Svetanič",
-          "status": "— Ni vneseno —",
-          "goalkeeper": false,
+          "status": "🔴 Prva postava",
+          "goalkeeper": true,
           "captain": false
         },
         {
@@ -1099,6 +1102,28 @@
           "status": "— Ni vneseno —",
           "goalkeeper": false,
           "captain": false
+        }
+      ],
+      "cards": [
+        {
+          "player": "Davorin Sampl",
+          "card_type": "Rumeni karton",
+          "minute": 11
+        },
+        {
+          "player": "Anej Krancelbinder",
+          "card_type": "Rumeni karton",
+          "minute": 36
+        },
+        {
+          "player": "Anej Svetanič",
+          "card_type": "Rumeni karton",
+          "minute": 69
+        },
+        {
+          "player": "Taiy Gyergyek",
+          "card_type": "Rumeni karton",
+          "minute": 90
         }
       ]
     },
