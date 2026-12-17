@@ -227,6 +227,10 @@ content:
               prvi postavi označi vratarja in kapetana; vratar bo prvi, kapetan z oznako K. Pri vstopu s klopi dodaj 
               minuto in igralca, ki ga je zamenjal. Že shranjeni zapisniki se ob deaktivaciji ne spreminjajo.
             default:
+              - player: Anej Svetanič
+                status: — Ni vneseno —
+                goalkeeper: false
+                captain: false
               - player: Rok Rogač
                 status: — Ni vneseno —
                 goalkeeper: false
@@ -252,10 +256,6 @@ content:
                 goalkeeper: false
                 captain: false
               - player: Taiy Gyergyek
-                status: — Ni vneseno —
-                goalkeeper: false
-                captain: false
-              - player: Anej Svetanič
                 status: — Ni vneseno —
                 goalkeeper: false
                 captain: false
@@ -327,6 +327,7 @@ content:
                 options:
                   placeholder: Izberi igralca
                   values:
+                    - Anej Svetanič
                     - Rok Rogač
                     - Anej Krancelbinder
                     - Alan Jurij Husar
@@ -334,7 +335,6 @@ content:
                     - Mihael Čerpnjak
                     - Andrej Horvat
                     - Taiy Gyergyek
-                    - Anej Svetanič
                     - Jožek Šarkezi
                     - David Gergar
                     - Stanko Čerpnjak
@@ -357,6 +357,7 @@ content:
                 type: select
                 options:
                   values:
+                    - Anej Svetanič
                     - Rok Rogač
                     - Anej Krancelbinder
                     - Alan Jurij Husar
@@ -364,7 +365,6 @@ content:
                     - Mihael Čerpnjak
                     - Andrej Horvat
                     - Taiy Gyergyek
-                    - Anej Svetanič
                     - Jožek Šarkezi
                     - David Gergar
                     - Stanko Čerpnjak
@@ -387,6 +387,7 @@ content:
                 type: select
                 options:
                   values:
+                    - Anej Svetanič
                     - Rok Rogač
                     - Anej Krancelbinder
                     - Alan Jurij Husar
@@ -394,7 +395,6 @@ content:
                     - Mihael Čerpnjak
                     - Andrej Horvat
                     - Taiy Gyergyek
-                    - Anej Svetanič
                     - Jožek Šarkezi
                     - David Gergar
                     - Stanko Čerpnjak
@@ -499,11 +499,13 @@ content:
       - name: image
         label: Naslovna sličica albuma / fotografija
         type: image
-        description: Za album naloži eno izbrano fotografijo iz Google Photos, ki bo prikazana kot sličica na spletni strani.
+        description: Za album naloži eno izbrano fotografijo iz Google Photos, ki bo prikazana kot sličica na spletni 
+          strani.
       - name: google_photos_url
         label: Povezava do Google Photos albuma
         type: string
-        description: Prilepi povezavo za deljenje albuma iz Google Photos. Prazno polje pomeni, da se fotografija odpre v povečavi na spletni strani.
+        description: Prilepi povezavo za deljenje albuma iz Google Photos. Prazno polje pomeni, da se fotografija odpre 
+          v povečavi na spletni strani.
       - name: description
         label: Opis albuma ali fotografije
         type: string
