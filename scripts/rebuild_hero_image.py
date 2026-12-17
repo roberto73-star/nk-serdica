@@ -5,8 +5,8 @@ import hashlib
 ROOT = Path(__file__).resolve().parents[1]
 PARTS = ROOT / "hero-upload"
 OUTPUT = ROOT / "assets" / "nk-serdica-hero.webp"
-EXPECTED_SHA256 = "23d6b2acc30d28e3d07daf1665879d72ab2e1ca742d39f08e0ecc848f4b31314"
-EXPECTED_SIZE = 22502
+EXPECTED_SHA256 = "7aac6e175affffc42b7b7bc4cfa91cfc3fed355afb9f6b6d72bc6b356fe9d42f"
+EXPECTED_SIZE = 117278
 
 files = sorted(PARTS.glob("part-*.b64"))
 if len(files) != 8:
