@@ -1,0 +1,27 @@
+name: Rebuild homepage hero image
+
+on:
+  push:
+    paths:
+      - "hero-upload/READY"
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Rebuild and verify image
+        run: python scripts/rebuild_hero_image.py
+
+      - name: Commit verified image
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/nk-serdica-hero.webp hero-upload
+          git commit -m "Replace homepage hero image with match action photo"
+          git push
