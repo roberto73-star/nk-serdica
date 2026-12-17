@@ -463,23 +463,53 @@ async function loadContent(){
     }
   }
 
-  // Galerija fotografij.
+  // Galerija fotografij in povezave do albumov Google Photos.
   const galleryGrid=document.getElementById('gallery-grid');
   const galleryDialog=document.getElementById('gallery-dialog');
   const galleryDialogImage=document.getElementById('gallery-dialog-image');
   const galleryDialogCaption=document.getElementById('gallery-dialog-caption');
   const galleryClose=document.getElementById('gallery-dialog-close');
-  const galleryItems=Array.isArray(gallery)?gallery.filter(item=>item.image):[];
+  const galleryItems=Array.isArray(gallery)?gallery.filter(item=>item&&(item.image||item.google_photos_url)):[];
+
+  const getSafeAlbumUrl=value=>{
+    const raw=String(value||'').trim();
+    if(!raw) return '';
+    try{
+      const url=new URL(raw);
+      return ['https:','http:'].includes(url.protocol)?url.href:'';
+    }catch{
+      return '';
+    }
+  };
+
   if(galleryGrid){
-    galleryGrid.innerHTML=galleryItems.length?galleryItems.map((item,index)=>`<button type="button" class="gallery-card" data-gallery-index="${index}">
-      <span class="gallery-image-wrap"><img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title||'Fotografija NK Serdica')}" loading="lazy"></span>
-      <span class="gallery-caption"><strong>${escapeHtml(item.title||'NK Serdica')}</strong><small>${escapeHtml([item.category,item.date].filter(Boolean).join(' · '))}</small></span>
-    </button>`).join(''):'<p class="section-empty">Fotografije bomo dodajali v Pages CMS v rubriki Galerija fotografij.</p>';
+    galleryGrid.innerHTML=galleryItems.length?galleryItems.map((item,index)=>{
+      const albumUrl=getSafeAlbumUrl(item.google_photos_url);
+      const title=escapeHtml(item.title||'NK Serdica');
+      const imageMarkup=item.image
+        ? `<span class="gallery-image-wrap"><img src="${escapeHtml(item.image)}" alt="${title}" loading="lazy"></span>`
+        : '<span class="gallery-image-wrap gallery-image-empty" aria-hidden="true"><span>NK</span></span>';
+      const caption=`<span class="gallery-caption"><strong>${title}</strong><small>${escapeHtml([item.category,item.date].filter(Boolean).join(' · '))}</small>${item.description&&albumUrl?`<span class="gallery-album-description">${escapeHtml(item.description)}</span>`:''}</span>`;
+
+      if(albumUrl){
+        return `<a class="gallery-card gallery-album-card" href="${escapeHtml(albumUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Odpri album ${title} v Google Photos">
+          ${imageMarkup}
+          ${caption}
+          <span class="gallery-album-open">ODPRI ALBUM <span aria-hidden="true">↗</span></span>
+        </a>`;
+      }
+
+      return `<button type="button" class="gallery-card gallery-photo-card" data-gallery-index="${index}">
+        ${imageMarkup}
+        ${caption}
+      </button>`;
+    }).join(''):'<p class="section-empty">Fotografije in povezave do albumov dodajaj v Pages CMS v rubriki Fotogalerija in albumi.</p>';
+
     galleryGrid.addEventListener('click',event=>{
-      const button=event.target.closest('.gallery-card');
+      const button=event.target.closest('.gallery-photo-card');
       if(!button||!galleryDialog||!galleryDialogImage) return;
       const item=galleryItems[Number(button.dataset.galleryIndex)];
-      if(!item) return;
+      if(!item||!item.image) return;
       galleryDialogImage.src=item.image;
       galleryDialogImage.alt=item.title||'Fotografija NK Serdica';
       if(galleryDialogCaption) galleryDialogCaption.textContent=[item.title,item.description].filter(Boolean).join(' — ');
