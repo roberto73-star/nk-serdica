@@ -58,6 +58,9 @@ async function loadContent(){
   };
   const matchHasSerdica=match=>String(match?.home||'').toLocaleLowerCase('sl').includes('serdica')
     ||String(match?.away||'').toLocaleLowerCase('sl').includes('serdica');
+  const getMatchKey=match=>encodeURIComponent([
+    match?.round??'',match?.date??'',match?.home??'',match?.away??''
+  ].join('|'));
 
   const eventStatsByPlayer=new Map();
   const getEventStat=(playerName,season)=>{
@@ -195,10 +198,22 @@ async function loadContent(){
     const nextText=`${next.home||'Domači'} – ${next.away||'Gostujoči'} · ${next.date||''}${next.time?' ob '+next.time:''}`;
     set('next-match',nextText);
   } else set('next-match',s.next_match||'Podatki o naslednji tekmi bodo objavljeni.');
+  const lastResultLink=document.getElementById('last-result');
   if(last){
     const lastScore=getMatchScore(last);
     set('last-result',`${last.home||''} ${lastScore[0]} : ${lastScore[1]} ${last.away||''}`);
-  } else set('last-result',s.last_result||'Rezultat zadnje tekme bo objavljen.');
+    if(lastResultLink){
+      lastResultLink.href='#rezultati';
+      lastResultLink.dataset.matchKey=getMatchKey(last);
+      lastResultLink.setAttribute('aria-label',`Odpri podrobnosti tekme ${last.home||''} ${lastScore[0]} : ${lastScore[1]} ${last.away||''}`);
+    }
+  } else {
+    set('last-result',s.last_result||'Rezultat zadnje tekme bo objavljen.');
+    if(lastResultLink){
+      lastResultLink.removeAttribute('href');
+      delete lastResultLink.dataset.matchKey;
+    }
+  }
 
   const upcomingContainer=document.getElementById('upcoming-matches');
   if(upcomingContainer){
@@ -469,7 +484,7 @@ async function loadContent(){
             }).join('')}</ol>`
           : '<p class="match-events-empty">Dogodki za to tekmo še niso vneseni.</p>';
 
-        return `<details class="match-details">
+        return `<details class="match-details" data-match-key="${getMatchKey(match)}">
           <summary class="match-row ${outcome}">
             <span class="match-date">${escapeHtml(match.date||'')}</span>
             <span class="match-teams">${escapeHtml(match.home||'')}<br>${escapeHtml(match.away||'')}</span>
@@ -488,6 +503,26 @@ async function loadContent(){
         <div class="match-round-games">${rows}</div>
       </section>`;
     }).join('');
+  }
+
+  // Klik na zadnji rezultat odpre prav tisto tekmo in njene dogodke.
+  if(lastResultLink){
+    lastResultLink.addEventListener('click',event=>{
+      const matchKey=lastResultLink.dataset.matchKey;
+      if(!matchKey) return;
+      const matchDetails=[...document.querySelectorAll('#matches-list .match-details')]
+        .find(details=>details.dataset.matchKey===matchKey);
+      if(!matchDetails) return;
+      event.preventDefault();
+      const resultsSection=document.getElementById('rezultati');
+      const resultsAccordion=resultsSection?.querySelector('.page-accordion');
+      if(resultsAccordion) resultsAccordion.open=true;
+      matchDetails.open=true;
+      window.location.hash='rezultati';
+      window.setTimeout(()=>{
+        matchDetails.scrollIntoView({behavior:'smooth',block:'center'});
+      },120);
+    });
   }
 
   // Uradna ligaška lestvica se bere iz data/standings.json,
