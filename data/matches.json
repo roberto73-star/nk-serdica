@@ -469,7 +469,8 @@
       },
       {
         "player": "Alan Jurij Husar",
-        "status": "🟢 Vstopil s klopi"
+        "status": "🟢 Vstopil s klopi",
+        "minute": 66
       },
       {
         "player": "Jakob Rojko",
@@ -479,7 +480,9 @@
       },
       {
         "player": "Mihael Čerpnjak",
-        "status": "— Ni vneseno —"
+        "status": "🟢 Vstopil s klopi",
+        "replaced_player": "Andrej Horvat",
+        "minute": 78
       },
       {
         "player": "Andrej Horvat",
