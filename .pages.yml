@@ -263,6 +263,10 @@ content:
       - name: title
         label: Naslov novice
         type: string
+      - name: slug
+        label: Naslovni URL (npr. turnir-v-serdici)
+        type: string
+        description: Kratek naslov brez presledkov, z vezaji. Po njem se odpre samostojna stran članka.
       - name: date
         label: Datum objave (YYYY-MM-DD)
         type: string
@@ -271,12 +275,17 @@ content:
         type: string
       - name: summary
         label: Kratek opis
-        type: string
+        type: text
       - name: image
         label: Naslovna fotografija
         type: image
+      - name: content
+        label: Celotna vsebina članka
+        type: rich-text
+        options:
+          format: markdown
       - name: link
-        label: Povezava do celotne novice (neobvezno)
+        label: Zunanja povezava (neobvezno)
         type: string
   - name: gallery
     label: Galerija fotografij
