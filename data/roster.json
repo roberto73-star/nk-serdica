@@ -40,7 +40,8 @@
     "first_name": "Andrej",
     "last_name": "Horvat",
     "number": "8",
-    "active": true
+    "active": true,
+    "position": "vezist"
   },
   {
     "first_name": "Taiy",
@@ -142,4 +143,3 @@
     "active": false
   }
 ]
-
