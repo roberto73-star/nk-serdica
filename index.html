@@ -6,7 +6,7 @@
   <meta name="description" content="Uradna spletna stran Nogometnega kluba Serdica.">
   <meta name="theme-color" content="#111111">
   <title>NK Serdica | Uradna spletna stran</title>
-  <link rel="stylesheet" href="style.css?v=20261217-11">
+  <link rel="stylesheet" href="style.css?v=20261217-12">
 </head>
 <body>
   <div class="topline" id="vrh-strani"><div class="wrap topinner"><span>⚽ NK SERDICA · 1974</span><a id="top-email" href="mailto:nkserdica1@gmail.com">nkserdica1@gmail.com</a></div></div>
@@ -15,7 +15,7 @@
       <a class="brand" href="#domov"><img src="assets/grb-nk-serdica.webp" alt="Grb NK Serdica"><span><b>NK SERDICA</b><small>OD LETA 1974</small></span></a>
       <button class="menu-toggle" aria-label="Odpri meni" aria-expanded="false">☰</button>
       <nav id="main-nav">
-        <a href="#domov">Domov</a><a href="#klub">Klub</a><a href="#ekipa">Ekipa</a><a href="#koledar">Koledar</a><a href="#rezultati">Rezultati</a><a href="#lestvica">Lestvica</a><a href="#strelci">Strelci</a><a href="#statistika">Statistika</a><a href="#galerija">Galerija</a><a href="#arhiv">Arhiv</a><a href="#pokrovitelji">Pokrovitelji</a><a href="#zgodovina">Zgodovina</a><a href="#vodstvo">Vodstvo</a><a href="#novice">Novice</a><a href="#tekmovanje">Tekmovanje</a><a href="#kontakt">Kontakt</a>
+        <a href="#domov">Domov</a><a href="#klub">Naša zgodba</a><a href="#ekipa">Ekipa</a><a href="#koledar">Koledar</a><a href="#rezultati">Rezultati</a><a href="#lestvica">Lestvica</a><a href="#strelci">Strelci</a><a href="#statistika">Statistika</a><a href="#galerija">Galerija</a><a href="#arhiv">Arhiv</a><a href="#pokrovitelji">Pokrovitelji</a><a href="#vodstvo">Vodstvo</a><a href="#novice">Novice</a><a href="#tekmovanje">Tekmovanje</a><a href="#kontakt">Kontakt</a>
       </nav>
     </div>
   </header>
@@ -39,38 +39,28 @@
       <article class="quick-card"><span class="mini-label">ZADNJI REZULTAT</span><strong><a id="last-result" href="#rezultati" aria-label="Odpri podrobnosti zadnje tekme">Podatki bodo objavljeni.</a></strong><small>Klikni za podrobnosti tekme</small></article>
     </section>
 
-
-    <section class="section wrap" id="koledar">
-      <div class="section-head">
-        <div><p class="eyebrow red-text">NASLEDNJI NASTOPI</p><h2>KOLEDAR <span>TEKEM.</span></h2></div>
-        <p class="section-note">Prihajajoče tekme članske ekipe, termini in prizorišča.</p>
-      </div>
-      <div class="upcoming-grid" id="upcoming-matches">
-        <p class="section-empty">Razpored prihodnjih tekem še ni vnesen.</p>
-      </div>
-      <p class="data-note">Termine, uro in prizorišče urejamo v Pages CMS v rubriki Tekme.</p>
-    </section>
-
-    <section class="section wrap" id="klub">
-      <div class="section-head"><div><p class="eyebrow red-text">NAŠA ZGODBA</p><h2>VEČ KOT <span>NOGOMET.</span></h2></div><p class="section-note">Klub z dolgo tradicijo, pripadnostjo kraju in ljudmi, ki živijo za nogomet.</p></div>
-      <div class="about-grid">
-        <div class="about-copy"><div class="year">1974</div><h3>Od leta 1974<br>pišemo svojo zgodbo.</h3><p>NK Serdica povezuje generacije nogometašev, navijačev, prostovoljcev in prijateljev kluba. Na tej strani bomo predstavljali naše delo, ekipe, tekme in uspehe.</p><a class="text-link" href="#kontakt">STOPI V STIK <span>→</span></a></div>
-        <div class="about-photo"><img src="assets/clanska-ekipa.webp" alt="Članska ekipa in vodstvo NK Serdica"></div>
+    <section class="news-section" id="novice">
+      <div class="wrap">
+        <div class="section-head light"><div><p class="eyebrow">IZ KLUBA</p><h2>AKTUALNE <span>NOVICE.</span></h2></div><p class="section-note">Dogajanje, obvestila in utrinki iz življenja NK Serdica.</p></div>
+        <div class="news-carousel" id="news-carousel">
+          <div class="news-grid" id="news-grid" aria-live="polite">
+            <article class="news-card"><div class="news-placeholder">NK</div><div class="news-body"><span>KLUB</span><h3>Dobrodošli na spletni strani NK Serdica</h3><p>Novice bomo sproti dopolnjevali.</p></div></article>
+          </div>
+          <div class="news-controls">
+            <div class="news-dots" id="news-dots" aria-label="Izberi novico"></div>
+            <div class="news-arrows">
+              <button type="button" class="news-arrow" id="news-prev" aria-label="Prejšnja novica">←</button>
+              <button type="button" class="news-arrow" id="news-next" aria-label="Naslednja novica">→</button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section wrap" id="ekipa">
-      <div class="section-head"><div><p class="eyebrow red-text">ČLANSKA EKIPA</p><h2>NAŠI <span>IGRALCI.</span></h2></div><p class="section-note">Spoznaj igralce, ki branijo črno-bele barve NK Serdica.</p></div>
-      <div class="squad-grid" id="squad-grid">
-        <div class="squad-empty">Predstavitve igralcev bomo dodali, ko zberemo imena, številke dresov in fotografije.</div>
-      </div>
-    </section>
-
-
-    <section class="history-section" id="zgodovina">
+    <section class="history-section" id="klub">
       <div class="wrap">
         <div class="section-head">
-          <div><p class="eyebrow red-text">NAŠA TRADICIJA</p><h2 id="history-heading">ZGODBA, KI TRAJA <span>OD 1974.</span></h2></div>
+          <div><p class="eyebrow red-text">NAŠA ZGODBA</p><h2 id="history-heading">ZGODBA, KI TRAJA <span>OD 1974.</span></h2></div>
           <p class="section-note" id="history-subtitle">Nogometni klub Serdica povezuje kraj, igralce, navijače in generacije, ki soustvarjajo klubsko zgodbo.</p>
         </div>
         <div class="history-grid">
@@ -86,6 +76,29 @@
         </div>
       </div>
     </section>
+
+
+    <section class="section wrap" id="koledar">
+      <div class="section-head">
+        <div><p class="eyebrow red-text">NASLEDNJI NASTOPI</p><h2>KOLEDAR <span>TEKEM.</span></h2></div>
+        <p class="section-note">Prihajajoče tekme članske ekipe, termini in prizorišča.</p>
+      </div>
+      <div class="upcoming-grid" id="upcoming-matches">
+        <p class="section-empty">Razpored prihodnjih tekem še ni vnesen.</p>
+      </div>
+      <p class="data-note">Termine, uro in prizorišče urejamo v Pages CMS v rubriki Tekme.</p>
+    </section>
+
+
+    <section class="section wrap" id="ekipa">
+      <div class="section-head"><div><p class="eyebrow red-text">ČLANSKA EKIPA</p><h2>NAŠI <span>IGRALCI.</span></h2></div><p class="section-note">Spoznaj igralce, ki branijo črno-bele barve NK Serdica.</p></div>
+      <div class="squad-grid" id="squad-grid">
+        <div class="squad-empty">Predstavitve igralcev bomo dodali, ko zberemo imena, številke dresov in fotografije.</div>
+      </div>
+    </section>
+
+
+
 
 
     <section class="section wrap" id="vodstvo">
@@ -141,23 +154,7 @@
       <p class="data-note">Kartoni so prikazani glede na podatke, vnesene v zapisnike tekem. Nepopolnih zapisnikov ne dopolnjujemo z ocenami.</p>
     </section>
 
-    <section class="news-section" id="novice">
-      <div class="wrap">
-        <div class="section-head light"><div><p class="eyebrow">IZ KLUBA</p><h2>AKTUALNE <span>NOVICE.</span></h2></div><p class="section-note">Dogajanje, obvestila in utrinki iz življenja NK Serdica.</p></div>
-        <div class="news-carousel" id="news-carousel">
-          <div class="news-grid" id="news-grid" aria-live="polite">
-            <article class="news-card"><div class="news-placeholder">NK</div><div class="news-body"><span>KLUB</span><h3>Dobrodošli na spletni strani NK Serdica</h3><p>Novice bomo sproti dopolnjevali.</p></div></article>
-          </div>
-          <div class="news-controls">
-            <div class="news-dots" id="news-dots" aria-label="Izberi novico"></div>
-            <div class="news-arrows">
-              <button type="button" class="news-arrow" id="news-prev" aria-label="Prejšnja novica">←</button>
-              <button type="button" class="news-arrow" id="news-next" aria-label="Naslednja novica">→</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+
 
 
     <section class="section wrap gallery-section" id="galerija">
@@ -214,6 +211,6 @@
       <div id="player-dialog-content"></div>
     </div>
   </dialog>
-  <script src="script.js?v=20261217-11"></script>
+  <script src="script.js?v=20261217-12"></script>
 </body>
 </html>
