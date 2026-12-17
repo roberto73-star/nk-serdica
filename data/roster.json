@@ -150,22 +150,22 @@
     "first_name": "Jožek",
     "last_name": "Fartek",
     "number": "5",
-    "active": true,
+    "active": false,
     "position": "štoper"
   },
   {
     "first_name": "Adamo",
     "last_name": "Baranja",
-    "active": true
+    "active": false
   },
   {
     "first_name": "Alen",
     "last_name": "Baranja",
-    "active": true
+    "active": false
   },
   {
     "first_name": "Tian",
     "last_name": "Bertalanič",
-    "active": true
+    "active": false
   }
 ]
