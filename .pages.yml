@@ -2,6 +2,42 @@ media:
   input: assets
   output: /assets
 content:
+  - name: settings
+    label: Nastavitve spletne strani
+    type: file
+    path: data/settings.json
+    fields:
+      - name: hero_image
+        label: Naslovna fotografija
+        type: image
+        description: Izberi ali naloži fotografijo za veliko naslovno sliko. Priporočeno: ležeči format 16:9, najmanj 1600 × 900 px.
+      - name: club_name
+        label: Ime kluba
+        type: string
+      - name: full_name
+        label: Polno ime kluba
+        type: string
+      - name: established
+        label: Leto ustanovitve
+        type: string
+      - name: competition
+        label: Tekmovanje
+        type: string
+      - name: tagline
+        label: Slogan
+        type: string
+      - name: email
+        label: E-pošta
+        type: string
+      - name: next_match
+        label: Besedilo naslednje tekme
+        type: string
+      - name: last_result
+        label: Besedilo zadnjega rezultata
+        type: string
+      - name: facebook_url
+        label: Facebook povezava
+        type: string
   - name: history
     label: Zgodovina
     type: file
