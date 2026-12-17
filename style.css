@@ -665,3 +665,21 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 @media(prefers-reduced-motion:reduce){
   .nav nav a,.article-back-link{transition:none}
 }
+
+
+/* Zadnji rezultat je povezava na podrobnosti tekme */
+#last-result{
+  color:inherit;
+  text-decoration:none;
+  display:inline-block;
+  transition:color .18s ease,transform .18s ease;
+}
+#last-result:hover,#last-result:focus-visible{
+  color:var(--red);
+  transform:scale(1.035);
+  text-decoration:underline;
+  text-decoration-color:var(--red);
+  text-underline-offset:4px;
+  outline:none;
+  cursor:pointer;
+}
