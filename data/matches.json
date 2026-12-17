@@ -5,8 +5,7 @@
     "home": "Cankova",
     "away": "Serdica Kl. Šinko",
     "home_goals": 9,
-    "away_goals": 0,
-    "scorers": []
+    "away_goals": 0
   },
   {
     "round": 2,
@@ -14,8 +13,7 @@
     "home": "Serdica Kl. Šinko",
     "away": "Tišina",
     "home_goals": 0,
-    "away_goals": 9,
-    "scorers": []
+    "away_goals": 9
   },
   {
     "round": 3,
@@ -23,8 +21,7 @@
     "home": "ŠD Bogojina",
     "away": "Serdica Kl. Šinko",
     "home_goals": 6,
-    "away_goals": 0,
-    "scorers": []
+    "away_goals": 0
   },
   {
     "round": 4,
@@ -32,8 +29,7 @@
     "home": "Serdica Kl. Šinko",
     "away": "ŠD Cven",
     "home_goals": 0,
-    "away_goals": 5,
-    "scorers": []
+    "away_goals": 5
   },
   {
     "round": 5,
@@ -41,12 +37,13 @@
     "home": "Hodoš",
     "away": "Serdica Kl. Šinko",
     "home_goals": 6,
-    "away_goals": 0,
-    "scorers": []
+    "away_goals": 0
   },
   {
     "round": 6,
     "date": "27. 9. 2026",
+    "venue": "Igrišče NK Serdica",
+    "season": "2026/2027",
     "home": "Serdica Kl. Šinko",
     "away": "Goričanka",
     "home_goals": 1,
@@ -56,6 +53,20 @@
         "player": "Taiy Gyergyek",
         "minute": 17
       }
+    ],
+    "cards": [
+      {
+        "player": "Anej Svetanič",
+        "card_type": "Rumeni karton"
+      },
+      {
+        "player": "Davorin Sampl",
+        "card_type": "Rumeni karton"
+      },
+      {
+        "player": "Jakob Rojko",
+        "card_type": "Rumeni karton"
+      }
     ]
   },
   {
@@ -64,8 +75,7 @@
     "home": "Radenska Slatina Radgona",
     "away": "Serdica Kl. Šinko",
     "home_goals": 4,
-    "away_goals": 0,
-    "scorers": []
+    "away_goals": 0
   },
   {
     "round": 8,
@@ -136,8 +146,7 @@
     "home": "Lipa",
     "away": "Serdica Kl. Šinko",
     "home_goals": 5,
-    "away_goals": 0,
-    "scorers": []
+    "away_goals": 0
   },
   {
     "round": 12,
@@ -145,7 +154,6 @@
     "home": "Serdica Kl. Šinko",
     "away": "Kema Puconci",
     "home_goals": 0,
-    "away_goals": 6,
-    "scorers": []
+    "away_goals": 6
   }
 ]
