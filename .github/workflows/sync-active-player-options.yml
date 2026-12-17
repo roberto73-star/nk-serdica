@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "data/roster.json"
+      - "data/matches/*.json"
   workflow_dispatch:
 
 permissions:
