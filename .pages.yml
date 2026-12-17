@@ -249,6 +249,18 @@ content:
                 status: — Ni vneseno —
                 goalkeeper: false
                 captain: false
+              - player: Adamo Baranja
+                status: — Ni vneseno —
+                goalkeeper: false
+                captain: false
+              - player: Alen Baranja
+                status: — Ni vneseno —
+                goalkeeper: false
+                captain: false
+              - player: Tian Bertalanič
+                status: — Ni vneseno —
+                goalkeeper: false
+                captain: false
             fields:
               - name: player
                 label: Igralec
@@ -298,6 +310,9 @@ content:
                     - Florian Ratko
                     - Denis Kočiš
                     - Aleš Svetanič
+                    - Adamo Baranja
+                    - Alen Baranja
+                    - Tian Bertalanič
               - name: minute
                 label: Minuta vstopa (neobvezno)
                 type: number
@@ -328,6 +343,9 @@ content:
                     - Florian Ratko
                     - Denis Kočiš
                     - Aleš Svetanič
+                    - Adamo Baranja
+                    - Alen Baranja
+                    - Tian Bertalanič
               - name: minute
                 label: Minuta zadetka (neobvezno)
                 type: number
@@ -358,6 +376,9 @@ content:
                     - Florian Ratko
                     - Denis Kočiš
                     - Aleš Svetanič
+                    - Adamo Baranja
+                    - Alen Baranja
+                    - Tian Bertalanič
               - name: card_type
                 label: Vrsta kartona
                 type: select
