@@ -997,3 +997,92 @@ body.holiday-mode .holiday-effects{visibility:visible}
   .competition-link:hover .panel-arrow{transform:none}
 }
 
+/* Kartice albumov Google Photos v fotogaleriji */
+.gallery-card{
+  color:inherit;
+  text-decoration:none;
+}
+.gallery-album-card{
+  position:relative;
+  border-radius:3px;
+  transition:transform .26s ease,box-shadow .26s ease;
+}
+.gallery-album-card:hover,
+.gallery-album-card:focus-visible{
+  transform:translateY(-3px);
+  box-shadow:0 12px 30px rgba(0,0,0,.13),
+             0 0 0 1px rgba(218,0,20,.12),
+             0 0 18px rgba(218,0,20,.18);
+}
+.gallery-album-card .gallery-image-wrap{
+  position:relative;
+}
+.gallery-album-card .gallery-image-wrap::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.12),transparent 35%,rgba(0,0,0,.18));
+  pointer-events:none;
+}
+.gallery-album-card:hover .gallery-image-wrap img,
+.gallery-album-card:focus-visible .gallery-image-wrap img{
+  transform:scale(1.07);
+  filter:saturate(1.12);
+}
+.gallery-album-open{
+  position:absolute;
+  top:15px;
+  right:15px;
+  z-index:1;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 11px;
+  background:var(--red);
+  color:#fff;
+  border-radius:2px;
+  font-size:9px;
+  font-weight:900;
+  letter-spacing:.1em;
+  box-shadow:0 4px 12px rgba(0,0,0,.2);
+  transition:transform .22s ease,box-shadow .22s ease,background .22s ease;
+}
+.gallery-album-open span{font-size:14px;line-height:10px}
+.gallery-album-card:hover .gallery-album-open,
+.gallery-album-card:focus-visible .gallery-album-open{
+  transform:scale(1.06);
+  background:#b90009;
+  box-shadow:0 0 13px rgba(218,0,20,.45);
+}
+.gallery-album-description{
+  font-size:11px;
+  line-height:1.45;
+  color:#666;
+}
+.gallery-image-empty{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  background:radial-gradient(circle at center,#444,#151515 70%);
+}
+.gallery-image-empty span{
+  font-family:"Barlow Condensed",Impact,sans-serif;
+  font-weight:900;
+  font-size:64px;
+  letter-spacing:-.05em;
+  color:#fff;
+  opacity:.45;
+}
+.gallery-photo-card:focus-visible,
+.gallery-album-card:focus-visible{
+  outline:3px solid var(--red);
+  outline-offset:3px;
+}
+@media(prefers-reduced-motion:reduce){
+  .gallery-album-card,.gallery-album-open{transition:none}
+  .gallery-album-card:hover,.gallery-album-card:focus-visible{transform:none}
+  .gallery-album-card:hover .gallery-album-open,
+  .gallery-album-card:focus-visible .gallery-album-open{transform:none}
+}
+
