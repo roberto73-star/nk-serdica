@@ -1,0 +1,39 @@
+name: Sinhronizacija aktivnih igralcev
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/roster.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-player-options:
+    name: Posodobi sezname igralcev v Pages CMS
+    runs-on: ubuntu-latest
+    steps:
+      - name: Prenesi repozitorij
+        uses: actions/checkout@v4
+      - name: Nastavi Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Namesti YAML knjižnico
+        run: python -m pip install ruamel.yaml
+      - name: Sinhroniziraj aktivne igralce
+        run: python scripts/sync_active_players.py
+      - name: Shrani posodobljen obrazec
+        run: |
+          if git diff --quiet -- .pages.yml; then
+            echo "Obrazec je že usklajen z aktivnimi igralci."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .pages.yml
+          git commit -m "Sync active player options in Pages CMS"
+          git push
