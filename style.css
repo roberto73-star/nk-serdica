@@ -737,3 +737,12 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
   font-size:10px;
 }
 .match-event.substitution .event-description small{line-height:1.6}
+
+
+/* Evidenca aktivnih in nekdanjih članov ekipe */
+.inactive-squad-wrap{margin-top:42px;padding-top:28px;border-top:1px solid #dedede}
+.inactive-squad-heading{margin:0 0 18px;font-family:"Barlow Condensed",sans-serif;font-size:25px;font-weight:900;letter-spacing:.04em;color:#777}
+.inactive-player-card{opacity:.72}
+.inactive-player-card .player-photo img{filter:grayscale(100%)}
+.inactive-player-card .player-info{border-top-color:#999}
+.inactive-player-card .player-info small{color:#777}
