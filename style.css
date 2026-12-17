@@ -127,6 +127,11 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
 .event-description{display:flex;flex-direction:column;gap:3px;min-width:0}
 .event-description strong{font-size:11px;color:#222}
 .event-description small{font-size:10px;color:#777;line-height:1.5;overflow-wrap:anywhere}
+.lineup-player-badges{display:inline-flex;gap:3px;vertical-align:middle;margin-left:4px}
+.lineup-player-badge{display:inline-grid;place-items:center;min-width:17px;height:17px;padding:0 4px;border-radius:4px;background:#222;color:#fff;font-size:9px;font-weight:900;line-height:1}
+.lineup-player-badge.goalkeeper-badge{background:#e6c13c;color:#171717}
+.lineup-player-badge.captain-badge{background:var(--red);color:#fff}
+
 .match-events-empty{margin:0;padding:10px 0;color:#888;font-size:11px;line-height:1.6}
 @media(max-width:760px){
   .match-round-games .match-details summary.match-row{grid-template-columns:75px minmax(0,1fr) 60px 18px;gap:8px;padding:13px 10px}
