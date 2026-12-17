@@ -3,8 +3,8 @@
     "first_name": "Rok",
     "last_name": "Rogač",
     "number": "2",
-    "photo": "/assets/players/02-rok-rogac.webp",
-    "active": true
+    "active": true,
+    "photo": "/assets/players/02-rok-rogac.webp"
   },
   {
     "first_name": "Anej",
@@ -40,15 +40,15 @@
     "first_name": "Taiy",
     "last_name": "Gyergyek",
     "number": "9",
-    "photo": "/assets/players/09-taiy-gyergyek.webp",
-    "active": true
+    "active": true,
+    "photo": "/assets/players/09-taiy-gyergyek.webp"
   },
   {
     "first_name": "Anej",
     "last_name": "Svetanič",
     "number": "10",
-    "photo": "/assets/players/01-anej-svetanic.webp",
-    "active": true
+    "active": true,
+    "photo": "/assets/players/01-anej-svetanic.webp"
   },
   {
     "first_name": "Jožek",
@@ -108,19 +108,19 @@
     "first_name": "Aleš",
     "last_name": "Svetanič",
     "number": "86",
-    "position": "VRATAR",
-    "active": true
+    "active": true,
+    "position": "VRATAR"
   },
   {
     "first_name": "Klaudio",
     "last_name": "Zavec",
     "number": "2",
-    "active": true
+    "active": false
   },
   {
     "first_name": "Jožek",
     "last_name": "Fartek",
     "number": "5",
-    "active": true
+    "active": false
   }
 ]
