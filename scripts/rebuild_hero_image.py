@@ -9,8 +9,8 @@ EXPECTED_SHA256 = "7aac6e175affffc42b7b7bc4cfa91cfc3fed355afb9f6b6d72bc6b356fe9d
 EXPECTED_SIZE = 117278
 
 files = sorted(PARTS.glob("part-*.b64"))
-if len(files) != 8:
-    raise SystemExit(f"Expected 8 image parts, found {len(files)}")
+if len(files) != 16:
+    raise SystemExit(f"Expected 16 image parts, found {len(files)}")
 
 encoded = "".join(path.read_text(encoding="ascii").strip() for path in files)
 data = base64.b64decode(encoded, validate=True)
