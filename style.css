@@ -645,3 +645,23 @@ footer{background:#080808;color:#aaa}.footer-inner{min-height:75px;display:flex;
   .article-bottom{padding:20px 22px}
   .article-not-found{padding:40px 22px}
 }
+
+
+/* Povečava besedila v glavnem meniju ob preletu */
+.nav nav a,
+.article-back-link{
+  display:inline-block;
+  transform:scale(1);
+  transform-origin:center;
+  transition:color .18s ease,transform .18s ease;
+}
+.nav nav a:hover,
+.nav nav a:focus-visible,
+.article-back-link:hover,
+.article-back-link:focus-visible{
+  color:var(--red);
+  transform:scale(1.14);
+}
+@media(prefers-reduced-motion:reduce){
+  .nav nav a,.article-back-link{transition:none}
+}
