@@ -16,5 +16,14 @@
     "name": "Kleparstvo krovstvo Šinko",
     "logo": "/assets/sinko-276x300.png",
     "order": 1
+  },
+  {
+    "name": "Zavarovalnica Triglav d. d.",
+    "logo": "/assets/Zavarovalnica_Triglav_Logo.svg_-600x189.png",
+    "website": "https://www.triglav.si/"
+  },
+  {
+    "name": "Tino Slikopleskarstvo, s. p.",
+    "logo": "/assets/tino.jpg"
   }
 ]
