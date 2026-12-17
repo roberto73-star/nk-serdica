@@ -470,15 +470,23 @@ async function loadContent(){
 
         const eventItems=[];
         const appearanceRows=getMatchAppearances(match);
-        const startingNames=appearanceRows.filter(isStartingAppearance).map(item=>item.player).filter(Boolean);
-        if(startingNames.length){
+        const startingPlayers=appearanceRows
+          .filter(isStartingAppearance)
+          .filter(item=>item.player)
+          .slice()
+          .sort((a,b)=>Number(b.goalkeeper===true)-Number(a.goalkeeper===true));
+        if(startingPlayers.length){
           eventItems.push({
             sortOrder:-1,
             displayMinute:'ZAČETEK',
             category:'starting-lineup',
             icon:'🔴',
-            title:`Začetna enajsterica (${startingNames.length})`,
-            players:startingNames
+            title:`Začetna enajsterica (${startingPlayers.length})`,
+            players:startingPlayers.map(item=>({
+              name:item.player,
+              goalkeeper:item.goalkeeper===true,
+              captain:item.captain===true
+            }))
           });
         }
         (Array.isArray(match.scorers)?match.scorers:[]).forEach(item=>{
@@ -543,7 +551,16 @@ async function loadContent(){
           ? `<ol class="match-event-list">${eventItems.map(item=>{
               const teamName=item.category==='other'?(item.team_side==='home'?match.home:item.team_side==='away'?match.away:''):'';
               const playerDetails=Array.isArray(item.players)
-                ? item.players.map(playerProfileLink).join(' · ')
+                ? item.players.map(entry=>{
+                    const player=typeof entry==='string'?{name:entry}:entry;
+                    const name=player?.name||'';
+                    if(!name) return '';
+                    const badges=[
+                      player.goalkeeper?'<span class="lineup-player-badge goalkeeper-badge" title="Vratar">VR</span>':'',
+                      player.captain?'<span class="lineup-player-badge captain-badge" title="Kapetan">K</span>':''
+                    ].filter(Boolean).join('');
+                    return playerProfileLink(name)+(badges?' <span class="lineup-player-badges">'+badges+'</span>':'');
+                  }).filter(Boolean).join(' · ')
                 : (item.player?playerProfileLink(item.player):'');
               const detail=[playerDetails,teamName?escapeHtml(teamName):'',item.note?escapeHtml(item.note):''].filter(Boolean).join(' · ');
               const minute=item.displayMinute||(
